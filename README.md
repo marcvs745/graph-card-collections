@@ -1,6 +1,6 @@
 # Graph Card Built-in Collections
 
-This repository hosts all 213 public built-in collections for Graph Card, including their image files. Supported languages and sources vary by collection.
+This repository hosts all 218 public built-in collections for Graph Card, including their image files. Supported languages and sources vary by collection.
 
 To import a collection, open **My Collections → Import → Link** in Graph Card and paste the GitHub URL for its `collection.json` file.
 
@@ -24,6 +24,11 @@ Run `python3 tools/verify_editorial.py` for coverage and title checks. Before pu
 
 | Collection | Cards | Source file |
 | --- | ---: | --- |
+| 한국어 · 초급 | 800 | [collection.json](collections/ko-vocabulary-beginner/collection.json) |
+| 한국어 · 중급 | 1600 | [collection.json](collections/ko-vocabulary-intermediate/collection.json) |
+| 한국어 · 고급 | 3200 | [collection.json](collections/ko-vocabulary-advanced/collection.json) |
+| 한국어 · 회화 | 3000 | [collection.json](collections/ko-vocabulary-conversation/collection.json) |
+| 한국어 · 학술 | 6000 | [collection.json](collections/ko-vocabulary-academic/collection.json) |
 | Beginner English vocabulary | 800 | [collection.json](collections/en-renewal-beginner/collection.json) |
 | Intermediate English vocabulary | 1600 | [collection.json](collections/en-renewal-intermediate/collection.json) |
 | Advanced English vocabulary | 3200 | [collection.json](collections/en-renewal-advanced/collection.json) |
