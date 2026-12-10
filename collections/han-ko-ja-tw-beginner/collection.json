@@ -1,27 +1,27 @@
 {
   "protocolVersion": 2,
   "collectionId": "builtin-han-ko-ja-tw-beginner",
-  "contentVersion": "han-ko-ja-tw-1",
+  "contentVersion": "han-ko-ja-tw-2",
   "publishedAt": "2026-12-10T18:05:30+09:00",
-  "title": "한·일·대만 한자 · 초급",
+  "title": "한자 · 초급",
   "description": "같은 글자를 한 장에서 비교합니다. 카드에 수록된 지역의 읽기와 용례를 확인할 수 있습니다.\n\n### 한국\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)\n\n원본 덱과 이용 조건\n\n[han-ko-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-beginner/collection.json) · [hanja-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-beginner/collection.json)\n\n자료: Unicode Unihan 17.0.0 · Unicode License v3; libhangul 한자 사전 · BSD 3-Clause; 국립국어원 한국어기초사전 XML(2026-06-19) · CC BY-SA 2.0 KR. 사전 자료를 학습 카드로 재구성했으며 난이도와 대표 음훈 선택은 앱의 편집 기준입니다.\nhttps://www.unicode.org/reports/tr38/\nhttps://github.com/libhangul/libhangul/blob/main/data/hanja/hanja.txt\nhttps://krdict.korean.go.kr\nhttps://creativecommons.org/licenses/by-sa/2.0/kr/\n\n재배포 고지\nCopyright (c) 2005,2006 Choe Hwanjin\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice,\n   this list of conditions and the following disclaimer.\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n3. Neither the name of the author nor the names of its contributors\n   may be used to endorse or promote products derived from this software\n   without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\nUNICODE LICENSE V3\n\nCOPYRIGHT AND PERMISSION NOTICE\n\nCopyright © 1991-2026 Unicode, Inc.\n\nNOTICE TO USER: Carefully read the following legal agreement. BY\nDOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR\nSOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE\nTERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT\nDOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of data files and any associated documentation (the \"Data Files\") or\nsoftware and any associated documentation (the \"Software\") to deal in the\nData Files or Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, and/or sell\ncopies of the Data Files or Software, and to permit persons to whom the\nData Files or Software are furnished to do so, provided that either (a)\nthis copyright and permission notice appear with all copies of the Data\nFiles or Software, or (b) this copyright and permission notice appear in\nassociated Documentation.\n\nTHE DATA FILES AND SOFTWARE ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY\nKIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF\nTHIRD PARTY RIGHTS.\n\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE\nBE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,\nOR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,\nWHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA\nFILES OR SOFTWARE.\n\nExcept as contained in this notice, the name of a copyright holder shall\nnot be used in advertising or otherwise to promote the sale, use or other\ndealings in these Data Files or Software without prior written\nauthorization of the copyright holder.\n\n\n[han-ko-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-intermediate/collection.json) · [hanja-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-intermediate/collection.json)\n\n[han-ko-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-advanced/collection.json) · [hanja-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-advanced/collection.json) · [hanja-radicals](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-radicals/collection.json)\n\n### 일본\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nJames William Breen / Electronic Dictionary Research and Development Group · [KANJIDIC2 and JMdict 2026-12-07](https://www.edrdg.org/) · [EDRDG licence and CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)\n\n원본 덱과 이용 조건\n\n[han-ja-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-beginner/collection.json) · [ja-renewal-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-beginner/collection.json)\n\nJames William Breen / EDRDG · [KANJIDIC2, JMdict, CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)\n\n[han-ja-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-intermediate/collection.json) · [ja-renewal-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-intermediate/collection.json)\n\n[han-ja-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-advanced/collection.json) · [ja-renewal-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-advanced/collection.json) · [ja-renewal-conversation](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-conversation/collection.json) · [ja-renewal-academic](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-academic/collection.json)\n\n### 대만\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\n國家教育研究院 · [漢字表、TBCL 華語文詞表 2026](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n教育部 · [《國語辭典簡編本》2014_20260929、《重編國語辭典修訂本》](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html) · [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/) · verification references\n\n원본 덱과 이용 조건\n\n[han-zh-tw-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-beginner/collection.json) · [zh-tw-mandarin-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-beginner/collection.json)\n\n[han-zh-tw-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-intermediate/collection.json) · [zh-tw-mandarin-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-intermediate/collection.json)\n\n[han-zh-tw-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-advanced/collection.json) · [zh-tw-mandarin-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-advanced/collection.json) · [zh-tw-mandarin-conversation](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-conversation/collection.json) · [zh-tw-mandarin-academic](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-academic/collection.json)",
   "localization": {
     "sourceLocale": "ko",
     "translations": {
       "ko": {
-        "title": "한·일·대만 한자 · 초급",
+        "title": "한자 · 초급",
         "description": "같은 글자를 한 장에서 비교합니다. 카드에 수록된 지역의 읽기와 용례를 확인할 수 있습니다.\n\n### 한국\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)\n\n원본 덱과 이용 조건\n\n[han-ko-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-beginner/collection.json) · [hanja-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-beginner/collection.json)\n\n자료: Unicode Unihan 17.0.0 · Unicode License v3; libhangul 한자 사전 · BSD 3-Clause; 국립국어원 한국어기초사전 XML(2026-06-19) · CC BY-SA 2.0 KR. 사전 자료를 학습 카드로 재구성했으며 난이도와 대표 음훈 선택은 앱의 편집 기준입니다.\nhttps://www.unicode.org/reports/tr38/\nhttps://github.com/libhangul/libhangul/blob/main/data/hanja/hanja.txt\nhttps://krdict.korean.go.kr\nhttps://creativecommons.org/licenses/by-sa/2.0/kr/\n\n재배포 고지\nCopyright (c) 2005,2006 Choe Hwanjin\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice,\n   this list of conditions and the following disclaimer.\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n3. Neither the name of the author nor the names of its contributors\n   may be used to endorse or promote products derived from this software\n   without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\nUNICODE LICENSE V3\n\nCOPYRIGHT AND PERMISSION NOTICE\n\nCopyright © 1991-2026 Unicode, Inc.\n\nNOTICE TO USER: Carefully read the following legal agreement. BY\nDOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR\nSOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE\nTERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT\nDOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of data files and any associated documentation (the \"Data Files\") or\nsoftware and any associated documentation (the \"Software\") to deal in the\nData Files or Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, and/or sell\ncopies of the Data Files or Software, and to permit persons to whom the\nData Files or Software are furnished to do so, provided that either (a)\nthis copyright and permission notice appear with all copies of the Data\nFiles or Software, or (b) this copyright and permission notice appear in\nassociated Documentation.\n\nTHE DATA FILES AND SOFTWARE ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY\nKIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF\nTHIRD PARTY RIGHTS.\n\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE\nBE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,\nOR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,\nWHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA\nFILES OR SOFTWARE.\n\nExcept as contained in this notice, the name of a copyright holder shall\nnot be used in advertising or otherwise to promote the sale, use or other\ndealings in these Data Files or Software without prior written\nauthorization of the copyright holder.\n\n\n[han-ko-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-intermediate/collection.json) · [hanja-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-intermediate/collection.json)\n\n[han-ko-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-advanced/collection.json) · [hanja-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-advanced/collection.json) · [hanja-radicals](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-radicals/collection.json)\n\n### 일본\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nJames William Breen / Electronic Dictionary Research and Development Group · [KANJIDIC2 and JMdict 2026-12-07](https://www.edrdg.org/) · [EDRDG licence and CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)\n\n원본 덱과 이용 조건\n\n[han-ja-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-beginner/collection.json) · [ja-renewal-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-beginner/collection.json)\n\nJames William Breen / EDRDG · [KANJIDIC2, JMdict, CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)\n\n[han-ja-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-intermediate/collection.json) · [ja-renewal-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-intermediate/collection.json)\n\n[han-ja-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-advanced/collection.json) · [ja-renewal-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-advanced/collection.json) · [ja-renewal-conversation](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-conversation/collection.json) · [ja-renewal-academic](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-academic/collection.json)\n\n### 대만\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\n國家教育研究院 · [漢字表、TBCL 華語文詞表 2026](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n教育部 · [《國語辭典簡編本》2014_20260929、《重編國語辭典修訂本》](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html) · [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/) · verification references\n\n원본 덱과 이용 조건\n\n[han-zh-tw-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-beginner/collection.json) · [zh-tw-mandarin-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-beginner/collection.json)\n\n[han-zh-tw-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-intermediate/collection.json) · [zh-tw-mandarin-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-intermediate/collection.json)\n\n[han-zh-tw-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-advanced/collection.json) · [zh-tw-mandarin-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-advanced/collection.json) · [zh-tw-mandarin-conversation](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-conversation/collection.json) · [zh-tw-mandarin-academic](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-academic/collection.json)"
       },
       "en-US": {
-        "title": "Hanja, Kanji and Taiwan Hanzi · Beginner",
+        "title": "Han Characters · Beginner",
         "description": "Compare each character on one card. See the readings and examples available for each region.\n\n### Korea\n\nSources and terms\n\nCharacters and examples were selected using the sources below. Explanations and translations were newly written.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)\n\nOriginal decks and terms\n\n[han-ko-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-beginner/collection.json) · [hanja-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-beginner/collection.json)\n\n자료: Unicode Unihan 17.0.0 · Unicode License v3; libhangul 한자 사전 · BSD 3-Clause; 국립국어원 한국어기초사전 XML(2026-06-19) · CC BY-SA 2.0 KR. 사전 자료를 학습 카드로 재구성했으며 난이도와 대표 음훈 선택은 앱의 편집 기준입니다.\nhttps://www.unicode.org/reports/tr38/\nhttps://github.com/libhangul/libhangul/blob/main/data/hanja/hanja.txt\nhttps://krdict.korean.go.kr\nhttps://creativecommons.org/licenses/by-sa/2.0/kr/\n\n재배포 고지\nCopyright (c) 2005,2006 Choe Hwanjin\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice,\n   this list of conditions and the following disclaimer.\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n3. Neither the name of the author nor the names of its contributors\n   may be used to endorse or promote products derived from this software\n   without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\nUNICODE LICENSE V3\n\nCOPYRIGHT AND PERMISSION NOTICE\n\nCopyright © 1991-2026 Unicode, Inc.\n\nNOTICE TO USER: Carefully read the following legal agreement. BY\nDOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR\nSOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE\nTERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT\nDOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of data files and any associated documentation (the \"Data Files\") or\nsoftware and any associated documentation (the \"Software\") to deal in the\nData Files or Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, and/or sell\ncopies of the Data Files or Software, and to permit persons to whom the\nData Files or Software are furnished to do so, provided that either (a)\nthis copyright and permission notice appear with all copies of the Data\nFiles or Software, or (b) this copyright and permission notice appear in\nassociated Documentation.\n\nTHE DATA FILES AND SOFTWARE ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY\nKIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF\nTHIRD PARTY RIGHTS.\n\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE\nBE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,\nOR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,\nWHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA\nFILES OR SOFTWARE.\n\nExcept as contained in this notice, the name of a copyright holder shall\nnot be used in advertising or otherwise to promote the sale, use or other\ndealings in these Data Files or Software without prior written\nauthorization of the copyright holder.\n\n\n[han-ko-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-intermediate/collection.json) · [hanja-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-intermediate/collection.json)\n\n[han-ko-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-advanced/collection.json) · [hanja-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-advanced/collection.json) · [hanja-radicals](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-radicals/collection.json)\n\n### Japan\n\nSources and terms\n\nCharacters and examples were selected using the sources below. Explanations and translations were newly written.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nJames William Breen / Electronic Dictionary Research and Development Group · [KANJIDIC2 and JMdict 2026-12-07](https://www.edrdg.org/) · [EDRDG licence and CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)\n\nOriginal decks and terms\n\n[han-ja-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-beginner/collection.json) · [ja-renewal-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-beginner/collection.json)\n\nJames William Breen / EDRDG · [KANJIDIC2, JMdict, CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)\n\n[han-ja-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-intermediate/collection.json) · [ja-renewal-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-intermediate/collection.json)\n\n[han-ja-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-advanced/collection.json) · [ja-renewal-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-advanced/collection.json) · [ja-renewal-conversation](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-conversation/collection.json) · [ja-renewal-academic](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-academic/collection.json)\n\n### Taiwan\n\nSources and terms\n\nCharacters and examples were selected using the sources below. Explanations and translations were newly written.\n\n國家教育研究院 · [漢字表、TBCL 華語文詞表 2026](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n教育部 · [《國語辭典簡編本》2014_20260929、《重編國語辭典修訂本》](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html) · [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/) · verification references\n\nOriginal decks and terms\n\n[han-zh-tw-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-beginner/collection.json) · [zh-tw-mandarin-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-beginner/collection.json)\n\n[han-zh-tw-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-intermediate/collection.json) · [zh-tw-mandarin-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-intermediate/collection.json)\n\n[han-zh-tw-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-advanced/collection.json) · [zh-tw-mandarin-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-advanced/collection.json) · [zh-tw-mandarin-conversation](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-conversation/collection.json) · [zh-tw-mandarin-academic](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-academic/collection.json)"
       },
       "ja": {
-        "title": "韓国・日本・台湾の漢字 · 初級",
+        "title": "漢字 · 初級",
         "description": "同じ字を一枚で比較し、収録されている地域ごとの読み方と用例を確認できます。\n\n### 韓国\n\n資料と利用条件\n\n以下の資料で表記と読みを照合して収録字と用例を選び、意味と訳を新しく執筆しました。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)\n\n元のデッキと利用条件\n\n[han-ko-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-beginner/collection.json) · [hanja-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-beginner/collection.json)\n\n자료: Unicode Unihan 17.0.0 · Unicode License v3; libhangul 한자 사전 · BSD 3-Clause; 국립국어원 한국어기초사전 XML(2026-06-19) · CC BY-SA 2.0 KR. 사전 자료를 학습 카드로 재구성했으며 난이도와 대표 음훈 선택은 앱의 편집 기준입니다.\nhttps://www.unicode.org/reports/tr38/\nhttps://github.com/libhangul/libhangul/blob/main/data/hanja/hanja.txt\nhttps://krdict.korean.go.kr\nhttps://creativecommons.org/licenses/by-sa/2.0/kr/\n\n재배포 고지\nCopyright (c) 2005,2006 Choe Hwanjin\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice,\n   this list of conditions and the following disclaimer.\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n3. Neither the name of the author nor the names of its contributors\n   may be used to endorse or promote products derived from this software\n   without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\nUNICODE LICENSE V3\n\nCOPYRIGHT AND PERMISSION NOTICE\n\nCopyright © 1991-2026 Unicode, Inc.\n\nNOTICE TO USER: Carefully read the following legal agreement. BY\nDOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR\nSOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE\nTERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT\nDOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of data files and any associated documentation (the \"Data Files\") or\nsoftware and any associated documentation (the \"Software\") to deal in the\nData Files or Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, and/or sell\ncopies of the Data Files or Software, and to permit persons to whom the\nData Files or Software are furnished to do so, provided that either (a)\nthis copyright and permission notice appear with all copies of the Data\nFiles or Software, or (b) this copyright and permission notice appear in\nassociated Documentation.\n\nTHE DATA FILES AND SOFTWARE ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY\nKIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF\nTHIRD PARTY RIGHTS.\n\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE\nBE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,\nOR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,\nWHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA\nFILES OR SOFTWARE.\n\nExcept as contained in this notice, the name of a copyright holder shall\nnot be used in advertising or otherwise to promote the sale, use or other\ndealings in these Data Files or Software without prior written\nauthorization of the copyright holder.\n\n\n[han-ko-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-intermediate/collection.json) · [hanja-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-intermediate/collection.json)\n\n[han-ko-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-advanced/collection.json) · [hanja-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-advanced/collection.json) · [hanja-radicals](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-radicals/collection.json)\n\n### 日本\n\n資料と利用条件\n\n以下の資料で表記と読みを照合して収録字と用例を選び、意味と訳を新しく執筆しました。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nJames William Breen / Electronic Dictionary Research and Development Group · [KANJIDIC2 and JMdict 2026-12-07](https://www.edrdg.org/) · [EDRDG licence and CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)\n\n元のデッキと利用条件\n\n[han-ja-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-beginner/collection.json) · [ja-renewal-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-beginner/collection.json)\n\nJames William Breen / EDRDG · [KANJIDIC2, JMdict, CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)\n\n[han-ja-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-intermediate/collection.json) · [ja-renewal-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-intermediate/collection.json)\n\n[han-ja-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-advanced/collection.json) · [ja-renewal-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-advanced/collection.json) · [ja-renewal-conversation](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-conversation/collection.json) · [ja-renewal-academic](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-academic/collection.json)\n\n### 台湾\n\n資料と利用条件\n\n以下の資料で表記と読みを照合して収録字と用例を選び、意味と訳を新しく執筆しました。\n\n國家教育研究院 · [漢字表、TBCL 華語文詞表 2026](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n教育部 · [《國語辭典簡編本》2014_20260929、《重編國語辭典修訂本》](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html) · [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/) · verification references\n\n元のデッキと利用条件\n\n[han-zh-tw-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-beginner/collection.json) · [zh-tw-mandarin-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-beginner/collection.json)\n\n[han-zh-tw-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-intermediate/collection.json) · [zh-tw-mandarin-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-intermediate/collection.json)\n\n[han-zh-tw-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-advanced/collection.json) · [zh-tw-mandarin-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-advanced/collection.json) · [zh-tw-mandarin-conversation](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-conversation/collection.json) · [zh-tw-mandarin-academic](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-academic/collection.json)"
       },
       "zh-TW": {
-        "title": "韓日臺漢字 · 初級",
+        "title": "漢字 · 初級",
         "description": "每張卡片收錄一個漢字，可比較卡片所列地區的讀音與用例。\n\n### 韓國\n\n資料與使用條款\n\n以以下資料核對字形與讀音後選錄字詞，字義與譯文均另外撰寫。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)\n\n原牌組與使用條款\n\n[han-ko-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-beginner/collection.json) · [hanja-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-beginner/collection.json)\n\n자료: Unicode Unihan 17.0.0 · Unicode License v3; libhangul 한자 사전 · BSD 3-Clause; 국립국어원 한국어기초사전 XML(2026-06-19) · CC BY-SA 2.0 KR. 사전 자료를 학습 카드로 재구성했으며 난이도와 대표 음훈 선택은 앱의 편집 기준입니다.\nhttps://www.unicode.org/reports/tr38/\nhttps://github.com/libhangul/libhangul/blob/main/data/hanja/hanja.txt\nhttps://krdict.korean.go.kr\nhttps://creativecommons.org/licenses/by-sa/2.0/kr/\n\n재배포 고지\nCopyright (c) 2005,2006 Choe Hwanjin\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice,\n   this list of conditions and the following disclaimer.\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n3. Neither the name of the author nor the names of its contributors\n   may be used to endorse or promote products derived from this software\n   without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\nUNICODE LICENSE V3\n\nCOPYRIGHT AND PERMISSION NOTICE\n\nCopyright © 1991-2026 Unicode, Inc.\n\nNOTICE TO USER: Carefully read the following legal agreement. BY\nDOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR\nSOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE\nTERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT\nDOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of data files and any associated documentation (the \"Data Files\") or\nsoftware and any associated documentation (the \"Software\") to deal in the\nData Files or Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, and/or sell\ncopies of the Data Files or Software, and to permit persons to whom the\nData Files or Software are furnished to do so, provided that either (a)\nthis copyright and permission notice appear with all copies of the Data\nFiles or Software, or (b) this copyright and permission notice appear in\nassociated Documentation.\n\nTHE DATA FILES AND SOFTWARE ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY\nKIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF\nTHIRD PARTY RIGHTS.\n\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE\nBE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,\nOR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,\nWHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA\nFILES OR SOFTWARE.\n\nExcept as contained in this notice, the name of a copyright holder shall\nnot be used in advertising or otherwise to promote the sale, use or other\ndealings in these Data Files or Software without prior written\nauthorization of the copyright holder.\n\n\n[han-ko-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-intermediate/collection.json) · [hanja-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-intermediate/collection.json)\n\n[han-ko-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ko-advanced/collection.json) · [hanja-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-advanced/collection.json) · [hanja-radicals](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/hanja-radicals/collection.json)\n\n### 日本\n\n資料與使用條款\n\n以以下資料核對字形與讀音後選錄字詞，字義與譯文均另外撰寫。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nJames William Breen / Electronic Dictionary Research and Development Group · [KANJIDIC2 and JMdict 2026-12-07](https://www.edrdg.org/) · [EDRDG licence and CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)\n\n原牌組與使用條款\n\n[han-ja-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-beginner/collection.json) · [ja-renewal-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-beginner/collection.json)\n\nJames William Breen / EDRDG · [KANJIDIC2, JMdict, CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)\n\n[han-ja-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-intermediate/collection.json) · [ja-renewal-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-intermediate/collection.json)\n\n[han-ja-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-ja-advanced/collection.json) · [ja-renewal-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-advanced/collection.json) · [ja-renewal-conversation](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-conversation/collection.json) · [ja-renewal-academic](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/ja-renewal-academic/collection.json)\n\n### 臺灣\n\n資料與使用條款\n\n以以下資料核對字形與讀音後選錄字詞，字義與譯文均另外撰寫。\n\n國家教育研究院 · [漢字表、TBCL 華語文詞表 2026](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n教育部 · [《國語辭典簡編本》2014_20260929、《重編國語辭典修訂本》](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html) · [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/) · verification references\n\n原牌組與使用條款\n\n[han-zh-tw-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-beginner/collection.json) · [zh-tw-mandarin-beginner](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-beginner/collection.json)\n\n[han-zh-tw-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-intermediate/collection.json) · [zh-tw-mandarin-intermediate](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-intermediate/collection.json)\n\n[han-zh-tw-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/han-zh-tw-advanced/collection.json) · [zh-tw-mandarin-advanced](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-advanced/collection.json) · [zh-tw-mandarin-conversation](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-conversation/collection.json) · [zh-tw-mandarin-academic](https://github.com/marcvs745/graph-card-collections/blob/87c1f1e92242e85dae286d8ef36ab9544c9ba5be/collections/zh-tw-mandarin-academic/collection.json)"
       }
     }
@@ -35,134 +35,64 @@
   "assets": [],
   "customRelations": [
     {
-      "id": "custom:ko-han-compound",
-      "label": "한국 · 같은 단어에서 쓰임",
+      "id": "custom:han-compound",
+      "label": "같은 단어에서 쓰임",
       "localizedLabels": {
-        "ko": "한국 · 같은 단어에서 쓰임",
-        "en-US": "Korea · Used in the same word",
-        "ja": "韓国 · 同じ語に使われる",
-        "zh-TW": "韓國 · 用於同一詞語"
+        "ko": "같은 단어에서 쓰임",
+        "en-US": "Used in the same word",
+        "ja": "同じ語に使われる",
+        "zh-TW": "用於同一詞語"
       }
     },
     {
-      "id": "custom:ja-han-compound",
-      "label": "일본 · 같은 단어에서 쓰임",
+      "id": "custom:han-component",
+      "label": "구성 요소",
       "localizedLabels": {
-        "ko": "일본 · 같은 단어에서 쓰임",
-        "en-US": "Japan · Used in the same word",
-        "ja": "日本 · 同じ語に使われる",
-        "zh-TW": "日本 · 用於同一詞語"
+        "ko": "구성 요소",
+        "en-US": "Component",
+        "ja": "構成要素",
+        "zh-TW": "構件"
       }
     },
     {
-      "id": "custom:ko-han-component",
-      "label": "한국 · 구성 요소",
+      "id": "custom:han-opposite",
+      "label": "반대말",
       "localizedLabels": {
-        "ko": "한국 · 구성 요소",
-        "en-US": "Korea · Component",
-        "ja": "韓国 · 構成要素",
-        "zh-TW": "韓國 · 構件"
+        "ko": "반대말",
+        "en-US": "Opposite",
+        "ja": "反対",
+        "zh-TW": "反義"
       }
     },
     {
-      "id": "custom:ja-han-component",
-      "label": "일본 · 구성 요소",
       "localizedLabels": {
-        "ko": "일본 · 구성 요소",
-        "en-US": "Japan · Component",
-        "ja": "日本 · 構成要素",
-        "zh-TW": "日本 · 構件"
-      }
+        "ko": "부수",
+        "en-US": "Radical",
+        "ja": "部首",
+        "zh-TW": "部首"
+      },
+      "id": "custom:radical",
+      "label": "부수"
     },
     {
-      "id": "custom:zh-tw-han-component",
-      "label": "대만 · 구성 요소",
       "localizedLabels": {
-        "ko": "대만 · 구성 요소",
-        "en-US": "Taiwan · Component",
-        "ja": "台湾 · 構成要素",
-        "zh-TW": "臺灣 · 構件"
-      }
+        "ko": "유사 자형",
+        "en-US": "Similar shape",
+        "ja": "似た字形",
+        "zh-TW": "相似字形"
+      },
+      "id": "custom:lookalike",
+      "label": "유사 자형"
     },
     {
-      "id": "custom:zh-tw-han-compound",
-      "label": "대만 · 같은 단어에서 쓰임",
       "localizedLabels": {
-        "ko": "대만 · 같은 단어에서 쓰임",
-        "en-US": "Taiwan · Used in the same word",
-        "ja": "台湾 · 同じ語に使われる",
-        "zh-TW": "臺灣 · 用於同一詞語"
-      }
-    },
-    {
-      "id": "custom:ja-han-opposite",
-      "label": "일본 · 반대말",
-      "localizedLabels": {
-        "ko": "일본 · 반대말",
-        "en-US": "Japan · Opposite",
-        "ja": "日本 · 反対",
-        "zh-TW": "日本 · 相反"
-      }
-    },
-    {
-      "id": "custom:ko-antonym",
-      "label": "한국 · 반의어",
-      "localizedLabels": {
-        "ko": "한국 · 반의어",
-        "en-US": "Korea · Antonym",
-        "ja": "韓国 · 反義語",
-        "zh-TW": "韓國 · 反義詞"
-      }
-    },
-    {
-      "id": "custom:ko-radical",
-      "label": "한국 · 부수",
-      "localizedLabels": {
-        "ko": "한국 · 부수",
-        "en-US": "Korea · Radical",
-        "ja": "韓国 · 部首",
-        "zh-TW": "韓國 · 部首"
-      }
-    },
-    {
-      "id": "custom:ko-lookalike",
-      "label": "한국 · 유사 자형",
-      "localizedLabels": {
-        "ko": "한국 · 유사 자형",
-        "en-US": "Korea · Similar shape",
-        "ja": "韓国 · 似た字形",
-        "zh-TW": "韓國 · 相似字形"
-      }
-    },
-    {
-      "id": "custom:zh-tw-han-opposite",
-      "label": "대만 · 반대말",
-      "localizedLabels": {
-        "ko": "대만 · 반대말",
-        "en-US": "Taiwan · Opposite",
-        "ja": "台湾 · 反対",
-        "zh-TW": "臺灣 · 相反"
-      }
-    },
-    {
-      "id": "custom:ko-han-opposite",
-      "label": "한국 · 반대말",
-      "localizedLabels": {
-        "ko": "한국 · 반대말",
-        "en-US": "Korea · Opposite",
-        "ja": "韓国 · 反対",
-        "zh-TW": "韓國 · 相反"
-      }
-    },
-    {
-      "id": "custom:ko-similar",
-      "label": "한국 · 유의어",
-      "localizedLabels": {
-        "ko": "한국 · 유의어",
-        "en-US": "Korea · Near synonym",
-        "ja": "韓国 · 類義語",
-        "zh-TW": "韓國 · 近義詞"
-      }
+        "ko": "유의어",
+        "en-US": "Near synonym",
+        "ja": "類義語",
+        "zh-TW": "近義詞"
+      },
+      "id": "custom:similar",
+      "label": "유의어"
     }
   ],
   "cards": [
@@ -210,11 +140,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-compound",
-          "targetCardId": "han-6d77"
-        },
-        {
-          "type": "custom:ja-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-6d77"
         }
       ]
@@ -263,15 +189,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
-          "targetCardId": "han-6c34"
-        },
-        {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-6c34"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-6c34"
         }
       ]
@@ -320,27 +238,15 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-6c34"
         },
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-6c34"
         },
         {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-6c34"
-        },
-        {
-          "type": "custom:ja-han-compound",
-          "targetCardId": "han-6c34"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
-          "targetCardId": "han-6c34"
-        },
-        {
-          "type": "custom:zh-tw-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-6d0b"
         }
       ]
@@ -389,19 +295,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-6c34"
         },
         {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-6c34"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
-          "targetCardId": "han-6c34"
-        },
-        {
-          "type": "custom:zh-tw-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-6d77"
         }
       ]
@@ -494,15 +392,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
-          "targetCardId": "han-4eba"
-        },
-        {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-4eba"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-4eba"
         }
       ]
@@ -551,15 +441,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
-          "targetCardId": "han-4eba"
-        },
-        {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-4eba"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-4eba"
         }
       ]
@@ -608,7 +490,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:zh-tw-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-6307"
         }
       ]
@@ -657,15 +539,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
-          "targetCardId": "han-624b"
-        },
-        {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-624b"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-624b"
         }
       ]
@@ -714,15 +588,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
-          "targetCardId": "han-624b"
-        },
-        {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-624b"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-624b"
         }
       ]
@@ -771,19 +637,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-624b"
         },
         {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-624b"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
-          "targetCardId": "han-624b"
-        },
-        {
-          "type": "custom:zh-tw-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-624b"
         }
       ]
@@ -876,15 +734,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
-          "targetCardId": "han-6728"
-        },
-        {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-6728"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-6728"
         }
       ]
@@ -933,24 +783,16 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-6728"
         },
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-5b78"
         },
         {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-6728"
-        },
-        {
-          "type": "custom:ja-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-5b66"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
-          "targetCardId": "han-6728"
         }
       ]
     },
@@ -998,15 +840,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
-          "targetCardId": "han-6728"
-        },
-        {
-          "type": "custom:ja-han-component",
-          "targetCardId": "han-6728"
-        },
-        {
-          "type": "custom:zh-tw-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-6728"
         }
       ]
@@ -1187,7 +1021,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ja-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-6708"
         }
       ]
@@ -1368,7 +1202,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ja-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5c0f"
         }
       ]
@@ -1725,7 +1559,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-7121"
         }
       ]
@@ -1774,15 +1608,15 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-767c"
         },
         {
-          "type": "custom:ja-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5165"
         },
         {
-          "type": "custom:ja-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-767a"
         }
       ]
@@ -1831,7 +1665,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ja-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-65e5"
         }
       ]
@@ -2012,7 +1846,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-571f"
         }
       ]
@@ -2149,11 +1983,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
-          "targetCardId": "han-4e0b"
-        },
-        {
-          "type": "custom:ja-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-4e0b"
         }
       ]
@@ -2202,7 +2032,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:zh-tw-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-5011"
         }
       ]
@@ -2383,7 +2213,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:zh-tw-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-5f8c"
         }
       ]
@@ -2564,7 +2394,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ja-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-51fa"
         }
       ]
@@ -3053,7 +2883,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-81ea"
         }
       ]
@@ -3102,7 +2932,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:zh-tw-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-9019"
         }
       ]
@@ -3151,11 +2981,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5167"
         },
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-570b"
         }
       ]
@@ -3204,7 +3034,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-540c"
         }
       ]
@@ -3385,7 +3215,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-516b"
         }
       ]
@@ -3434,11 +3264,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
-          "targetCardId": "han-4e0a"
-        },
-        {
-          "type": "custom:ja-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-4e0a"
         }
       ]
@@ -3531,7 +3357,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ja-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5927"
         }
       ]
@@ -3712,11 +3538,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-524d"
         },
         {
-          "type": "custom:zh-tw-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-4ee5"
         }
       ]
@@ -3765,7 +3591,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-6b62"
         }
       ]
@@ -3856,7 +3682,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-51fa"
         }
       ]
@@ -3904,7 +3730,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-6821"
         }
       ]
@@ -3952,11 +3778,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-5167"
         },
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-5916"
         }
       ]
@@ -4004,7 +3830,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-53bb"
         }
       ]
@@ -4138,11 +3964,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8a00"
         },
         {
-          "type": "custom:ko-similar",
+          "type": "custom:similar",
           "targetCardId": "han-8a00"
         }
       ]
@@ -4233,11 +4059,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5916"
         },
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-570b"
         }
       ]
@@ -4499,7 +4325,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ja-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-4eba"
         }
       ]
@@ -4546,7 +4372,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ja-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-51fa"
         }
       ]
@@ -4593,7 +4419,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:zh-tw-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-90a3"
         }
       ]
@@ -4640,7 +4466,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:zh-tw-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-4ed6"
         }
       ]
@@ -4687,7 +4513,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ja-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-6821"
         }
       ]
@@ -4904,7 +4730,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-725b"
         }
       ]
@@ -5041,7 +4867,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-similar",
+          "type": "custom:similar",
           "targetCardId": "han-8003"
         }
       ]
@@ -5222,7 +5048,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-767d"
         }
       ]
@@ -5271,7 +5097,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8a00"
         }
       ]
@@ -5408,7 +5234,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-96e8"
         }
       ]
@@ -5545,7 +5371,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-592b"
         }
       ]
@@ -5638,7 +5464,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-6697"
         }
       ]
@@ -5687,7 +5513,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5f8c"
         }
       ]
@@ -5736,11 +5562,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5de5"
         },
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-53f3"
         }
       ]
@@ -5789,15 +5615,15 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         },
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5de6"
         },
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-77f3"
         }
       ]
@@ -5846,7 +5672,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-6236"
         }
       ]
@@ -5939,7 +5765,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-516b"
         }
       ]
@@ -6032,7 +5858,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-725b"
         }
       ]
@@ -6081,11 +5907,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5915"
         },
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5c11"
         }
       ]
@@ -6134,11 +5960,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         },
         {
-          "type": "custom:ko-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-53e3"
         }
       ]
@@ -6187,11 +6013,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5c0f"
         },
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-591a"
         }
       ]
@@ -6372,7 +6198,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8a00"
         }
       ]
@@ -6641,7 +6467,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-76ee"
         }
       ]
@@ -6690,7 +6516,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-58eb"
         }
       ]
@@ -6915,7 +6741,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -6964,7 +6790,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-53f3"
         }
       ]
@@ -7057,7 +6883,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -7106,11 +6932,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8db3"
         },
         {
-          "type": "custom:ko-similar",
+          "type": "custom:similar",
           "targetCardId": "han-9053"
         }
       ]
@@ -7291,7 +7117,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-96e8"
         }
       ]
@@ -7428,7 +7254,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-96e8"
         }
       ]
@@ -7565,7 +7391,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-6669"
         }
       ]
@@ -7614,15 +7440,15 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7530"
         },
         {
-          "type": "custom:ko-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-7530"
         },
         {
-          "type": "custom:ko-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-529b"
         }
       ]
@@ -8023,7 +7849,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-8ce3"
         }
       ]
@@ -8160,7 +7986,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7389"
         }
       ]
@@ -8253,11 +8079,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8a00"
         },
         {
-          "type": "custom:ko-similar",
+          "type": "custom:similar",
           "targetCardId": "han-8a00"
         }
       ]
@@ -8482,7 +8308,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -8663,7 +8489,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-4f4e"
         }
       ]
@@ -9064,7 +8890,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-516b"
         }
       ]
@@ -9289,7 +9115,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-4f86"
         }
       ]
@@ -9382,7 +9208,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-897f"
         }
       ]
@@ -9431,11 +9257,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-706b"
         },
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-6709"
         }
       ]
@@ -9484,7 +9310,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-6771"
         }
       ]
@@ -9533,7 +9359,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-571f"
         }
       ]
@@ -9582,7 +9408,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-76ee"
         }
       ]
@@ -9719,7 +9545,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5915"
         }
       ]
@@ -9856,7 +9682,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-similar",
+          "type": "custom:similar",
           "targetCardId": "han-8def"
         }
       ]
@@ -10037,7 +9863,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-77ed"
         }
       ]
@@ -10130,7 +9956,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5fc3"
         }
       ]
@@ -10179,7 +10005,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-9577"
         }
       ]
@@ -10272,7 +10098,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-9ad8"
         }
       ]
@@ -10497,7 +10323,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-53e4"
         }
       ]
@@ -10546,11 +10372,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         },
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-65b0"
         }
       ]
@@ -10687,7 +10513,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5fc3"
         }
       ]
@@ -10780,7 +10606,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-660e"
         }
       ]
@@ -10917,7 +10743,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-65b9"
         }
       ]
@@ -11186,11 +11012,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         },
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-60e1"
         }
       ]
@@ -11283,11 +11109,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7f8a"
         },
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-919c"
         }
       ]
@@ -11600,7 +11426,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7389"
         }
       ]
@@ -11693,7 +11519,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-5348"
         }
       ]
@@ -11918,7 +11744,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7530"
         }
       ]
@@ -12143,11 +11969,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-similar",
+          "type": "custom:similar",
           "targetCardId": "han-8a9e"
         },
         {
-          "type": "custom:ko-similar",
+          "type": "custom:similar",
           "targetCardId": "han-8aaa"
         }
       ]
@@ -12372,7 +12198,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8a00"
         }
       ]
@@ -13697,7 +13523,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5e72"
         }
       ]
@@ -13790,7 +13616,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -13883,7 +13709,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-672a"
         }
       ]
@@ -13976,7 +13802,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8001"
         }
       ]
@@ -14201,7 +14027,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-91d1"
         }
       ]
@@ -14382,7 +14208,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7389"
         }
       ]
@@ -14475,7 +14301,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-529b"
         }
       ]
@@ -14568,7 +14394,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ja-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-5168"
         }
       ]
@@ -14617,7 +14443,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5357"
         }
       ]
@@ -14710,7 +14536,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5fc3"
         }
       ]
@@ -14803,7 +14629,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-opposite",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5317"
         }
       ]
@@ -15160,7 +14986,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7389"
         }
       ]
@@ -15341,7 +15167,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-6642"
         }
       ]
@@ -15390,7 +15216,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -15571,7 +15397,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-6a02"
         }
       ]
@@ -15796,7 +15622,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-571f"
         }
       ]
@@ -15845,7 +15671,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-similar",
+          "type": "custom:similar",
           "targetCardId": "han-601d"
         }
       ]
@@ -15894,7 +15720,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8a00"
         }
       ]
@@ -16207,7 +16033,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7af9"
         }
       ]
@@ -16388,11 +16214,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5165"
         },
         {
-          "type": "custom:ja-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-90e8"
         }
       ]
@@ -16573,7 +16399,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-7d42"
         }
       ]
@@ -17106,7 +16932,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-5343"
         }
       ]
@@ -17419,7 +17245,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7af9"
         }
       ]
@@ -17512,7 +17338,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8033"
         }
       ]
@@ -17737,7 +17563,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8a00"
         }
       ]
@@ -17874,7 +17700,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5fc3"
         }
       ]
@@ -17923,7 +17749,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5fc3"
         }
       ]
@@ -17972,7 +17798,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7af9"
         }
       ]
@@ -18285,7 +18111,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8863"
         }
       ]
@@ -18334,7 +18160,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-8a00"
         }
       ]
@@ -18559,7 +18385,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7530"
         }
       ]
@@ -19180,7 +19006,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8d70"
         }
       ]
@@ -19317,7 +19143,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8a00"
         }
       ]
@@ -19498,7 +19324,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-76ee"
         }
       ]
@@ -19723,7 +19549,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-9032"
         }
       ]
@@ -19772,7 +19598,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-76ee"
         }
       ]
@@ -20657,7 +20483,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-91d1"
         }
       ]
@@ -20706,7 +20532,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8a00"
         }
       ]
@@ -20799,7 +20625,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-706b"
         }
       ]
@@ -20892,7 +20718,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-672b"
         }
       ]
@@ -21249,7 +21075,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7530"
         }
       ]
@@ -21386,7 +21212,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7af9"
         }
       ]
@@ -21435,7 +21261,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-5df2"
         }
       ]
@@ -21880,7 +21706,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8089"
         }
       ]
@@ -22149,11 +21975,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-76ee"
         },
         {
-          "type": "custom:ko-han-component",
+          "type": "custom:han-component",
           "targetCardId": "han-76ee"
         }
       ]
@@ -22202,7 +22028,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7af9"
         }
       ]
@@ -22295,7 +22121,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5fc3"
         }
       ]
@@ -22476,7 +22302,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7f8a"
         }
       ]
@@ -22525,7 +22351,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5fc3"
         }
       ]
@@ -22750,7 +22576,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-59cb"
         }
       ]
@@ -22931,7 +22757,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8a00"
         }
       ]
@@ -23068,7 +22894,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-similar",
+          "type": "custom:similar",
           "targetCardId": "han-807d"
         }
       ]
@@ -23997,7 +23823,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-725b"
         }
       ]
@@ -24046,7 +23872,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7c73"
         }
       ]
@@ -24227,7 +24053,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-821f"
         }
       ]
@@ -24452,7 +24278,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8d70"
         }
       ]
@@ -24545,7 +24371,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7530"
         }
       ]
@@ -24858,7 +24684,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-9000"
         }
       ]
@@ -24951,7 +24777,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -25132,7 +24958,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -25225,7 +25051,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -25274,7 +25100,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7af9"
         }
       ]
@@ -25323,7 +25149,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7530"
         }
       ]
@@ -25460,7 +25286,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-9b5a"
         }
       ]
@@ -27486,7 +27312,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-5e72"
         }
       ]
@@ -27706,7 +27532,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7530"
         }
       ]
@@ -27754,7 +27580,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-65e9"
         }
       ]
@@ -27931,7 +27757,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-5929"
         }
       ]
@@ -28194,7 +28020,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-898b"
         }
       ]
@@ -28371,11 +28197,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5fc3"
         },
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-5584"
         }
       ]
@@ -28423,7 +28249,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -28471,7 +28297,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-7f8e"
         }
       ]
@@ -28519,7 +28345,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-571f"
         }
       ]
@@ -29169,7 +28995,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-738b"
         }
       ]
@@ -29217,11 +29043,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7389"
         },
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-7389"
         }
       ]
@@ -29269,7 +29095,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-similar",
+          "type": "custom:similar",
           "targetCardId": "han-805e"
         }
       ]
@@ -29403,7 +29229,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-9ed1"
         }
       ]
@@ -29451,7 +29277,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-antonym",
+          "type": "custom:han-opposite",
           "targetCardId": "han-8cb7"
         }
       ]
@@ -30015,7 +29841,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-han-compound",
+          "type": "custom:han-compound",
           "targetCardId": "han-5668"
         }
       ]
@@ -30622,7 +30448,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-99ac"
         }
       ]
@@ -31186,7 +31012,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-529b"
         }
       ]
@@ -31234,7 +31060,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-91d1"
         }
       ]
@@ -31282,7 +31108,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-72ac"
         }
       ]
@@ -32061,7 +31887,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-76ee"
         }
       ]
@@ -32195,7 +32021,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-706b"
         }
       ]
@@ -32501,7 +32327,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -32936,11 +32762,11 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-5df1"
         },
         {
-          "type": "custom:ko-lookalike",
+          "type": "custom:lookalike",
           "targetCardId": "han-5df1"
         }
       ]
@@ -32988,7 +32814,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-706b"
         }
       ]
@@ -33165,7 +32991,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-8863"
         }
       ]
@@ -33213,7 +33039,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-7c73"
         }
       ]
@@ -33476,7 +33302,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-6b62"
         }
       ]
@@ -33653,7 +33479,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-6b62"
         }
       ]
@@ -33873,7 +33699,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-72ac"
         }
       ]
@@ -33921,7 +33747,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-706b"
         }
       ]
@@ -33969,7 +33795,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-53e3"
         }
       ]
@@ -40637,7 +40463,7 @@
       "images": [],
       "relations": [
         {
-          "type": "custom:ko-radical",
+          "type": "custom:radical",
           "targetCardId": "han-99ac"
         }
       ]
