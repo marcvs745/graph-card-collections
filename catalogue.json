@@ -9568,6 +9568,666 @@
           }
         }
       }
+    },
+    {
+      "id": "builtin-han-ko-beginner",
+      "file": "han-ko-beginner",
+      "title": "한국 한자 · 초급",
+      "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다.",
+      "language": "한국어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "한국어",
+        "초급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 50,
+      "deckKind": "general",
+      "listSummary": "한국 한자 초급 50자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "한국 한자 · 초급",
+            "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다."
+          },
+          "en-US": {
+            "title": "Korean Hanja · Beginner",
+            "description": "Learn Korean Hanja readings and meanings through words used in Korean."
+          },
+          "ja": {
+            "title": "韓国漢字 · 初級",
+            "description": "韓国漢字の読みと意味を韓国語の単語で学びます。"
+          },
+          "zh-TW": {
+            "title": "韓國漢字 · 初級",
+            "description": "透過實際韓語詞彙學習韓國漢字的讀音和字義。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "한국 한자 초급 50자"
+          },
+          "en-US": {
+            "description": "Korean Hanja · Beginner · 50 characters"
+          },
+          "ja": {
+            "description": "韓国漢字・初級 50字"
+          },
+          "zh-TW": {
+            "description": "韓國漢字・初級 50 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-ko-intermediate",
+      "file": "han-ko-intermediate",
+      "title": "한국 한자 · 중급",
+      "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다.",
+      "language": "한국어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "한국어",
+        "중급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 38,
+      "deckKind": "general",
+      "listSummary": "한국 한자 중급 38자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "한국 한자 · 중급",
+            "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다."
+          },
+          "en-US": {
+            "title": "Korean Hanja · Intermediate",
+            "description": "Learn Korean Hanja readings and meanings through words used in Korean."
+          },
+          "ja": {
+            "title": "韓国漢字 · 中級",
+            "description": "韓国漢字の読みと意味を韓国語の単語で学びます。"
+          },
+          "zh-TW": {
+            "title": "韓國漢字 · 中級",
+            "description": "透過實際韓語詞彙學習韓國漢字的讀音和字義。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "한국 한자 중급 38자"
+          },
+          "en-US": {
+            "description": "Korean Hanja · Intermediate · 38 characters"
+          },
+          "ja": {
+            "description": "韓国漢字・中級 38字"
+          },
+          "zh-TW": {
+            "description": "韓國漢字・中級 38 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-ko-advanced",
+      "file": "han-ko-advanced",
+      "title": "한국 한자 · 고급",
+      "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다.",
+      "language": "한국어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "한국어",
+        "고급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 38,
+      "deckKind": "general",
+      "listSummary": "한국 한자 고급 38자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "한국 한자 · 고급",
+            "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다."
+          },
+          "en-US": {
+            "title": "Korean Hanja · Advanced",
+            "description": "Learn Korean Hanja readings and meanings through words used in Korean."
+          },
+          "ja": {
+            "title": "韓国漢字 · 上級",
+            "description": "韓国漢字の読みと意味を韓国語の単語で学びます。"
+          },
+          "zh-TW": {
+            "title": "韓國漢字 · 進階",
+            "description": "透過實際韓語詞彙學習韓國漢字的讀音和字義。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "한국 한자 고급 38자"
+          },
+          "en-US": {
+            "description": "Korean Hanja · Advanced · 38 characters"
+          },
+          "ja": {
+            "description": "韓国漢字・上級 38字"
+          },
+          "zh-TW": {
+            "description": "韓國漢字・進階 38 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-ja-beginner",
+      "file": "han-ja-beginner",
+      "title": "일본 한자 · 초급",
+      "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다.",
+      "language": "일본어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "일본어",
+        "초급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 50,
+      "deckKind": "general",
+      "listSummary": "일본 한자 초급 50자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "일본 한자 · 초급",
+            "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다."
+          },
+          "en-US": {
+            "title": "Japanese Kanji · Beginner",
+            "description": "Learn on and kun readings through Japanese words."
+          },
+          "ja": {
+            "title": "日本の漢字 · 初級",
+            "description": "実際の日本語の単語で漢字の音読みと訓読みを学びます。"
+          },
+          "zh-TW": {
+            "title": "日本漢字 · 初級",
+            "description": "透過實際日語詞彙學習日本漢字的音讀和訓讀。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "일본 한자 초급 50자"
+          },
+          "en-US": {
+            "description": "Japanese Kanji · Beginner · 50 characters"
+          },
+          "ja": {
+            "description": "日本の漢字・初級 50字"
+          },
+          "zh-TW": {
+            "description": "日本漢字・初級 50 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-ja-intermediate",
+      "file": "han-ja-intermediate",
+      "title": "일본 한자 · 중급",
+      "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다.",
+      "language": "일본어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "일본어",
+        "중급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 38,
+      "deckKind": "general",
+      "listSummary": "일본 한자 중급 38자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "일본 한자 · 중급",
+            "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다."
+          },
+          "en-US": {
+            "title": "Japanese Kanji · Intermediate",
+            "description": "Learn on and kun readings through Japanese words."
+          },
+          "ja": {
+            "title": "日本の漢字 · 中級",
+            "description": "実際の日本語の単語で漢字の音読みと訓読みを学びます。"
+          },
+          "zh-TW": {
+            "title": "日本漢字 · 中級",
+            "description": "透過實際日語詞彙學習日本漢字的音讀和訓讀。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "일본 한자 중급 38자"
+          },
+          "en-US": {
+            "description": "Japanese Kanji · Intermediate · 38 characters"
+          },
+          "ja": {
+            "description": "日本の漢字・中級 38字"
+          },
+          "zh-TW": {
+            "description": "日本漢字・中級 38 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-ja-advanced",
+      "file": "han-ja-advanced",
+      "title": "일본 한자 · 고급",
+      "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다.",
+      "language": "일본어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "일본어",
+        "고급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 38,
+      "deckKind": "general",
+      "listSummary": "일본 한자 고급 38자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "일본 한자 · 고급",
+            "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다."
+          },
+          "en-US": {
+            "title": "Japanese Kanji · Advanced",
+            "description": "Learn on and kun readings through Japanese words."
+          },
+          "ja": {
+            "title": "日本の漢字 · 上級",
+            "description": "実際の日本語の単語で漢字の音読みと訓読みを学びます。"
+          },
+          "zh-TW": {
+            "title": "日本漢字 · 進階",
+            "description": "透過實際日語詞彙學習日本漢字的音讀和訓讀。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "일본 한자 고급 38자"
+          },
+          "en-US": {
+            "description": "Japanese Kanji · Advanced · 38 characters"
+          },
+          "ja": {
+            "description": "日本の漢字・上級 38字"
+          },
+          "zh-TW": {
+            "description": "日本漢字・進階 38 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-zh-cn-beginner",
+      "file": "han-zh-cn-beginner",
+      "title": "중국 본토 한자 · 초급",
+      "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다.",
+      "language": "중국어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "중국어",
+        "초급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 50,
+      "deckKind": "general",
+      "listSummary": "중국 본토 한자 초급 50자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "중국 본토 한자 · 초급",
+            "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다."
+          },
+          "en-US": {
+            "title": "Mainland China Hanzi · Beginner",
+            "description": "Learn standard simplified characters and Mainland Mandarin readings through everyday words."
+          },
+          "ja": {
+            "title": "中国大陸の漢字 · 初級",
+            "description": "実際の語彙で簡体字と中国大陸の普通話の読みを学びます。"
+          },
+          "zh-TW": {
+            "title": "中國大陸漢字 · 初級",
+            "description": "透過實際詞彙學習中國大陸的規範簡化字與普通話讀音。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "중국 본토 한자 초급 50자"
+          },
+          "en-US": {
+            "description": "Mainland China Hanzi · Beginner · 50 characters"
+          },
+          "ja": {
+            "description": "中国大陸の漢字・初級 50字"
+          },
+          "zh-TW": {
+            "description": "中國大陸漢字・初級 50 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-zh-cn-intermediate",
+      "file": "han-zh-cn-intermediate",
+      "title": "중국 본토 한자 · 중급",
+      "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다.",
+      "language": "중국어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "중국어",
+        "중급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 38,
+      "deckKind": "general",
+      "listSummary": "중국 본토 한자 중급 38자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "중국 본토 한자 · 중급",
+            "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다."
+          },
+          "en-US": {
+            "title": "Mainland China Hanzi · Intermediate",
+            "description": "Learn standard simplified characters and Mainland Mandarin readings through everyday words."
+          },
+          "ja": {
+            "title": "中国大陸の漢字 · 中級",
+            "description": "実際の語彙で簡体字と中国大陸の普通話の読みを学びます。"
+          },
+          "zh-TW": {
+            "title": "中國大陸漢字 · 中級",
+            "description": "透過實際詞彙學習中國大陸的規範簡化字與普通話讀音。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "중국 본토 한자 중급 38자"
+          },
+          "en-US": {
+            "description": "Mainland China Hanzi · Intermediate · 38 characters"
+          },
+          "ja": {
+            "description": "中国大陸の漢字・中級 38字"
+          },
+          "zh-TW": {
+            "description": "中國大陸漢字・中級 38 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-zh-cn-advanced",
+      "file": "han-zh-cn-advanced",
+      "title": "중국 본토 한자 · 고급",
+      "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다.",
+      "language": "중국어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "중국어",
+        "고급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 38,
+      "deckKind": "general",
+      "listSummary": "중국 본토 한자 고급 38자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "중국 본토 한자 · 고급",
+            "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다."
+          },
+          "en-US": {
+            "title": "Mainland China Hanzi · Advanced",
+            "description": "Learn standard simplified characters and Mainland Mandarin readings through everyday words."
+          },
+          "ja": {
+            "title": "中国大陸の漢字 · 上級",
+            "description": "実際の語彙で簡体字と中国大陸の普通話の読みを学びます。"
+          },
+          "zh-TW": {
+            "title": "中國大陸漢字 · 進階",
+            "description": "透過實際詞彙學習中國大陸的規範簡化字與普通話讀音。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "중국 본토 한자 고급 38자"
+          },
+          "en-US": {
+            "description": "Mainland China Hanzi · Advanced · 38 characters"
+          },
+          "ja": {
+            "description": "中国大陸の漢字・上級 38字"
+          },
+          "zh-TW": {
+            "description": "中國大陸漢字・進階 38 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-zh-tw-beginner",
+      "file": "han-zh-tw-beginner",
+      "title": "대만 한자 · 초급",
+      "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다.",
+      "language": "중국어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "중국어",
+        "초급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 50,
+      "deckKind": "general",
+      "listSummary": "대만 한자 초급 50자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "대만 한자 · 초급",
+            "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다."
+          },
+          "en-US": {
+            "title": "Taiwan Hanzi · Beginner",
+            "description": "Learn Taiwan’s traditional characters and Mandarin readings with Zhuyin and Pinyin."
+          },
+          "ja": {
+            "title": "台湾の漢字 · 初級",
+            "description": "台湾の繁体字の読みを注音符号とピンインで学びます。"
+          },
+          "zh-TW": {
+            "title": "臺灣漢字 · 初級",
+            "description": "透過實際詞彙學習臺灣的標準繁體字、注音與拼音。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "대만 한자 초급 50자"
+          },
+          "en-US": {
+            "description": "Taiwan Hanzi · Beginner · 50 characters"
+          },
+          "ja": {
+            "description": "台湾の漢字・初級 50字"
+          },
+          "zh-TW": {
+            "description": "臺灣漢字・初級 50 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-zh-tw-intermediate",
+      "file": "han-zh-tw-intermediate",
+      "title": "대만 한자 · 중급",
+      "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다.",
+      "language": "중국어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "중국어",
+        "중급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 38,
+      "deckKind": "general",
+      "listSummary": "대만 한자 중급 38자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "대만 한자 · 중급",
+            "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다."
+          },
+          "en-US": {
+            "title": "Taiwan Hanzi · Intermediate",
+            "description": "Learn Taiwan’s traditional characters and Mandarin readings with Zhuyin and Pinyin."
+          },
+          "ja": {
+            "title": "台湾の漢字 · 中級",
+            "description": "台湾の繁体字の読みを注音符号とピンインで学びます。"
+          },
+          "zh-TW": {
+            "title": "臺灣漢字 · 中級",
+            "description": "透過實際詞彙學習臺灣的標準繁體字、注音與拼音。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "대만 한자 중급 38자"
+          },
+          "en-US": {
+            "description": "Taiwan Hanzi · Intermediate · 38 characters"
+          },
+          "ja": {
+            "description": "台湾の漢字・中級 38字"
+          },
+          "zh-TW": {
+            "description": "臺灣漢字・中級 38 字"
+          }
+        }
+      }
+    },
+    {
+      "id": "builtin-han-zh-tw-advanced",
+      "file": "han-zh-tw-advanced",
+      "title": "대만 한자 · 고급",
+      "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다.",
+      "language": "중국어",
+      "topics": [
+        "한자",
+        "문자·부수",
+        "중국어",
+        "고급"
+      ],
+      "listedAt": "2026-12-10T15:30:35+09:00",
+      "cardCount": 38,
+      "deckKind": "general",
+      "listSummary": "대만 한자 고급 38자",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "대만 한자 · 고급",
+            "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다."
+          },
+          "en-US": {
+            "title": "Taiwan Hanzi · Advanced",
+            "description": "Learn Taiwan’s traditional characters and Mandarin readings with Zhuyin and Pinyin."
+          },
+          "ja": {
+            "title": "台湾の漢字 · 上級",
+            "description": "台湾の繁体字の読みを注音符号とピンインで学びます。"
+          },
+          "zh-TW": {
+            "title": "臺灣漢字 · 進階",
+            "description": "透過實際詞彙學習臺灣的標準繁體字、注音與拼音。"
+          }
+        }
+      },
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "대만 한자 고급 38자"
+          },
+          "en-US": {
+            "description": "Taiwan Hanzi · Advanced · 38 characters"
+          },
+          "ja": {
+            "description": "台湾の漢字・上級 38字"
+          },
+          "zh-TW": {
+            "description": "臺灣漢字・進階 38 字"
+          }
+        }
+      }
     }
   ],
   "starterIds": [
