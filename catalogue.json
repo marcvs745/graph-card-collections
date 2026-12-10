@@ -10232,7 +10232,7 @@
     {
       "id": "builtin-han-ko-ja-tw-beginner",
       "file": "han-ko-ja-tw-beginner",
-      "title": "한·일·대만 한자 · 초급",
+      "title": "한자 · 초급",
       "description": "같은 글자를 한 장에서 비교합니다. 카드에 수록된 지역의 읽기와 용례를 확인할 수 있습니다.",
       "language": "한자",
       "topics": [
@@ -10247,19 +10247,19 @@
         "sourceLocale": "ko",
         "translations": {
           "ko": {
-            "title": "한·일·대만 한자 · 초급",
+            "title": "한자 · 초급",
             "description": "같은 글자를 한 장에서 비교합니다. 카드에 수록된 지역의 읽기와 용례를 확인할 수 있습니다."
           },
           "en-US": {
-            "title": "Hanja, Kanji and Taiwan Hanzi · Beginner",
+            "title": "Han Characters · Beginner",
             "description": "Compare each character on one card. See the readings and examples available for each region."
           },
           "ja": {
-            "title": "韓国・日本・台湾の漢字 · 初級",
+            "title": "漢字 · 初級",
             "description": "同じ字を一枚で比較し、収録されている地域ごとの読み方と用例を確認できます。"
           },
           "zh-TW": {
-            "title": "韓日臺漢字 · 初級",
+            "title": "漢字 · 初級",
             "description": "每張卡片收錄一個漢字，可比較卡片所列地區的讀音與用例。"
           }
         }
@@ -10286,7 +10286,7 @@
     {
       "id": "builtin-han-ko-ja-tw-intermediate",
       "file": "han-ko-ja-tw-intermediate",
-      "title": "한·일·대만 한자 · 중급",
+      "title": "한자 · 중급",
       "description": "같은 글자를 한 장에서 비교합니다. 카드에 수록된 지역의 읽기와 용례를 확인할 수 있습니다.",
       "language": "한자",
       "topics": [
@@ -10301,19 +10301,19 @@
         "sourceLocale": "ko",
         "translations": {
           "ko": {
-            "title": "한·일·대만 한자 · 중급",
+            "title": "한자 · 중급",
             "description": "같은 글자를 한 장에서 비교합니다. 카드에 수록된 지역의 읽기와 용례를 확인할 수 있습니다."
           },
           "en-US": {
-            "title": "Hanja, Kanji and Taiwan Hanzi · Intermediate",
+            "title": "Han Characters · Intermediate",
             "description": "Compare each character on one card. See the readings and examples available for each region."
           },
           "ja": {
-            "title": "韓国・日本・台湾の漢字 · 中級",
+            "title": "漢字 · 中級",
             "description": "同じ字を一枚で比較し、収録されている地域ごとの読み方と用例を確認できます。"
           },
           "zh-TW": {
-            "title": "韓日臺漢字 · 中級",
+            "title": "漢字 · 中級",
             "description": "每張卡片收錄一個漢字，可比較卡片所列地區的讀音與用例。"
           }
         }
@@ -10340,7 +10340,7 @@
     {
       "id": "builtin-han-ko-ja-tw-advanced",
       "file": "han-ko-ja-tw-advanced",
-      "title": "한·일·대만 한자 · 고급",
+      "title": "한자 · 고급",
       "description": "같은 글자를 한 장에서 비교합니다. 카드에 수록된 지역의 읽기와 용례를 확인할 수 있습니다.",
       "language": "한자",
       "topics": [
@@ -10355,19 +10355,19 @@
         "sourceLocale": "ko",
         "translations": {
           "ko": {
-            "title": "한·일·대만 한자 · 고급",
+            "title": "한자 · 고급",
             "description": "같은 글자를 한 장에서 비교합니다. 카드에 수록된 지역의 읽기와 용례를 확인할 수 있습니다."
           },
           "en-US": {
-            "title": "Hanja, Kanji and Taiwan Hanzi · Advanced",
+            "title": "Han Characters · Advanced",
             "description": "Compare each character on one card. See the readings and examples available for each region."
           },
           "ja": {
-            "title": "韓国・日本・台湾の漢字 · 上級",
+            "title": "漢字 · 上級",
             "description": "同じ字を一枚で比較し、収録されている地域ごとの読み方と用例を確認できます。"
           },
           "zh-TW": {
-            "title": "韓日臺漢字 · 進階",
+            "title": "漢字 · 進階",
             "description": "每張卡片收錄一個漢字，可比較卡片所列地區的讀音與用例。"
           }
         }
