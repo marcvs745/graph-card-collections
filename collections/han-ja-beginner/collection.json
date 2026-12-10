@@ -1,0 +1,1748 @@
+{
+  "protocolVersion": 2,
+  "collectionId": "builtin-han-ja-beginner",
+  "contentVersion": "han-regional-1",
+  "title": "일본 한자 · 초급",
+  "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다.\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nJames William Breen / Electronic Dictionary Research and Development Group · [KANJIDIC2 and JMdict 2026-12-07](https://www.edrdg.org/) · [EDRDG licence and CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)",
+  "localization": {
+    "sourceLocale": "ko",
+    "translations": {
+      "ko": {
+        "title": "일본 한자 · 초급",
+        "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다.\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nJames William Breen / Electronic Dictionary Research and Development Group · [KANJIDIC2 and JMdict 2026-12-07](https://www.edrdg.org/) · [EDRDG licence and CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)"
+      },
+      "en-US": {
+        "title": "Japanese Kanji · Beginner",
+        "description": "Learn on and kun readings through Japanese words.\n\nSources and terms\n\nCharacters and examples were selected using the sources below. Explanations and translations were newly written.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nJames William Breen / Electronic Dictionary Research and Development Group · [KANJIDIC2 and JMdict 2026-12-07](https://www.edrdg.org/) · [EDRDG licence and CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)"
+      },
+      "ja": {
+        "title": "日本の漢字 · 初級",
+        "description": "実際の日本語の単語で漢字の音読みと訓読みを学びます。\n\n資料と利用条件\n\n以下の資料で表記と読みを照合して収録字と用例を選び、意味と訳を新しく執筆しました。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nJames William Breen / Electronic Dictionary Research and Development Group · [KANJIDIC2 and JMdict 2026-12-07](https://www.edrdg.org/) · [EDRDG licence and CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)"
+      },
+      "zh-TW": {
+        "title": "日本漢字 · 初級",
+        "description": "透過實際日語詞彙學習日本漢字的音讀和訓讀。\n\n資料與使用條款\n\n以以下資料核對字形與讀音後選錄字詞，字義與譯文均另外撰寫。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nJames William Breen / Electronic Dictionary Research and Development Group · [KANJIDIC2 and JMdict 2026-12-07](https://www.edrdg.org/) · [EDRDG licence and CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)"
+      }
+    }
+  },
+  "publishedAt": "2026-12-10T15:28:25+09:00",
+  "topics": [
+    "한자",
+    "문자·부수",
+    "일본어",
+    "초급"
+  ],
+  "viewMode": "both",
+  "assets": [],
+  "customRelations": [
+    {
+      "id": "custom:han-component",
+      "label": "구성 요소",
+      "localizedLabels": {
+        "ko": "구성 요소",
+        "en-US": "Component",
+        "ja": "構成要素",
+        "zh-TW": "構件"
+      }
+    },
+    {
+      "id": "custom:han-opposite",
+      "label": "반대말",
+      "localizedLabels": {
+        "ko": "반대말",
+        "en-US": "Opposite",
+        "ja": "反対",
+        "zh-TW": "相反"
+      }
+    },
+    {
+      "id": "custom:han-compound",
+      "label": "같은 단어에서 쓰임",
+      "localizedLabels": {
+        "ko": "같은 단어에서 쓰임",
+        "en-US": "Used in the same word",
+        "ja": "同じ語に使われる",
+        "zh-TW": "用於同一詞語"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "cardId": "han-6c34",
+      "title": "水",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**みず / スイ** · 물\n\n水 みず · 물\n\n海水 かいすい · 바닷물\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C34) · [EDRDG·JMdict · 水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B0%B4) · [EDRDG·JMdict · 海水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7%E6%B0%B4)",
+      "summary": "마시거나 씻는 데 쓰는 투명한 액체",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**みず / スイ** · 물\n\n水 みず · 물\n\n海水 かいすい · 바닷물\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C34) · [EDRDG·JMdict · 水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B0%B4) · [EDRDG·JMdict · 海水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7%E6%B0%B4)",
+            "summary": "마시거나 씻는 데 쓰는 투명한 액체"
+          },
+          "en-US": {
+            "description": "**みず / スイ** · water\n\n水 みず · water, especially cool or cold water\n\n海水 かいすい · water from the sea\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C34) · [EDRDG·JMdict · 水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B0%B4) · [EDRDG·JMdict · 海水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7%E6%B0%B4)",
+            "summary": "The clear liquid people drink and wash with"
+          },
+          "ja": {
+            "description": "**みず / スイ** · 水\n\n水 みず · 飲んだり洗ったりする水\n\n海水 かいすい · 海の塩分を含んだ水\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C34) · [EDRDG·JMdict · 水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B0%B4) · [EDRDG·JMdict · 海水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7%E6%B0%B4)",
+            "summary": "飲んだり洗い物をしたりするのに使う透明な液体"
+          },
+          "zh-TW": {
+            "description": "**みず / スイ** · 水\n\n水 みず · 水，尤其指涼水或冷水\n\n海水 かいすい · 海中的鹹水\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C34) · [EDRDG·JMdict · 水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B0%B4) · [EDRDG·JMdict · 海水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7%E6%B0%B4)",
+            "summary": "可飲用或清洗物品的透明液體"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-6d77"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6cb3",
+      "title": "河",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**カ** · 강\n\n運河 うんが · 운하\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CB3) · [EDRDG·JMdict · 運河](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%8B%E6%B2%B3)",
+      "summary": "육지에서 물이 한 줄기로 모여 흐르는 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**カ** · 강\n\n運河 うんが · 운하\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CB3) · [EDRDG·JMdict · 運河](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%8B%E6%B2%B3)",
+            "summary": "육지에서 물이 한 줄기로 모여 흐르는 곳"
+          },
+          "en-US": {
+            "description": "**カ** · a river\n\n運河 うんが · a human-made waterway for boats\n\nLook for the `氵` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CB3) · [EDRDG·JMdict · 運河](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%8B%E6%B2%B3)",
+            "summary": "A natural channel along which a stream flows"
+          },
+          "ja": {
+            "description": "**カ** · 川、大きな川\n\n運河 うんが · 船が通れるよう人の手で造った水路\n\nこの字の中から `氵` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CB3) · [EDRDG·JMdict · 運河](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%8B%E6%B2%B3)",
+            "summary": "陸地を流れ下る自然の流れ"
+          },
+          "zh-TW": {
+            "description": "**カ** · 河流\n\n運河 うんが · 人工開鑿、可供船隻通行的水道\n\n在這個字裡找出 `氵` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CB3) · [EDRDG·JMdict · 運河](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E9%81%8B%E6%B2%B3)",
+            "summary": "在陸地上匯流而下的天然水道"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6c34"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6d77",
+      "title": "海",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**うみ / カイ** · 바다\n\n海 うみ · 바다\n\n海水 かいすい · 바닷물\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D77) · [EDRDG·JMdict · 海](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7) · [EDRDG·JMdict · 海水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7%E6%B0%B4)",
+      "summary": "육지를 둘러싼 짠물이 넓게 펼쳐진 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**うみ / カイ** · 바다\n\n海 うみ · 바다\n\n海水 かいすい · 바닷물\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D77) · [EDRDG·JMdict · 海](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7) · [EDRDG·JMdict · 海水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7%E6%B0%B4)",
+            "summary": "육지를 둘러싼 짠물이 넓게 펼쳐진 곳"
+          },
+          "en-US": {
+            "description": "**うみ / カイ** · the sea\n\n海 うみ · the sea, a wide area of salt water\n\n海水 かいすい · water from the sea\n\nLook for the `氵` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D77) · [EDRDG·JMdict · 海](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7) · [EDRDG·JMdict · 海水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7%E6%B0%B4)",
+            "summary": "A wide expanse of salt water around the land"
+          },
+          "ja": {
+            "description": "**うみ / カイ** · 海\n\n海 うみ · 塩水が広くたまった海\n\n海水 かいすい · 海の塩分を含んだ水\n\nこの字の中から `氵` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D77) · [EDRDG·JMdict · 海](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7) · [EDRDG·JMdict · 海水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7%E6%B0%B4)",
+            "summary": "陸地の周りに広がる塩分を含んだ水域"
+          },
+          "zh-TW": {
+            "description": "**うみ / カイ** · 海\n\n海 うみ · 廣闊的鹹水水域\n\n海水 かいすい · 海中的鹹水\n\n在這個字裡找出 `氵` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D77) · [EDRDG·JMdict · 海](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7) · [EDRDG·JMdict · 海水](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B5%B7%E6%B0%B4)",
+            "summary": "環繞陸地的廣闊鹹水水域"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6c34"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-6c34"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6d0b",
+      "title": "洋",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ヨウ** · 큰 바다\n\n太平洋 たいへいよう · 태평양\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D0B) · [EDRDG·JMdict · 太平洋](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E5%B9%B3%E6%B4%8B)",
+      "summary": "태평양처럼 대륙 사이에 걸쳐 펼쳐진 큰 바다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ヨウ** · 큰 바다\n\n太平洋 たいへいよう · 태평양\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D0B) · [EDRDG·JMdict · 太平洋](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E5%B9%B3%E6%B4%8B)",
+            "summary": "태평양처럼 대륙 사이에 걸쳐 펼쳐진 큰 바다"
+          },
+          "en-US": {
+            "description": "**ヨウ** · an ocean\n\n太平洋 たいへいよう · the Pacific Ocean\n\nLook for the `氵` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D0B) · [EDRDG·JMdict · 太平洋](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E5%B9%B3%E6%B4%8B)",
+            "summary": "An immense body of salt water between continents, such as the Pacific"
+          },
+          "ja": {
+            "description": "**ヨウ** · 大洋\n\n太平洋 たいへいよう · アジアやオーストラリアと南北アメリカの間の大洋\n\nこの字の中から `氵` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D0B) · [EDRDG·JMdict · 太平洋](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E5%B9%B3%E6%B4%8B)",
+            "summary": "大陸の間に広がる特に巨大な塩水の領域"
+          },
+          "zh-TW": {
+            "description": "**ヨウ** · 大洋\n\n太平洋 たいへいよう · 位於亞洲、大洋洲與南北美洲之間的太平洋\n\n在這個字裡找出 `氵` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D0B) · [EDRDG·JMdict · 太平洋](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%AA%E5%B9%B3%E6%B4%8B)",
+            "summary": "橫跨大陸之間一望無際的鹹水水域"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6c34"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4eba",
+      "title": "人",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ひと / ジン** · 사람\n\n人 ひと · 사람\n\n日本人 にほんじん · 일본인\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EBA) · [EDRDG·JMdict · 人](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%BA) · [EDRDG·JMdict · 日本人](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A5%E6%9C%AC%E4%BA%BA)",
+      "summary": "인구를 셀 때 한 명으로 세는 존재",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ひと / ジン** · 사람\n\n人 ひと · 사람\n\n日本人 にほんじん · 일본인\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EBA) · [EDRDG·JMdict · 人](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%BA) · [EDRDG·JMdict · 日本人](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A5%E6%9C%AC%E4%BA%BA)",
+            "summary": "인구를 셀 때 한 명으로 세는 존재"
+          },
+          "en-US": {
+            "description": "**ひと / ジン** · a person\n\n人 ひと · an individual\n\n日本人 にほんじん · a person from Japan\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EBA) · [EDRDG·JMdict · 人](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%BA) · [EDRDG·JMdict · 日本人](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A5%E6%9C%AC%E4%BA%BA)",
+            "summary": "An individual counted as one member of the population"
+          },
+          "ja": {
+            "description": "**ひと / ジン** · 人\n\n人 ひと · 一人の人\n\n日本人 にほんじん · 日本の出身者\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EBA) · [EDRDG·JMdict · 人](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%BA) · [EDRDG·JMdict · 日本人](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A5%E6%9C%AC%E4%BA%BA)",
+            "summary": "住民の数を調べる際に一名として数える存在"
+          },
+          "zh-TW": {
+            "description": "**ひと / ジン** · 人\n\n人 ひと · 一個人\n\n日本人 にほんじん · 日本人\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EBA) · [EDRDG·JMdict · 人](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%BA) · [EDRDG·JMdict · 日本人](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A5%E6%9C%AC%E4%BA%BA)",
+            "summary": "統計居民數量時可以用「一名」計數的個體"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4f11",
+      "title": "休",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**やす（む） / キュウ** · 쉬다\n\n休む やすむ · 쉬다\n\n休憩 きゅうけい · 휴식\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F11) · [EDRDG·JMdict · 休む](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%91%E3%82%80) · [EDRDG·JMdict · 休憩](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%91%E6%86%A9)",
+      "summary": "하던 일을 잠시 멈추어 몸이나 마음을 쉬게 함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**やす（む） / キュウ** · 쉬다\n\n休む やすむ · 쉬다\n\n休憩 きゅうけい · 휴식\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F11) · [EDRDG·JMdict · 休む](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%91%E3%82%80) · [EDRDG·JMdict · 休憩](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%91%E6%86%A9)",
+            "summary": "하던 일을 잠시 멈추어 몸이나 마음을 쉬게 함"
+          },
+          "en-US": {
+            "description": "**やす（む） / キュウ** · to rest or take a break\n\n休む やすむ · to pause and rest\n\n休憩 きゅうけい · a pause to rest\n\nLook for the `亻` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F11) · [EDRDG·JMdict · 休む](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%91%E3%82%80) · [EDRDG·JMdict · 休憩](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%91%E6%86%A9)",
+            "summary": "Pausing an activity to recover physically or mentally"
+          },
+          "ja": {
+            "description": "**やす（む） / キュウ** · 休む、休憩する\n\n休む やすむ · 仕事などを中断して休む\n\n休憩 きゅうけい · 仕事や授業の合間に休むこと\n\nこの字の中から `亻` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F11) · [EDRDG·JMdict · 休む](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%91%E3%82%80) · [EDRDG·JMdict · 休憩](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%91%E6%86%A9)",
+            "summary": "作業を一時中断して心や体を回復させること"
+          },
+          "zh-TW": {
+            "description": "**やす（む） / キュウ** · 休息、暫歇\n\n休む やすむ · 暫停工作等活動，休息一下\n\n休憩 きゅうけい · 活動中途的休息\n\n在這個字裡找出 `亻` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F11) · [EDRDG·JMdict · 休む](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%91%E3%82%80) · [EDRDG·JMdict · 休憩](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BC%91%E6%86%A9)",
+            "summary": "暫停手邊的活動，讓身心恢復"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-4eba"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4f4f",
+      "title": "住",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**す（む） / ジュウ** · 살다, 머무르다\n\n住む すむ · 살다\n\n住所 じゅうしょ · 주소\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F4F) · [EDRDG·JMdict · 住む](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E3%82%80) · [EDRDG·JMdict · 住所](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%89%80)",
+      "summary": "어떤 곳을 생활의 터전으로 삼아 지냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**す（む） / ジュウ** · 살다, 머무르다\n\n住む すむ · 살다\n\n住所 じゅうしょ · 주소\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F4F) · [EDRDG·JMdict · 住む](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E3%82%80) · [EDRDG·JMdict · 住所](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%89%80)",
+            "summary": "어떤 곳을 생활의 터전으로 삼아 지냄"
+          },
+          "en-US": {
+            "description": "**す（む） / ジュウ** · to live somewhere\n\n住む すむ · to make one's home in a place\n\n住所 じゅうしょ · a home or business address\n\nLook for the `亻` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F4F) · [EDRDG·JMdict · 住む](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E3%82%80) · [EDRDG·JMdict · 住所](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%89%80)",
+            "summary": "Making a place one's home"
+          },
+          "ja": {
+            "description": "**す（む） / ジュウ** · 住む\n\n住む すむ · ある場所を住まいにする\n\n住所 じゅうしょ · 住宅や事業所などの所在地\n\nこの字の中から `亻` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F4F) · [EDRDG·JMdict · 住む](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E3%82%80) · [EDRDG·JMdict · 住所](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%89%80)",
+            "summary": "ある場所を生活の拠点にすること"
+          },
+          "zh-TW": {
+            "description": "**す（む） / ジュウ** · 居住\n\n住む すむ · 在某處居住\n\n住所 じゅうしょ · 住家或營業場所的地址\n\n在這個字裡找出 `亻` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F4F) · [EDRDG·JMdict · 住む](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E3%82%80) · [EDRDG·JMdict · 住所](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%8F%E6%89%80)",
+            "summary": "把某個地方當作日常生活的居所"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-4eba"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4f53",
+      "title": "体",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**からだ / タイ** · 몸\n\n体 からだ · 몸\n\n体温 たいおん · 체온\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F53) · [EDRDG·JMdict · 体](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%93) · [EDRDG·JMdict · 体温](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%93%E6%B8%A9)",
+      "summary": "머리와 팔다리를 비롯한 몸 전체",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**からだ / タイ** · 몸\n\n体 からだ · 몸\n\n体温 たいおん · 체온\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F53) · [EDRDG·JMdict · 体](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%93) · [EDRDG·JMdict · 体温](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%93%E6%B8%A9)",
+            "summary": "머리와 팔다리를 비롯한 몸 전체"
+          },
+          "en-US": {
+            "description": "**からだ / タイ** · the body\n\n体 からだ · the physical body\n\n体温 たいおん · the temperature of the body\n\nLook for the `亻` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F53) · [EDRDG·JMdict · 体](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%93) · [EDRDG·JMdict · 体温](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%93%E6%B8%A9)",
+            "summary": "The whole physical form, including the head and limbs"
+          },
+          "ja": {
+            "description": "**からだ / タイ** · からだ\n\n体 からだ · 頭や胴、手足を含む体\n\n体温 たいおん · 体の温度\n\nこの字の中から `亻` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F53) · [EDRDG·JMdict · 体](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%93) · [EDRDG·JMdict · 体温](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%93%E6%B8%A9)",
+            "summary": "頭や手足まで含めたからだ"
+          },
+          "zh-TW": {
+            "description": "**からだ / タイ** · 身體\n\n体 からだ · 包含頭部與四肢等在內的身體\n\n体温 たいおん · 身體的溫度\n\n在這個字裡找出 `亻` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F53) · [EDRDG·JMdict · 体](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%93) · [EDRDG·JMdict · 体温](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BD%93%E6%B8%A9)",
+            "summary": "包含頭部和四肢在內的整個身軀"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-4eba"
+        }
+      ]
+    },
+    {
+      "cardId": "han-624b",
+      "title": "手",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**て** · 손\n\n手 て · 손\n\n手袋 てぶくろ · 장갑\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=624B) · [EDRDG·JMdict · 手](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%8B) · [EDRDG·JMdict · 手袋](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%8B%E8%A2%8B)",
+      "summary": "팔 끝에 있어 물건을 잡는 신체 부위",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**て** · 손\n\n手 て · 손\n\n手袋 てぶくろ · 장갑\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=624B) · [EDRDG·JMdict · 手](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%8B) · [EDRDG·JMdict · 手袋](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%8B%E8%A2%8B)",
+            "summary": "팔 끝에 있어 물건을 잡는 신체 부위"
+          },
+          "en-US": {
+            "description": "**て** · a hand\n\n手 て · the hand at the end of the arm\n\n手袋 てぶくろ · a glove or mitten\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=624B) · [EDRDG·JMdict · 手](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%8B) · [EDRDG·JMdict · 手袋](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%8B%E8%A2%8B)",
+            "summary": "The part at the end of the arm used to grasp things"
+          },
+          "ja": {
+            "description": "**て** · 手\n\n手 て · 腕の先にある手\n\n手袋 てぶくろ · 手を覆って保護する衣類\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=624B) · [EDRDG·JMdict · 手](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%8B) · [EDRDG·JMdict · 手袋](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%8B%E8%A2%8B)",
+            "summary": "腕の先にあり、物をつかむ部位"
+          },
+          "zh-TW": {
+            "description": "**て** · 手\n\n手 て · 手臂末端的手\n\n手袋 てぶくろ · 戴在手上以保護雙手的衣物\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=624B) · [EDRDG·JMdict · 手](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%8B) · [EDRDG·JMdict · 手袋](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%8B%E8%A2%8B)",
+            "summary": "位於上肢末端、能抓住物品的部位"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6253",
+      "title": "打",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**う（つ）** · 치다\n\n打つ うつ · 치다\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6253) · [EDRDG·JMdict · 打つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%93%E3%81%A4)",
+      "summary": "손이나 도구로 어떤 물체에 힘을 가함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**う（つ）** · 치다\n\n打つ うつ · 치다\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6253) · [EDRDG·JMdict · 打つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%93%E3%81%A4)",
+            "summary": "손이나 도구로 어떤 물체에 힘을 가함"
+          },
+          "en-US": {
+            "description": "**う（つ）** · to strike or hit\n\n打つ うつ · to hit or strike something\n\nLook for the `扌` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6253) · [EDRDG·JMdict · 打つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%93%E3%81%A4)",
+            "summary": "Bringing a hand or tool against something with force"
+          },
+          "ja": {
+            "description": "**う（つ）** · 打つ\n\n打つ うつ · 物に力を加えてたたく\n\nこの字の中から `扌` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6253) · [EDRDG·JMdict · 打つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%93%E3%81%A4)",
+            "summary": "手や道具を物に勢いよく当てる動作"
+          },
+          "zh-TW": {
+            "description": "**う（つ）** · 擊打\n\n打つ うつ · 出力敲擊某物\n\n在這個字裡找出 `扌` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6253) · [EDRDG·JMdict · 打つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%89%93%E3%81%A4)",
+            "summary": "用手或工具對物體施加撞擊力"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-624b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6301",
+      "title": "持",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**も（つ）** · 들다, 지니다\n\n持つ もつ · 들다, 갖고 있다\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6301) · [EDRDG·JMdict · 持つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%81%E3%81%A4)",
+      "summary": "물건을 손에 쥐거나 몸에 지니고 다님",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**も（つ）** · 들다, 지니다\n\n持つ もつ · 들다, 갖고 있다\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6301) · [EDRDG·JMdict · 持つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%81%E3%81%A4)",
+            "summary": "물건을 손에 쥐거나 몸에 지니고 다님"
+          },
+          "en-US": {
+            "description": "**も（つ）** · to hold or carry\n\n持つ もつ · to hold in the hand or carry along\n\nLook for the `扌` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6301) · [EDRDG·JMdict · 持つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%81%E3%81%A4)",
+            "summary": "Keeping something in one's hand or carrying it along"
+          },
+          "ja": {
+            "description": "**も（つ）** · 持つ、携える\n\n持つ もつ · 手に取って握ったり携えたりする\n\nこの字の中から `扌` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6301) · [EDRDG·JMdict · 持つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%81%E3%81%A4)",
+            "summary": "物を手に取って携えていること"
+          },
+          "zh-TW": {
+            "description": "**も（つ）** · 拿著、攜帶\n\n持つ もつ · 拿在手上或隨身攜帶\n\n在這個字裡找出 `扌` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6301) · [EDRDG·JMdict · 持つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%81%E3%81%A4)",
+            "summary": "把東西拿在手中或帶在身上"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-624b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6307",
+      "title": "指",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ゆび / さ（す）** · 손가락, 가리키다\n\n指 ゆび · 손가락\n\n指す さす · 가리키다\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6307) · [EDRDG·JMdict · 指](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%87) · [EDRDG·JMdict · 指す](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%87%E3%81%99)",
+      "summary": "손바닥 끝의 다섯 부분, 또는 그중 하나로 방향을 알리는 동작",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ゆび / さ（す）** · 손가락, 가리키다\n\n指 ゆび · 손가락\n\n指す さす · 가리키다\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6307) · [EDRDG·JMdict · 指](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%87) · [EDRDG·JMdict · 指す](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%87%E3%81%99)",
+            "summary": "손바닥 끝의 다섯 부분, 또는 그중 하나로 방향을 알리는 동작"
+          },
+          "en-US": {
+            "description": "**ゆび / さ（す）** · a digit or the act of pointing\n\n指 ゆび · a finger\n\n指す さす · to show a direction by pointing\n\nLook for the `扌` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6307) · [EDRDG·JMdict · 指](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%87) · [EDRDG·JMdict · 指す](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%87%E3%81%99)",
+            "summary": "One of the five digits of a hand, or using one to show direction"
+          },
+          "ja": {
+            "description": "**ゆび / さ（す）** · 指、指し示すこと\n\n指 ゆび · 手の先の指\n\n指す さす · 指などで方向を示す\n\nこの字の中から `扌` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6307) · [EDRDG·JMdict · 指](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%87) · [EDRDG·JMdict · 指す](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%87%E3%81%99)",
+            "summary": "手の先の五つの部分、またはその一つで方向を示すこと"
+          },
+          "zh-TW": {
+            "description": "**ゆび / さ（す）** · 手指，或指向某處\n\n指 ゆび · 手指\n\n指す さす · 用手指等指出方向\n\n在這個字裡找出 `扌` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6307) · [EDRDG·JMdict · 指](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%87) · [EDRDG·JMdict · 指す](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%8C%87%E3%81%99)",
+            "summary": "手掌末端的五個部位之一，也可用來示意方向"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-624b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6728",
+      "title": "木",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**き / モク** · 나무\n\n木 き · 나무\n\n木材 もくざい · 목재\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6728) · [EDRDG·JMdict · 木](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8) · [EDRDG·JMdict · 木材](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E6%9D%90)",
+      "summary": "줄기가 단단하고 가지를 내는 식물",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**き / モク** · 나무\n\n木 き · 나무\n\n木材 もくざい · 목재\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6728) · [EDRDG·JMdict · 木](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8) · [EDRDG·JMdict · 木材](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E6%9D%90)",
+            "summary": "줄기가 단단하고 가지를 내는 식물"
+          },
+          "en-US": {
+            "description": "**き / モク** · a tree or wood\n\n木 き · a tree\n\n木材 もくざい · wood used as material\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6728) · [EDRDG·JMdict · 木](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8) · [EDRDG·JMdict · 木材](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E6%9D%90)",
+            "summary": "A plant with a hard trunk and branches"
+          },
+          "ja": {
+            "description": "**き / モク** · 木、木材\n\n木 き · 幹や枝を伸ばす木\n\n木材 もくざい · 材料として使う木\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6728) · [EDRDG·JMdict · 木](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8) · [EDRDG·JMdict · 木材](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E6%9D%90)",
+            "summary": "硬い幹があり、枝を伸ばす植物"
+          },
+          "zh-TW": {
+            "description": "**き / モク** · 樹木、木材\n\n木 き · 長出樹幹與枝條的樹\n\n木材 もくざい · 用作材料的木頭\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6728) · [EDRDG·JMdict · 木](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8) · [EDRDG·JMdict · 木材](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%A8%E6%9D%90)",
+            "summary": "有堅硬樹幹並會長出枝條的植物"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6797",
+      "title": "林",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**はやし / リン** · 수풀\n\n林 はやし · 수풀\n\n森林 しんりん · 숲\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6797) · [EDRDG·JMdict · 林](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9E%97) · [EDRDG·JMdict · 森林](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A3%AE%E6%9E%97)",
+      "summary": "여러 그루의 나무가 한곳에 모여 자라는 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**はやし / リン** · 수풀\n\n林 はやし · 수풀\n\n森林 しんりん · 숲\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6797) · [EDRDG·JMdict · 林](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9E%97) · [EDRDG·JMdict · 森林](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A3%AE%E6%9E%97)",
+            "summary": "여러 그루의 나무가 한곳에 모여 자라는 곳"
+          },
+          "en-US": {
+            "description": "**はやし / リン** · a grove or woodland\n\n林 はやし · a grove or wood\n\n森林 しんりん · a forest with many trees\n\nLook for the `木` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6797) · [EDRDG·JMdict · 林](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9E%97) · [EDRDG·JMdict · 森林](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A3%AE%E6%9E%97)",
+            "summary": "A place where many trees grow close together"
+          },
+          "ja": {
+            "description": "**はやし / リン** · 林\n\n林 はやし · 木の集まった林\n\n森林 しんりん · 多くの木が生い茂った森林\n\nこの字の中から `木` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6797) · [EDRDG·JMdict · 林](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9E%97) · [EDRDG·JMdict · 森林](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A3%AE%E6%9E%97)",
+            "summary": "多くの木が集まって生えている場所"
+          },
+          "zh-TW": {
+            "description": "**はやし / リン** · 樹林\n\n林 はやし · 樹木成群的地方\n\n森林 しんりん · 樹木茂密的森林\n\n在這個字裡找出 `木` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6797) · [EDRDG·JMdict · 林](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9E%97) · [EDRDG·JMdict · 森林](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%A3%AE%E6%9E%97)",
+            "summary": "許多樹木聚集生長的地方"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6728"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6821",
+      "title": "校",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**コウ** · 학교\n\n学校 がっこう · 학교\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6821) · [EDRDG·JMdict · 学校](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%A6%E6%A0%A1)",
+      "summary": "학생이 다니며 수업을 받는 기관",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**コウ** · 학교\n\n学校 がっこう · 학교\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6821) · [EDRDG·JMdict · 学校](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%A6%E6%A0%A1)",
+            "summary": "학생이 다니며 수업을 받는 기관"
+          },
+          "en-US": {
+            "description": "**コウ** · a school\n\n学校 がっこう · an institution for schooling\n\nLook for the `木` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6821) · [EDRDG·JMdict · 学校](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%A6%E6%A0%A1)",
+            "summary": "An institution students attend to take classes"
+          },
+          "ja": {
+            "description": "**コウ** · 学校\n\n学校 がっこう · 子どもや学生が学ぶ教育機関\n\nこの字の中から `木` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6821) · [EDRDG·JMdict · 学校](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%A6%E6%A0%A1)",
+            "summary": "児童や生徒が通い、授業を受ける施設"
+          },
+          "zh-TW": {
+            "description": "**コウ** · 學校\n\n学校 がっこう · 供孩童或學生就讀的教育機構\n\n在這個字裡找出 `木` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6821) · [EDRDG·JMdict · 学校](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%A6%E6%A0%A1)",
+            "summary": "學生前往上課的教育機構"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6728"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-5b66"
+        }
+      ]
+    },
+    {
+      "cardId": "han-672c",
+      "title": "本",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ホン** · 책\n\n本 ほん · 책\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=672C) · [EDRDG·JMdict · 本](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%AC)",
+      "summary": "글이나 그림이 실린 여러 장의 종이를 묶어 읽게 한 것",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ホン** · 책\n\n本 ほん · 책\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=672C) · [EDRDG·JMdict · 本](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%AC)",
+            "summary": "글이나 그림이 실린 여러 장의 종이를 묶어 읽게 한 것"
+          },
+          "en-US": {
+            "description": "**ホン** · a book\n\n本 ほん · a book for reading\n\nLook for the `木` shape in this character.\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=672C) · [EDRDG·JMdict · 本](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%AC)",
+            "summary": "Bound pages of writing or pictures made for reading"
+          },
+          "ja": {
+            "description": "**ホン** · 書物\n\n本 ほん · 読むための書物\n\nこの字の中から `木` の形を探しましょう。\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=672C) · [EDRDG·JMdict · 本](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%AC)",
+            "summary": "文章や絵のある紙をまとめ、読めるようにした物"
+          },
+          "zh-TW": {
+            "description": "**ホン** · 書籍\n\n本 ほん · 供人閱讀的書籍\n\n在這個字裡找出 `木` 的形狀。\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=672C) · [EDRDG·JMdict · 本](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%AC)",
+            "summary": "把印有文字或圖畫的紙頁裝訂成冊的讀物"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6728"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4e00",
+      "title": "一",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**イチ** · 하나\n\n一年 いちねん · 한 해\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E00) · [EDRDG·JMdict · 一年](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%80%E5%B9%B4)",
+      "summary": "가장 작은 양의 정수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**イチ** · 하나\n\n一年 いちねん · 한 해\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E00) · [EDRDG·JMdict · 一年](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%80%E5%B9%B4)",
+            "summary": "가장 작은 양의 정수"
+          },
+          "en-US": {
+            "description": "**イチ** · the number one\n\n一年 いちねん · one year\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E00) · [EDRDG·JMdict · 一年](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%80%E5%B9%B4)",
+            "summary": "The smallest positive whole number"
+          },
+          "ja": {
+            "description": "**イチ** · 数の一\n\n一年 いちねん · 十二か月の期間\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E00) · [EDRDG·JMdict · 一年](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%80%E5%B9%B4)",
+            "summary": "正の整数のうち最も小さい数"
+          },
+          "zh-TW": {
+            "description": "**イチ** · 數字一\n\n一年 いちねん · 十二個月的期間\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E00) · [EDRDG·JMdict · 一年](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%80%E5%B9%B4)",
+            "summary": "最小的正整數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e8c",
+      "title": "二",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ニ** · 둘\n\n二月 にがつ · 2월\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8C) · [EDRDG·JMdict · 二月](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%8C%E6%9C%88)",
+      "summary": "하나에 하나를 더한 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ニ** · 둘\n\n二月 にがつ · 2월\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8C) · [EDRDG·JMdict · 二月](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%8C%E6%9C%88)",
+            "summary": "하나에 하나를 더한 수"
+          },
+          "en-US": {
+            "description": "**ニ** · the number two\n\n二月 にがつ · February\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8C) · [EDRDG·JMdict · 二月](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%8C%E6%9C%88)",
+            "summary": "The number obtained by adding one to one"
+          },
+          "ja": {
+            "description": "**ニ** · 数の二\n\n二月 にがつ · 一年で二番目の月\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8C) · [EDRDG·JMdict · 二月](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%8C%E6%9C%88)",
+            "summary": "一に一を加えた数"
+          },
+          "zh-TW": {
+            "description": "**ニ** · 數字二\n\n二月 にがつ · 一年中的第二個月\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8C) · [EDRDG·JMdict · 二月](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%8C%E6%9C%88)",
+            "summary": "把一再加上一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e09",
+      "title": "三",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**サン** · 셋\n\n三角形 さんかくけい · 삼각형\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E09) · [EDRDG·JMdict · 三角形](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%89%E8%A7%92%E5%BD%A2)",
+      "summary": "삼각형의 변을 모두 셌을 때의 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**サン** · 셋\n\n三角形 さんかくけい · 삼각형\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E09) · [EDRDG·JMdict · 三角形](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%89%E8%A7%92%E5%BD%A2)",
+            "summary": "삼각형의 변을 모두 셌을 때의 수"
+          },
+          "en-US": {
+            "description": "**サン** · the number three\n\n三角形 さんかくけい · a shape with three sides\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E09) · [EDRDG·JMdict · 三角形](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%89%E8%A7%92%E5%BD%A2)",
+            "summary": "The number of sides of a triangle"
+          },
+          "ja": {
+            "description": "**サン** · 数の三\n\n三角形 さんかくけい · 三つの辺で囲まれた図形\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E09) · [EDRDG·JMdict · 三角形](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%89%E8%A7%92%E5%BD%A2)",
+            "summary": "さんかく形の辺をすべて数えた数"
+          },
+          "zh-TW": {
+            "description": "**サン** · 數字三\n\n三角形 さんかくけい · 由三條邊圍成的圖形\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E09) · [EDRDG·JMdict · 三角形](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%89%E8%A7%92%E5%BD%A2)",
+            "summary": "兩個加上一個所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-767a",
+      "title": "発",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ハツ** · 떠나다, 시작되다\n\n出発 しゅっぱつ · 출발\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=767A) · [EDRDG·JMdict · 出発](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BA%E7%99%BA)",
+      "summary": "목적지를 향해 길을 떠나는 동작",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ハツ** · 떠나다, 시작되다\n\n出発 しゅっぱつ · 출발\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=767A) · [EDRDG·JMdict · 出発](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BA%E7%99%BA)",
+            "summary": "목적지를 향해 길을 떠나는 동작"
+          },
+          "en-US": {
+            "description": "**ハツ** · to set out\n\n出発 しゅっぱつ · departure for a destination\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=767A) · [EDRDG·JMdict · 出発](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BA%E7%99%BA)",
+            "summary": "The act of setting out for a destination"
+          },
+          "ja": {
+            "description": "**ハツ** · 出発する\n\n出発 しゅっぱつ · 目的地へ向けて出かけること\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=767A) · [EDRDG·JMdict · 出発](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BA%E7%99%BA)",
+            "summary": "目的地に向けて出かける動作"
+          },
+          "zh-TW": {
+            "description": "**ハツ** · 出發\n\n出発 しゅっぱつ · 朝目的地啟程\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=767A) · [EDRDG·JMdict · 出発](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BA%E7%99%BA)",
+            "summary": "朝著目的地啟程的動作"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-51fa"
+        }
+      ]
+    },
+    {
+      "cardId": "han-65e5",
+      "title": "日",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ニチ / び** · 하루 또는 하늘에 보이는 해\n\n日曜日 にちようび · 일요일\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65E5) · [EDRDG·JMdict · 日曜日](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A5%E6%9B%9C%E6%97%A5)",
+      "summary": "하루 또는 하늘에 보이는 해",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ニチ / び** · 하루 또는 하늘에 보이는 해\n\n日曜日 にちようび · 일요일\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65E5) · [EDRDG·JMdict · 日曜日](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A5%E6%9B%9C%E6%97%A5)",
+            "summary": "하루 또는 하늘에 보이는 해"
+          },
+          "en-US": {
+            "description": "**ニチ / び** · A day or the sun\n\n日曜日 にちようび · Sunday\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65E5) · [EDRDG·JMdict · 日曜日](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A5%E6%9B%9C%E6%97%A5)",
+            "summary": "A day or the sun"
+          },
+          "ja": {
+            "description": "**ニチ / び** · 一昼夜、または空に見える太陽\n\n日曜日 にちようび · 土曜の次、月曜の前に来る曜日\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65E5) · [EDRDG·JMdict · 日曜日](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A5%E6%9B%9C%E6%97%A5)",
+            "summary": "一昼夜、または空に見える太陽"
+          },
+          "zh-TW": {
+            "description": "**ニチ / び** · 一晝夜，或天空中的太陽\n\n日曜日 にちようび · 星期日\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65E5) · [EDRDG·JMdict · 日曜日](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%97%A5%E6%9B%9C%E6%97%A5)",
+            "summary": "一晝夜，或天空中的太陽"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-6708"
+        }
+      ]
+    },
+    {
+      "cardId": "han-5e74",
+      "title": "年",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ネン** · 열두 달을 묶어 세는 단위\n\n来年 らいねん · 내년\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5E74) · [EDRDG·JMdict · 来年](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A5%E5%B9%B4)",
+      "summary": "열두 달을 묶어 세는 단위",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ネン** · 열두 달을 묶어 세는 단위\n\n来年 らいねん · 내년\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5E74) · [EDRDG·JMdict · 来年](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A5%E5%B9%B4)",
+            "summary": "열두 달을 묶어 세는 단위"
+          },
+          "en-US": {
+            "description": "**ネン** · A unit of time made up of twelve months\n\n来年 らいねん · the year after this one\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5E74) · [EDRDG·JMdict · 来年](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A5%E5%B9%B4)",
+            "summary": "A unit of time made up of twelve months"
+          },
+          "ja": {
+            "description": "**ネン** · 十二か月をまとめた時間の単位\n\n来年 らいねん · 今年の次の年\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5E74) · [EDRDG·JMdict · 来年](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A5%E5%B9%B4)",
+            "summary": "十二か月をまとめた時間の単位"
+          },
+          "zh-TW": {
+            "description": "**ネン** · 由十二個月組成的時間單位\n\n来年 らいねん · 明年\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5E74) · [EDRDG·JMdict · 来年](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9D%A5%E5%B9%B4)",
+            "summary": "由十二個月組成的時間單位"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5927",
+      "title": "大",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**おお（きい）** · 크기나 규모가 보통보다 크다\n\n大きい おおきい · 크다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5927) · [EDRDG·JMdict · 大きい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%A7%E3%81%8D%E3%81%84)",
+      "summary": "크기나 규모가 보통보다 크다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**おお（きい）** · 크기나 규모가 보통보다 크다\n\n大きい おおきい · 크다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5927) · [EDRDG·JMdict · 大きい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%A7%E3%81%8D%E3%81%84)",
+            "summary": "크기나 규모가 보통보다 크다"
+          },
+          "en-US": {
+            "description": "**おお（きい）** · Larger in size or scale than usual\n\n大きい おおきい · to be big in size\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5927) · [EDRDG·JMdict · 大きい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%A7%E3%81%8D%E3%81%84)",
+            "summary": "Larger in size or scale than usual"
+          },
+          "ja": {
+            "description": "**おお（きい）** · 普通より寸法や規模が上である\n\n大きい おおきい · 寸法が普通より上である\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5927) · [EDRDG·JMdict · 大きい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%A7%E3%81%8D%E3%81%84)",
+            "summary": "普通より寸法や規模が上である"
+          },
+          "zh-TW": {
+            "description": "**おお（きい）** · 體積或規模超過一般水準\n\n大きい おおきい · 體積較大\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5927) · [EDRDG·JMdict · 大きい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%A4%A7%E3%81%8D%E3%81%84)",
+            "summary": "體積或規模超過一般水準"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-opposite",
+          "targetCardId": "han-5c0f"
+        }
+      ]
+    },
+    {
+      "cardId": "han-5341",
+      "title": "十",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ジュウ** · 아홉에 하나를 더하면 되는 수\n\n三十 さんじゅう · 서른, 열의 세 배\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5341) · [EDRDG·JMdict · 三十](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%89%E5%8D%81)",
+      "summary": "아홉에 하나를 더하면 되는 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ジュウ** · 아홉에 하나를 더하면 되는 수\n\n三十 さんじゅう · 서른, 열의 세 배\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5341) · [EDRDG·JMdict · 三十](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%89%E5%8D%81)",
+            "summary": "아홉에 하나를 더하면 되는 수"
+          },
+          "en-US": {
+            "description": "**ジュウ** · The number after nine\n\n三十 さんじゅう · thirty, three tens\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5341) · [EDRDG·JMdict · 三十](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%89%E5%8D%81)",
+            "summary": "The number after nine"
+          },
+          "ja": {
+            "description": "**ジュウ** · 九に一を足した数\n\n三十 さんじゅう · 十を三つ合わせた数\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5341) · [EDRDG·JMdict · 三十](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%89%E5%8D%81)",
+            "summary": "九に一を足した数"
+          },
+          "zh-TW": {
+            "description": "**ジュウ** · 九加一所得的數\n\n三十 さんじゅう · 三個十相加所得的數\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5341) · [EDRDG·JMdict · 三十](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%89%E5%8D%81)",
+            "summary": "九加一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e2d",
+      "title": "中",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**チュウ** · 안쪽, 또는 양쪽 사이의 가운데\n\n中学校 ちゅうがっこう · 일본의 중학교\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E2D) · [EDRDG·JMdict · 中学校](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%AD%E5%AD%A6%E6%A0%A1)",
+      "summary": "안쪽, 또는 양쪽 사이의 가운데",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**チュウ** · 안쪽, 또는 양쪽 사이의 가운데\n\n中学校 ちゅうがっこう · 일본의 중학교\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E2D) · [EDRDG·JMdict · 中学校](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%AD%E5%AD%A6%E6%A0%A1)",
+            "summary": "안쪽, 또는 양쪽 사이의 가운데"
+          },
+          "en-US": {
+            "description": "**チュウ** · The inside or the middle between two sides\n\n中学校 ちゅうがっこう · lower secondary school in Japan\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E2D) · [EDRDG·JMdict · 中学校](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%AD%E5%AD%A6%E6%A0%A1)",
+            "summary": "The inside or the middle between two sides"
+          },
+          "ja": {
+            "description": "**チュウ** · 内側、または両端から離れたまんなか\n\n中学校 ちゅうがっこう · 日本で小学校の次に進む学校\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E2D) · [EDRDG·JMdict · 中学校](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%AD%E5%AD%A6%E6%A0%A1)",
+            "summary": "内側、または両端から離れたまんなか"
+          },
+          "zh-TW": {
+            "description": "**チュウ** · 裡面，或離兩端都有距離的位置\n\n中学校 ちゅうがっこう · 日本小學之後的初等中學\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E2D) · [EDRDG·JMdict · 中学校](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%AD%E5%AD%A6%E6%A0%A1)",
+            "summary": "裡面，或離兩端都有距離的位置"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-51fa",
+      "title": "出",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**で** · 있던 곳의 안에서 밖으로 나감\n\n出口 でぐち · 밖으로 나가는 통로\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=51FA) · [EDRDG·JMdict · 出口](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BA%E5%8F%A3)",
+      "summary": "있던 곳의 안에서 밖으로 나감",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**で** · 있던 곳의 안에서 밖으로 나감\n\n出口 でぐち · 밖으로 나가는 통로\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=51FA) · [EDRDG·JMdict · 出口](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BA%E5%8F%A3)",
+            "summary": "있던 곳의 안에서 밖으로 나감"
+          },
+          "en-US": {
+            "description": "**で** · Going from inside a place to outside it\n\n出口 でぐち · an exit from a place\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=51FA) · [EDRDG·JMdict · 出口](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BA%E5%8F%A3)",
+            "summary": "Going from inside a place to outside it"
+          },
+          "ja": {
+            "description": "**で** · いる所の内側から外へ移ること\n\n出口 でぐち · 外へ行くための通り道\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=51FA) · [EDRDG·JMdict · 出口](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BA%E5%8F%A3)",
+            "summary": "いる所の内側から外へ移ること"
+          },
+          "zh-TW": {
+            "description": "**で** · 從所在處的裡面走到外面\n\n出口 でぐち · 通往外面的通道\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=51FA) · [EDRDG·JMdict · 出口](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%87%BA%E5%8F%A3)",
+            "summary": "從所在處的裡面走到外面"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-opposite",
+          "targetCardId": "han-5165"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-767a"
+        }
+      ]
+    },
+    {
+      "cardId": "han-898b",
+      "title": "見",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**み（る）** · 눈으로 대상을 살피다\n\n見る みる · 보다, 눈으로 살피다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=898B) · [EDRDG·JMdict · 見る](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8B%E3%82%8B)",
+      "summary": "눈으로 대상을 살피다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**み（る）** · 눈으로 대상을 살피다\n\n見る みる · 보다, 눈으로 살피다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=898B) · [EDRDG·JMdict · 見る](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8B%E3%82%8B)",
+            "summary": "눈으로 대상을 살피다"
+          },
+          "en-US": {
+            "description": "**み（る）** · To look at something with one's eyes\n\n見る みる · to see or look at something\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=898B) · [EDRDG·JMdict · 見る](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8B%E3%82%8B)",
+            "summary": "To look at something with one's eyes"
+          },
+          "ja": {
+            "description": "**み（る）** · 目で何かの様子を確かめる\n\n見る みる · 目で物や人の様子をとらえる\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=898B) · [EDRDG·JMdict · 見る](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8B%E3%82%8B)",
+            "summary": "目で何かの様子を確かめる"
+          },
+          "zh-TW": {
+            "description": "**み（る）** · 用眼睛觀察某物\n\n見る みる · 看見或觀察某物\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=898B) · [EDRDG·JMdict · 見る](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E8%A6%8B%E3%82%8B)",
+            "summary": "用眼睛觀察某物"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6708",
+      "title": "月",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ゲツ** · 밤하늘의 달, 또는 열두 달 중 하나\n\n月曜日 げつようび · 월요일\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6708) · [EDRDG·JMdict · 月曜日](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%88%E6%9B%9C%E6%97%A5)",
+      "summary": "밤하늘의 달, 또는 열두 달 중 하나",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ゲツ** · 밤하늘의 달, 또는 열두 달 중 하나\n\n月曜日 げつようび · 월요일\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6708) · [EDRDG·JMdict · 月曜日](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%88%E6%9B%9C%E6%97%A5)",
+            "summary": "밤하늘의 달, 또는 열두 달 중 하나"
+          },
+          "en-US": {
+            "description": "**ゲツ** · The moon or one of the twelve months\n\n月曜日 げつようび · Monday\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6708) · [EDRDG·JMdict · 月曜日](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%88%E6%9B%9C%E6%97%A5)",
+            "summary": "The moon or one of the twelve months"
+          },
+          "ja": {
+            "description": "**ゲツ** · 夜空の衛星、または一年を十二に分けた単位\n\n月曜日 げつようび · 日曜の次、火曜の前に来る曜日\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6708) · [EDRDG·JMdict · 月曜日](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%88%E6%9B%9C%E6%97%A5)",
+            "summary": "夜空の衛星、または一年を十二に分けた単位"
+          },
+          "zh-TW": {
+            "description": "**ゲツ** · 夜空中繞地球運行的衛星，或一年十二等份之一\n\n月曜日 げつようび · 星期一\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6708) · [EDRDG·JMdict · 月曜日](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%9C%88%E6%9B%9C%E6%97%A5)",
+            "summary": "夜空中繞地球運行的衛星，或一年十二等份之一"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-65e5"
+        }
+      ]
+    },
+    {
+      "cardId": "han-751f",
+      "title": "生",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**セイ** · 살아가거나 세상에 태어남\n\n生活 せいかつ · 매일의 살아가는 일과 활동\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=751F) · [EDRDG·JMdict · 生活](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%9F%E6%B4%BB)",
+      "summary": "살아가거나 세상에 태어남",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**セイ** · 살아가거나 세상에 태어남\n\n生活 せいかつ · 매일의 살아가는 일과 활동\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=751F) · [EDRDG·JMdict · 生活](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%9F%E6%B4%BB)",
+            "summary": "살아가거나 세상에 태어남"
+          },
+          "en-US": {
+            "description": "**セイ** · Living or coming into the world\n\n生活 せいかつ · the activities of everyday life\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=751F) · [EDRDG·JMdict · 生活](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%9F%E6%B4%BB)",
+            "summary": "Living or coming into the world"
+          },
+          "ja": {
+            "description": "**セイ** · 暮らしを続けること、または世に出ること\n\n生活 せいかつ · 日々を暮らす営み\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=751F) · [EDRDG·JMdict · 生活](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%9F%E6%B4%BB)",
+            "summary": "暮らしを続けること、または世に出ること"
+          },
+          "zh-TW": {
+            "description": "**セイ** · 持續過日子，或來到世上\n\n生活 せいかつ · 日常過日子的各種活動\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=751F) · [EDRDG·JMdict · 生活](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%94%9F%E6%B4%BB)",
+            "summary": "持續過日子，或來到世上"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e94",
+      "title": "五",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**いつ（つ）** · 네 개에 하나를 더한 수\n\n五つ いつつ · 다섯 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E94) · [EDRDG·JMdict · 五つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%94%E3%81%A4)",
+      "summary": "네 개에 하나를 더한 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**いつ（つ）** · 네 개에 하나를 더한 수\n\n五つ いつつ · 다섯 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E94) · [EDRDG·JMdict · 五つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%94%E3%81%A4)",
+            "summary": "네 개에 하나를 더한 수"
+          },
+          "en-US": {
+            "description": "**いつ（つ）** · The number after four\n\n五つ いつつ · five things\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E94) · [EDRDG·JMdict · 五つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%94%E3%81%A4)",
+            "summary": "The number after four"
+          },
+          "ja": {
+            "description": "**いつ（つ）** · 四に一を足した数\n\n五つ いつつ · 四つより一つ多い数\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E94) · [EDRDG·JMdict · 五つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%94%E3%81%A4)",
+            "summary": "四に一を足した数"
+          },
+          "zh-TW": {
+            "description": "**いつ（つ）** · 四加一所得的數\n\n五つ いつつ · 五個\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E94) · [EDRDG·JMdict · 五つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%BA%94%E3%81%A4)",
+            "summary": "四加一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e0a",
+      "title": "上",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**うわ** · 아래쪽의 반대 방향이나 바깥에 덧입는 쪽\n\n上着 うわぎ · 겉에 걸치는 재킷이나 코트\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E0A) · [EDRDG·JMdict · 上着](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%8A%E7%9D%80)",
+      "summary": "아래쪽의 반대 방향이나 바깥에 덧입는 쪽",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**うわ** · 아래쪽의 반대 방향이나 바깥에 덧입는 쪽\n\n上着 うわぎ · 겉에 걸치는 재킷이나 코트\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E0A) · [EDRDG·JMdict · 上着](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%8A%E7%9D%80)",
+            "summary": "아래쪽의 반대 방향이나 바깥에 덧입는 쪽"
+          },
+          "en-US": {
+            "description": "**うわ** · The higher position or the outer layer of clothing\n\n上着 うわぎ · a jacket or coat worn as an outer layer\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E0A) · [EDRDG·JMdict · 上着](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%8A%E7%9D%80)",
+            "summary": "The higher position or the outer layer of clothing"
+          },
+          "ja": {
+            "description": "**うわ** · 下より高い側、または衣服の外に重ねる側\n\n上着 うわぎ · 外側に羽織るジャケットやコート\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E0A) · [EDRDG·JMdict · 上着](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%8A%E7%9D%80)",
+            "summary": "下より高い側、または衣服の外に重ねる側"
+          },
+          "zh-TW": {
+            "description": "**うわ** · 較高的一側，或衣物外面再覆蓋的一層\n\n上着 うわぎ · 穿在外層的夾克或外套\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E0A) · [EDRDG·JMdict · 上着](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%8A%E7%9D%80)",
+            "summary": "較高的一側，或衣物外面再覆蓋的一層"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-opposite",
+          "targetCardId": "han-4e0b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-56db",
+      "title": "四",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**よっ（つ）** · 세 개에 하나를 더한 수\n\n四つ よっつ · 네 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=56DB) · [EDRDG·JMdict · 四つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9B%E3%81%A4)",
+      "summary": "세 개에 하나를 더한 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**よっ（つ）** · 세 개에 하나를 더한 수\n\n四つ よっつ · 네 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=56DB) · [EDRDG·JMdict · 四つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9B%E3%81%A4)",
+            "summary": "세 개에 하나를 더한 수"
+          },
+          "en-US": {
+            "description": "**よっ（つ）** · The number after three\n\n四つ よっつ · four things\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=56DB) · [EDRDG·JMdict · 四つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9B%E3%81%A4)",
+            "summary": "The number after three"
+          },
+          "ja": {
+            "description": "**よっ（つ）** · 三に一を足した数\n\n四つ よっつ · 三つより一つ多い数\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=56DB) · [EDRDG·JMdict · 四つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9B%E3%81%A4)",
+            "summary": "三に一を足した数"
+          },
+          "zh-TW": {
+            "description": "**よっ（つ）** · 三加一所得的數\n\n四つ よっつ · 四個\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=56DB) · [EDRDG·JMdict · 四つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%9B%9B%E3%81%A4)",
+            "summary": "三加一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-91d1",
+      "title": "金",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**かね** · 물건을 사고파는 데 쓰는 돈 또는 금속의 한 종류\n\nお金 おかね · 돈\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91D1) · [EDRDG·JMdict · お金](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E3%81%8A%E9%87%91)",
+      "summary": "물건을 사고파는 데 쓰는 돈 또는 금속의 한 종류",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**かね** · 물건을 사고파는 데 쓰는 돈 또는 금속의 한 종류\n\nお金 おかね · 돈\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91D1) · [EDRDG·JMdict · お金](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E3%81%8A%E9%87%91)",
+            "summary": "물건을 사고파는 데 쓰는 돈 또는 금속의 한 종류"
+          },
+          "en-US": {
+            "description": "**かね** · Money used for buying and selling, or a precious yellow metal\n\nお金 おかね · money\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91D1) · [EDRDG·JMdict · お金](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E3%81%8A%E9%87%91)",
+            "summary": "Money used for buying and selling, or a precious yellow metal"
+          },
+          "ja": {
+            "description": "**かね** · 売買の支払いに使うもの、または黄色い貴い物質\n\nお金 おかね · 代価として支払うもの\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91D1) · [EDRDG·JMdict · お金](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E3%81%8A%E9%87%91)",
+            "summary": "売買の支払いに使うもの、または黄色い貴い物質"
+          },
+          "zh-TW": {
+            "description": "**かね** · 買賣時用來付款的東西，或黃色貴重物質\n\nお金 おかね · 錢\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91D1) · [EDRDG·JMdict · お金](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E3%81%8A%E9%87%91)",
+            "summary": "買賣時用來付款的東西，或黃色貴重物質"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e5d",
+      "title": "九",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ここの（つ）** · 여덟에 하나를 더한 수\n\n九つ ここのつ · 아홉 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E5D) · [EDRDG·JMdict · 九つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B9%9D%E3%81%A4)",
+      "summary": "여덟에 하나를 더한 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ここの（つ）** · 여덟에 하나를 더한 수\n\n九つ ここのつ · 아홉 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E5D) · [EDRDG·JMdict · 九つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B9%9D%E3%81%A4)",
+            "summary": "여덟에 하나를 더한 수"
+          },
+          "en-US": {
+            "description": "**ここの（つ）** · The number after eight\n\n九つ ここのつ · nine things\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E5D) · [EDRDG·JMdict · 九つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B9%9D%E3%81%A4)",
+            "summary": "The number after eight"
+          },
+          "ja": {
+            "description": "**ここの（つ）** · 八に一を足した数\n\n九つ ここのつ · 八つより一つ多い数\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E5D) · [EDRDG·JMdict · 九つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B9%9D%E3%81%A4)",
+            "summary": "八に一を足した数"
+          },
+          "zh-TW": {
+            "description": "**ここの（つ）** · 八加一所得的數\n\n九つ ここのつ · 九個\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E5D) · [EDRDG·JMdict · 九つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B9%9D%E3%81%A4)",
+            "summary": "八加一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5165",
+      "title": "入",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**いり** · 바깥에서 안으로 들어감\n\n入口 いりぐち · 안으로 들어가는 통로\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5165) · [EDRDG·JMdict · 入口](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%A5%E5%8F%A3)",
+      "summary": "바깥에서 안으로 들어감",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**いり** · 바깥에서 안으로 들어감\n\n入口 いりぐち · 안으로 들어가는 통로\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5165) · [EDRDG·JMdict · 入口](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%A5%E5%8F%A3)",
+            "summary": "바깥에서 안으로 들어감"
+          },
+          "en-US": {
+            "description": "**いり** · Going from outside to inside\n\n入口 いりぐち · an entrance into a place\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5165) · [EDRDG·JMdict · 入口](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%A5%E5%8F%A3)",
+            "summary": "Going from outside to inside"
+          },
+          "ja": {
+            "description": "**いり** · 外側から内側へ移ること\n\n入口 いりぐち · 中へ進むための通り道\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5165) · [EDRDG·JMdict · 入口](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%A5%E5%8F%A3)",
+            "summary": "外側から内側へ移ること"
+          },
+          "zh-TW": {
+            "description": "**いり** · 從外面走到裡面\n\n入口 いりぐち · 通往裡面的通道\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5165) · [EDRDG·JMdict · 入口](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%A5%E5%8F%A3)",
+            "summary": "從外面走到裡面"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-opposite",
+          "targetCardId": "han-51fa"
+        }
+      ]
+    },
+    {
+      "cardId": "han-7acb",
+      "title": "立",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**た（つ）** · 몸을 일으켜 발로 몸을 지탱하다\n\n立つ たつ · 일어서다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7ACB) · [EDRDG·JMdict · 立つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E3%81%A4)",
+      "summary": "몸을 일으켜 발로 몸을 지탱하다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**た（つ）** · 몸을 일으켜 발로 몸을 지탱하다\n\n立つ たつ · 일어서다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7ACB) · [EDRDG·JMdict · 立つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E3%81%A4)",
+            "summary": "몸을 일으켜 발로 몸을 지탱하다"
+          },
+          "en-US": {
+            "description": "**た（つ）** · To rise and support one's body on one's feet\n\n立つ たつ · to stand up\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7ACB) · [EDRDG·JMdict · 立つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E3%81%A4)",
+            "summary": "To rise and support one's body on one's feet"
+          },
+          "ja": {
+            "description": "**た（つ）** · 体を起こし、足で支える姿勢になる\n\n立つ たつ · 座った姿勢などから足で体を支える姿勢になる\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7ACB) · [EDRDG·JMdict · 立つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E3%81%A4)",
+            "summary": "体を起こし、足で支える姿勢になる"
+          },
+          "zh-TW": {
+            "description": "**た（つ）** · 挺起身子，用腳支撐身體\n\n立つ たつ · 從坐姿等轉為站姿\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7ACB) · [EDRDG·JMdict · 立つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%AB%8B%E3%81%A4)",
+            "summary": "挺起身子，用腳支撐身體"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-529b",
+      "title": "力",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ちから** · 물체를 움직이거나 버틸 수 있는 힘\n\n力 ちから · 힘, 세기\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=529B) · [EDRDG·JMdict · 力](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%9B)",
+      "summary": "물체를 움직이거나 버틸 수 있는 힘",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ちから** · 물체를 움직이거나 버틸 수 있는 힘\n\n力 ちから · 힘, 세기\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=529B) · [EDRDG·JMdict · 力](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%9B)",
+            "summary": "물체를 움직이거나 버틸 수 있는 힘"
+          },
+          "en-US": {
+            "description": "**ちから** · The strength to move or support something\n\n力 ちから · strength or force\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=529B) · [EDRDG·JMdict · 力](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%9B)",
+            "summary": "The strength to move or support something"
+          },
+          "ja": {
+            "description": "**ちから** · 物を動かしたり支えたりできるはたらき\n\n力 ちから · 物に加わる強さ\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=529B) · [EDRDG·JMdict · 力](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%9B)",
+            "summary": "物を動かしたり支えたりできるはたらき"
+          },
+          "zh-TW": {
+            "description": "**ちから** · 能使物體移動或支撐不倒的作用\n\n力 ちから · 力道、力量\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=529B) · [EDRDG·JMdict · 力](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%8A%9B)",
+            "summary": "能使物體移動或支撐不倒的作用"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5b66",
+      "title": "学",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**まな（ぶ）** · 지식이나 기술을 익히다\n\n学ぶ まなぶ · 배우다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B66) · [EDRDG·JMdict · 学ぶ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%A6%E3%81%B6)",
+      "summary": "지식이나 기술을 익히다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**まな（ぶ）** · 지식이나 기술을 익히다\n\n学ぶ まなぶ · 배우다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B66) · [EDRDG·JMdict · 学ぶ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%A6%E3%81%B6)",
+            "summary": "지식이나 기술을 익히다"
+          },
+          "en-US": {
+            "description": "**まな（ぶ）** · To acquire knowledge or a skill\n\n学ぶ まなぶ · to learn\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B66) · [EDRDG·JMdict · 学ぶ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%A6%E3%81%B6)",
+            "summary": "To acquire knowledge or a skill"
+          },
+          "ja": {
+            "description": "**まな（ぶ）** · 知識や技術を身につける\n\n学ぶ まなぶ · 教わったり調べたりして身につける\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B66) · [EDRDG·JMdict · 学ぶ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%A6%E3%81%B6)",
+            "summary": "知識や技術を身につける"
+          },
+          "zh-TW": {
+            "description": "**まな（ぶ）** · 獲得知識或掌握技能\n\n学ぶ まなぶ · 透過請教或查詢而掌握知識\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B66) · [EDRDG·JMdict · 学ぶ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%A6%E3%81%B6)",
+            "summary": "獲得知識或掌握技能"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-6821"
+        }
+      ]
+    },
+    {
+      "cardId": "han-5186",
+      "title": "円",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**エン** · 동그란 모양, 또는 일본의 화폐 단위\n\n一円 いちえん · 일본 돈 1엔\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5186) · [EDRDG·JMdict · 一円](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%80%E5%86%86)",
+      "summary": "동그란 모양, 또는 일본의 화폐 단위",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**エン** · 동그란 모양, 또는 일본의 화폐 단위\n\n一円 いちえん · 일본 돈 1엔\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5186) · [EDRDG·JMdict · 一円](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%80%E5%86%86)",
+            "summary": "동그란 모양, 또는 일본의 화폐 단위"
+          },
+          "en-US": {
+            "description": "**エン** · A round shape or the unit of Japanese currency\n\n一円 いちえん · one Japanese yen\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5186) · [EDRDG·JMdict · 一円](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%80%E5%86%86)",
+            "summary": "A round shape or the unit of Japanese currency"
+          },
+          "ja": {
+            "description": "**エン** · 丸い形、または日本の通貨の単位\n\n一円 いちえん · 日本の通貨を一単位数えた額\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5186) · [EDRDG·JMdict · 一円](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%80%E5%86%86)",
+            "summary": "丸い形、または日本の通貨の単位"
+          },
+          "zh-TW": {
+            "description": "**エン** · 圓形，或日本的貨幣單位\n\n一円 いちえん · 一日圓\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5186) · [EDRDG·JMdict · 一円](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%80%E5%86%86)",
+            "summary": "圓形，或日本的貨幣單位"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5b50",
+      "title": "子",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**こ** · 부모에게서 태어난 사람 또는 나이가 어린 사람\n\n子供 こども · 어린이\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B50) · [EDRDG·JMdict · 子供](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E4%BE%9B)",
+      "summary": "부모에게서 태어난 사람 또는 나이가 어린 사람",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**こ** · 부모에게서 태어난 사람 또는 나이가 어린 사람\n\n子供 こども · 어린이\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B50) · [EDRDG·JMdict · 子供](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E4%BE%9B)",
+            "summary": "부모에게서 태어난 사람 또는 나이가 어린 사람"
+          },
+          "en-US": {
+            "description": "**こ** · Someone's offspring or a young person\n\n子供 こども · a child\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B50) · [EDRDG·JMdict · 子供](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E4%BE%9B)",
+            "summary": "Someone's offspring or a young person"
+          },
+          "ja": {
+            "description": "**こ** · 親から生まれた者、または年齢の低い者\n\n子供 こども · 年齢が低い人\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B50) · [EDRDG·JMdict · 子供](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E4%BE%9B)",
+            "summary": "親から生まれた者、または年齢の低い者"
+          },
+          "zh-TW": {
+            "description": "**こ** · 父母所生的後代，或年幼的人\n\n子供 こども · 小孩\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B50) · [EDRDG·JMdict · 子供](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%AD%90%E4%BE%9B)",
+            "summary": "父母所生的後代，或年幼的人"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-76ee",
+      "title": "目",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**め** · 빛을 받아 앞을 볼 수 있게 하는 몸의 기관\n\n目 め · 눈\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=76EE) · [EDRDG·JMdict · 目](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9B%AE)",
+      "summary": "빛을 받아 앞을 볼 수 있게 하는 몸의 기관",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**め** · 빛을 받아 앞을 볼 수 있게 하는 몸의 기관\n\n目 め · 눈\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=76EE) · [EDRDG·JMdict · 目](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9B%AE)",
+            "summary": "빛을 받아 앞을 볼 수 있게 하는 몸의 기관"
+          },
+          "en-US": {
+            "description": "**め** · The organ that receives light and enables sight\n\n目 め · the eye\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=76EE) · [EDRDG·JMdict · 目](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9B%AE)",
+            "summary": "The organ that receives light and enables sight"
+          },
+          "ja": {
+            "description": "**め** · 光を受けて物を見るための器官\n\n目 め · 見るために使う顔の器官\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=76EE) · [EDRDG·JMdict · 目](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9B%AE)",
+            "summary": "光を受けて物を見るための器官"
+          },
+          "zh-TW": {
+            "description": "**め** · 接收光線、讓人看見事物的器官\n\n目 め · 眼睛\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=76EE) · [EDRDG·JMdict · 目](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E7%9B%AE)",
+            "summary": "接收光線、讓人看見事物的器官"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-7530",
+      "title": "田",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**デン** · 벼를 기르기 위해 물을 대는 곳\n\n水田 すいでん · 물을 댄 논\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7530) · [EDRDG·JMdict · 水田](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B0%B4%E7%94%B0)",
+      "summary": "벼를 기르기 위해 물을 대는 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**デン** · 벼를 기르기 위해 물을 대는 곳\n\n水田 すいでん · 물을 댄 논\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7530) · [EDRDG·JMdict · 水田](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B0%B4%E7%94%B0)",
+            "summary": "벼를 기르기 위해 물을 대는 곳"
+          },
+          "en-US": {
+            "description": "**デン** · Land flooded for growing rice\n\n水田 すいでん · a flooded rice paddy\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7530) · [EDRDG·JMdict · 水田](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B0%B4%E7%94%B0)",
+            "summary": "Land flooded for growing rice"
+          },
+          "ja": {
+            "description": "**デン** · 稲を育てるために水を張る土地\n\n水田 すいでん · 稲を育てるため水を張った土地\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7530) · [EDRDG·JMdict · 水田](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B0%B4%E7%94%B0)",
+            "summary": "稲を育てるために水を張る土地"
+          },
+          "zh-TW": {
+            "description": "**デン** · 引水灌溉、種植稻米的土地\n\n水田 すいでん · 灌水的稻田\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7530) · [EDRDG·JMdict · 水田](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%B0%B4%E7%94%B0)",
+            "summary": "引水灌溉、種植稻米的土地"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-516b",
+      "title": "八",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**やっ（つ）** · 일곱에 하나를 더한 수\n\n八つ やっつ · 여덟 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=516B) · [EDRDG·JMdict · 八つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%AB%E3%81%A4)",
+      "summary": "일곱에 하나를 더한 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**やっ（つ）** · 일곱에 하나를 더한 수\n\n八つ やっつ · 여덟 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=516B) · [EDRDG·JMdict · 八つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%AB%E3%81%A4)",
+            "summary": "일곱에 하나를 더한 수"
+          },
+          "en-US": {
+            "description": "**やっ（つ）** · The number after seven\n\n八つ やっつ · eight things\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=516B) · [EDRDG·JMdict · 八つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%AB%E3%81%A4)",
+            "summary": "The number after seven"
+          },
+          "ja": {
+            "description": "**やっ（つ）** · 七に一を足した数\n\n八つ やっつ · 七つより一つ多い数\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=516B) · [EDRDG·JMdict · 八つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%AB%E3%81%A4)",
+            "summary": "七に一を足した数"
+          },
+          "zh-TW": {
+            "description": "**やっ（つ）** · 七加一所得的數\n\n八つ やっつ · 八個\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=516B) · [EDRDG·JMdict · 八つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%AB%E3%81%A4)",
+            "summary": "七加一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-516d",
+      "title": "六",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**むっ（つ）** · 다섯에 하나를 더한 수\n\n六つ むっつ · 여섯 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=516D) · [EDRDG·JMdict · 六つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%AD%E3%81%A4)",
+      "summary": "다섯에 하나를 더한 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**むっ（つ）** · 다섯에 하나를 더한 수\n\n六つ むっつ · 여섯 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=516D) · [EDRDG·JMdict · 六つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%AD%E3%81%A4)",
+            "summary": "다섯에 하나를 더한 수"
+          },
+          "en-US": {
+            "description": "**むっ（つ）** · The number after five\n\n六つ むっつ · six things\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=516D) · [EDRDG·JMdict · 六つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%AD%E3%81%A4)",
+            "summary": "The number after five"
+          },
+          "ja": {
+            "description": "**むっ（つ）** · 五に一を足した数\n\n六つ むっつ · 五つより一つ多い数\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=516D) · [EDRDG·JMdict · 六つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%AD%E3%81%A4)",
+            "summary": "五に一を足した数"
+          },
+          "zh-TW": {
+            "description": "**むっ（つ）** · 五加一所得的數\n\n六つ むっつ · 六個\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=516D) · [EDRDG·JMdict · 六つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%AD%E3%81%A4)",
+            "summary": "五加一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e0b",
+      "title": "下",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**お（りる）** · 낮은 쪽, 또는 높은 곳에서 낮은 곳으로 이동함\n\n下りる おりる · 내려가다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E0B) · [EDRDG·JMdict · 下りる](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%8B%E3%82%8A%E3%82%8B)",
+      "summary": "낮은 쪽, 또는 높은 곳에서 낮은 곳으로 이동함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**お（りる）** · 낮은 쪽, 또는 높은 곳에서 낮은 곳으로 이동함\n\n下りる おりる · 내려가다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E0B) · [EDRDG·JMdict · 下りる](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%8B%E3%82%8A%E3%82%8B)",
+            "summary": "낮은 쪽, 또는 높은 곳에서 낮은 곳으로 이동함"
+          },
+          "en-US": {
+            "description": "**お（りる）** · A lower position or movement from higher to lower\n\n下りる おりる · to descend\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E0B) · [EDRDG·JMdict · 下りる](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%8B%E3%82%8A%E3%82%8B)",
+            "summary": "A lower position or movement from higher to lower"
+          },
+          "ja": {
+            "description": "**お（りる）** · 低い側、または高い所から低い所へ移動すること\n\n下りる おりる · 高い所から低い所へ移る\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E0B) · [EDRDG·JMdict · 下りる](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%8B%E3%82%8A%E3%82%8B)",
+            "summary": "低い側、または高い所から低い所へ移動すること"
+          },
+          "zh-TW": {
+            "description": "**お（りる）** · 較低的一側，或由高處往低處移動\n\n下りる おりる · 從高處往低處走\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E0B) · [EDRDG·JMdict · 下りる](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%8B%E3%82%8A%E3%82%8B)",
+            "summary": "較低的一側，或由高處往低處移動"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-opposite",
+          "targetCardId": "han-4e0a"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6c17",
+      "title": "気",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**キ** · 숨이나 공기, 또는 사람의 기운\n\n元気 げんき · 기운이 넘치거나 건강함\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C17) · [EDRDG·JMdict · 元気](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E6%B0%97)",
+      "summary": "숨이나 공기, 또는 사람의 기운",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**キ** · 숨이나 공기, 또는 사람의 기운\n\n元気 げんき · 기운이 넘치거나 건강함\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C17) · [EDRDG·JMdict · 元気](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E6%B0%97)",
+            "summary": "숨이나 공기, 또는 사람의 기운"
+          },
+          "en-US": {
+            "description": "**キ** · Breath or air, or the energy someone feels\n\n元気 げんき · being lively or in good health\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C17) · [EDRDG·JMdict · 元気](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E6%B0%97)",
+            "summary": "Breath or air, or the energy someone feels"
+          },
+          "ja": {
+            "description": "**キ** · 呼吸するときに出入りするもの、または人の活力\n\n元気 げんき · 活力があって健康な様子\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C17) · [EDRDG·JMdict · 元気](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E6%B0%97)",
+            "summary": "呼吸するときに出入りするもの、または人の活力"
+          },
+          "zh-TW": {
+            "description": "**キ** · 呼吸的氣息、空氣，或人的活力\n\n元気 げんき · 有活力或身體健康\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C17) · [EDRDG·JMdict · 元気](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%85%83%E6%B0%97)",
+            "summary": "呼吸的氣息、空氣，或人的活力"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5c0f",
+      "title": "小",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ちい（さい）** · 크기나 규모가 보통보다 작다\n\n小さい ちいさい · 작다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C0F) · [EDRDG·JMdict · 小さい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%8F%E3%81%95%E3%81%84)",
+      "summary": "크기나 규모가 보통보다 작다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ちい（さい）** · 크기나 규모가 보통보다 작다\n\n小さい ちいさい · 작다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C0F) · [EDRDG·JMdict · 小さい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%8F%E3%81%95%E3%81%84)",
+            "summary": "크기나 규모가 보통보다 작다"
+          },
+          "en-US": {
+            "description": "**ちい（さい）** · Smaller in size or scale than usual\n\n小さい ちいさい · to be small in size\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C0F) · [EDRDG·JMdict · 小さい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%8F%E3%81%95%E3%81%84)",
+            "summary": "Smaller in size or scale than usual"
+          },
+          "ja": {
+            "description": "**ちい（さい）** · 普通より寸法や規模が低い\n\n小さい ちいさい · 物の寸法があまり大きくない\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C0F) · [EDRDG·JMdict · 小さい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%8F%E3%81%95%E3%81%84)",
+            "summary": "普通より寸法や規模が低い"
+          },
+          "zh-TW": {
+            "description": "**ちい（さい）** · 體積或規模低於一般水準\n\n小さい ちいさい · 體積較小\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C0F) · [EDRDG·JMdict · 小さい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B0%8F%E3%81%95%E3%81%84)",
+            "summary": "體積或規模低於一般水準"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-opposite",
+          "targetCardId": "han-5927"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4e03",
+      "title": "七",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**なな（つ）** · 여섯에 하나를 더한 수\n\n七つ ななつ · 일곱 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E03) · [EDRDG·JMdict · 七つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%83%E3%81%A4)",
+      "summary": "여섯에 하나를 더한 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**なな（つ）** · 여섯에 하나를 더한 수\n\n七つ ななつ · 일곱 개\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E03) · [EDRDG·JMdict · 七つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%83%E3%81%A4)",
+            "summary": "여섯에 하나를 더한 수"
+          },
+          "en-US": {
+            "description": "**なな（つ）** · The number after six\n\n七つ ななつ · seven things\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E03) · [EDRDG·JMdict · 七つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%83%E3%81%A4)",
+            "summary": "The number after six"
+          },
+          "ja": {
+            "description": "**なな（つ）** · 六に一を足した数\n\n七つ ななつ · 六つより一つ多い数\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E03) · [EDRDG·JMdict · 七つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%83%E3%81%A4)",
+            "summary": "六に一を足した数"
+          },
+          "zh-TW": {
+            "description": "**なな（つ）** · 六加一所得的數\n\n七つ ななつ · 七個\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E03) · [EDRDG·JMdict · 七つ](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E4%B8%83%E3%81%A4)",
+            "summary": "六加一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5c71",
+      "title": "山",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**やま** · 주변 땅보다 높이 솟은 큰 지형\n\n山 やま · 산\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C71) · [EDRDG·JMdict · 山](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B1%B1)",
+      "summary": "주변 땅보다 높이 솟은 큰 지형",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**やま** · 주변 땅보다 높이 솟은 큰 지형\n\n山 やま · 산\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C71) · [EDRDG·JMdict · 山](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B1%B1)",
+            "summary": "주변 땅보다 높이 솟은 큰 지형"
+          },
+          "en-US": {
+            "description": "**やま** · A large landform rising high above its surroundings\n\n山 やま · a mountain\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C71) · [EDRDG·JMdict · 山](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B1%B1)",
+            "summary": "A large landform rising high above its surroundings"
+          },
+          "ja": {
+            "description": "**やま** · 周囲の土地より高く盛り上がった地形\n\n山 やま · 周りよりも高く隆起した地形\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C71) · [EDRDG·JMdict · 山](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B1%B1)",
+            "summary": "周囲の土地より高く盛り上がった地形"
+          },
+          "zh-TW": {
+            "description": "**やま** · 比周圍土地高聳的地形\n\n山 やま · 山\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C71) · [EDRDG·JMdict · 山](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E5%B1%B1)",
+            "summary": "比周圍土地高聳的地形"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6b63",
+      "title": "正",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ただ（しい）** · 사실이나 규칙에 어긋나지 않음\n\n正しい ただしい · 옳다, 맞다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6B63) · [EDRDG·JMdict · 正しい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%A3%E3%81%97%E3%81%84)",
+      "summary": "사실이나 규칙에 어긋나지 않음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ただ（しい）** · 사실이나 규칙에 어긋나지 않음\n\n正しい ただしい · 옳다, 맞다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6B63) · [EDRDG·JMdict · 正しい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%A3%E3%81%97%E3%81%84)",
+            "summary": "사실이나 규칙에 어긋나지 않음"
+          },
+          "en-US": {
+            "description": "**ただ（しい）** · Agreeing with a fact or rule\n\n正しい ただしい · to be right or correct\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6B63) · [EDRDG·JMdict · 正しい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%A3%E3%81%97%E3%81%84)",
+            "summary": "Agreeing with a fact or rule"
+          },
+          "ja": {
+            "description": "**ただ（しい）** · 事実や決まりに反していないこと\n\n正しい ただしい · 基準や事実に合っている\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6B63) · [EDRDG·JMdict · 正しい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%A3%E3%81%97%E3%81%84)",
+            "summary": "事実や決まりに反していないこと"
+          },
+          "zh-TW": {
+            "description": "**ただ（しい）** · 符合事實或規則\n\n正しい ただしい · 正確、符合事實\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6B63) · [EDRDG·JMdict · 正しい](https://www.edrdg.org/cgi-bin/wwwjdic/wwwjdic?1MUJ%E6%AD%A3%E3%81%97%E3%81%84)",
+            "summary": "符合事實或規則"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    }
+  ]
+}

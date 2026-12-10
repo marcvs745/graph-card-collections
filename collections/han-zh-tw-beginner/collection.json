@@ -1,0 +1,1723 @@
+{
+  "protocolVersion": 2,
+  "collectionId": "builtin-han-zh-tw-beginner",
+  "contentVersion": "han-regional-1",
+  "title": "대만 한자 · 초급",
+  "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다.\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\n國家教育研究院 · [漢字表、TBCL 華語文詞表 2026](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n教育部 · [《國語辭典簡編本》2014_20260929、《重編國語辭典修訂本》](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html) · [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/) · verification references",
+  "localization": {
+    "sourceLocale": "ko",
+    "translations": {
+      "ko": {
+        "title": "대만 한자 · 초급",
+        "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다.\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\n國家教育研究院 · [漢字表、TBCL 華語文詞表 2026](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n教育部 · [《國語辭典簡編本》2014_20260929、《重編國語辭典修訂本》](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html) · [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/) · verification references"
+      },
+      "en-US": {
+        "title": "Taiwan Hanzi · Beginner",
+        "description": "Learn Taiwan’s traditional characters and Mandarin readings with Zhuyin and Pinyin.\n\nSources and terms\n\nCharacters and examples were selected using the sources below. Explanations and translations were newly written.\n\n國家教育研究院 · [漢字表、TBCL 華語文詞表 2026](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n教育部 · [《國語辭典簡編本》2014_20260929、《重編國語辭典修訂本》](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html) · [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/) · verification references"
+      },
+      "ja": {
+        "title": "台湾の漢字 · 初級",
+        "description": "台湾の繁体字の読みを注音符号とピンインで学びます。\n\n資料と利用条件\n\n以下の資料で表記と読みを照合して収録字と用例を選び、意味と訳を新しく執筆しました。\n\n國家教育研究院 · [漢字表、TBCL 華語文詞表 2026](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n教育部 · [《國語辭典簡編本》2014_20260929、《重編國語辭典修訂本》](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html) · [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/) · verification references"
+      },
+      "zh-TW": {
+        "title": "臺灣漢字 · 初級",
+        "description": "透過實際詞彙學習臺灣的標準繁體字、注音與拼音。\n\n資料與使用條款\n\n以以下資料核對字形與讀音後選錄字詞，字義與譯文均另外撰寫。\n\n國家教育研究院 · [漢字表、TBCL 華語文詞表 2026](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n教育部 · [《國語辭典簡編本》2014_20260929、《重編國語辭典修訂本》](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html) · [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/) · verification references"
+      }
+    }
+  },
+  "publishedAt": "2026-12-10T15:28:25+09:00",
+  "topics": [
+    "한자",
+    "문자·부수",
+    "중국어",
+    "초급"
+  ],
+  "viewMode": "both",
+  "assets": [],
+  "customRelations": [
+    {
+      "id": "custom:han-component",
+      "label": "구성 요소",
+      "localizedLabels": {
+        "ko": "구성 요소",
+        "en-US": "Component",
+        "ja": "構成要素",
+        "zh-TW": "構件"
+      }
+    },
+    {
+      "id": "custom:han-opposite",
+      "label": "반대말",
+      "localizedLabels": {
+        "ko": "반대말",
+        "en-US": "Opposite",
+        "ja": "反対",
+        "zh-TW": "相反"
+      }
+    },
+    {
+      "id": "custom:han-compound",
+      "label": "같은 단어에서 쓰임",
+      "localizedLabels": {
+        "ko": "같은 단어에서 쓰임",
+        "en-US": "Used in the same word",
+        "ja": "同じ語に使われる",
+        "zh-TW": "用於同一詞語"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "cardId": "han-6c34",
+      "title": "水",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄕㄨㄟˇ shuǐ** · 물\n\n水分 ㄕㄨㄟˇ ㄈㄣˋ shuǐfèn · 물기\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 水分](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B0%B4%E5%88%86)",
+      "summary": "마시거나 씻는 데 쓰는 투명한 액체",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄕㄨㄟˇ shuǐ** · 물\n\n水分 ㄕㄨㄟˇ ㄈㄣˋ shuǐfèn · 물기\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 水分](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B0%B4%E5%88%86)",
+            "summary": "마시거나 씻는 데 쓰는 투명한 액체"
+          },
+          "en-US": {
+            "description": "**ㄕㄨㄟˇ shuǐ** · water\n\n水分 ㄕㄨㄟˇ ㄈㄣˋ shuǐfèn · moisture contained in a substance\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 水分](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B0%B4%E5%88%86)",
+            "summary": "The clear liquid people drink and wash with"
+          },
+          "ja": {
+            "description": "**ㄕㄨㄟˇ shuǐ** · 水\n\n水分 ㄕㄨㄟˇ ㄈㄣˋ shuǐfèn · 物質に含まれる水分\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 水分](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B0%B4%E5%88%86)",
+            "summary": "飲んだり洗い物をしたりするのに使う透明な液体"
+          },
+          "zh-TW": {
+            "description": "**ㄕㄨㄟˇ shuǐ** · 水\n\n水分 ㄕㄨㄟˇ ㄈㄣˋ shuǐfèn · 物質所含的水分\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 水分](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B0%B4%E5%88%86)",
+            "summary": "可飲用或清洗物品的透明液體"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6cb3",
+      "title": "河",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄏㄜˊ hé** · 강\n\n河流 ㄏㄜˊ ㄌㄧㄡˊ héliú · 강줄기\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 河流](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B2%B3%E6%B5%81)",
+      "summary": "육지에서 물이 한 줄기로 모여 흐르는 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄏㄜˊ hé** · 강\n\n河流 ㄏㄜˊ ㄌㄧㄡˊ héliú · 강줄기\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 河流](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B2%B3%E6%B5%81)",
+            "summary": "육지에서 물이 한 줄기로 모여 흐르는 곳"
+          },
+          "en-US": {
+            "description": "**ㄏㄜˊ hé** · a river\n\n河流 ㄏㄜˊ ㄌㄧㄡˊ héliú · a natural flowing body of water\n\nLook for the `氵` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 河流](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B2%B3%E6%B5%81)",
+            "summary": "A natural channel along which a stream flows"
+          },
+          "ja": {
+            "description": "**ㄏㄜˊ hé** · 川\n\n河流 ㄏㄜˊ ㄌㄧㄡˊ héliú · 自然に流れる川\n\nこの字の中から `氵` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 河流](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B2%B3%E6%B5%81)",
+            "summary": "陸地を流れ下る自然の流れ"
+          },
+          "zh-TW": {
+            "description": "**ㄏㄜˊ hé** · 河流\n\n河流 ㄏㄜˊ ㄌㄧㄡˊ héliú · 天然形成、會流動的河川\n\n在這個字裡找出 `氵` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 河流](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B2%B3%E6%B5%81)",
+            "summary": "在陸地上匯流而下的天然水道"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6c34"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6d77",
+      "title": "海",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄏㄞˇ hǎi** · 바다\n\n海岸 ㄏㄞˇ ㄢˋ hǎi'àn · 해안\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 海岸](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B5%B7%E5%B2%B8)",
+      "summary": "육지를 둘러싼 짠물이 넓게 펼쳐진 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄏㄞˇ hǎi** · 바다\n\n海岸 ㄏㄞˇ ㄢˋ hǎi'àn · 해안\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 海岸](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B5%B7%E5%B2%B8)",
+            "summary": "육지를 둘러싼 짠물이 넓게 펼쳐진 곳"
+          },
+          "en-US": {
+            "description": "**ㄏㄞˇ hǎi** · the sea\n\n海岸 ㄏㄞˇ ㄢˋ hǎi'àn · the coast where dry land meets the sea\n\nLook for the `氵` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 海岸](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B5%B7%E5%B2%B8)",
+            "summary": "A wide expanse of salt water around the land"
+          },
+          "ja": {
+            "description": "**ㄏㄞˇ hǎi** · 海\n\n海岸 ㄏㄞˇ ㄢˋ hǎi'àn · 陸地と海が接する海岸\n\nこの字の中から `氵` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 海岸](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B5%B7%E5%B2%B8)",
+            "summary": "陸地の周りに広がる塩分を含んだ水域"
+          },
+          "zh-TW": {
+            "description": "**ㄏㄞˇ hǎi** · 海\n\n海岸 ㄏㄞˇ ㄢˋ hǎi'àn · 陸地與海洋相接的地帶\n\n在這個字裡找出 `氵` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 海岸](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B5%B7%E5%B2%B8)",
+            "summary": "環繞陸地的廣闊鹹水水域"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6c34"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-6d0b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6d0b",
+      "title": "洋",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄧㄤˊ yáng** · 큰 바다\n\n海洋 ㄏㄞˇ ㄧㄤˊ hǎiyáng · 해양\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 海洋](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B5%B7%E6%B4%8B)",
+      "summary": "태평양처럼 대륙 사이에 걸쳐 펼쳐진 큰 바다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄧㄤˊ yáng** · 큰 바다\n\n海洋 ㄏㄞˇ ㄧㄤˊ hǎiyáng · 해양\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 海洋](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B5%B7%E6%B4%8B)",
+            "summary": "태평양처럼 대륙 사이에 걸쳐 펼쳐진 큰 바다"
+          },
+          "en-US": {
+            "description": "**ㄧㄤˊ yáng** · an ocean\n\n海洋 ㄏㄞˇ ㄧㄤˊ hǎiyáng · the vast saltwater areas of the Earth\n\nLook for the `氵` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 海洋](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B5%B7%E6%B4%8B)",
+            "summary": "An immense body of salt water between continents, such as the Pacific"
+          },
+          "ja": {
+            "description": "**ㄧㄤˊ yáng** · 大洋\n\n海洋 ㄏㄞˇ ㄧㄤˊ hǎiyáng · 地球上の広大な塩水の領域\n\nこの字の中から `氵` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 海洋](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B5%B7%E6%B4%8B)",
+            "summary": "大陸の間に広がる特に巨大な塩水の領域"
+          },
+          "zh-TW": {
+            "description": "**ㄧㄤˊ yáng** · 大洋\n\n海洋 ㄏㄞˇ ㄧㄤˊ hǎiyáng · 地球上廣闊的鹹水水域\n\n在這個字裡找出 `氵` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 海洋](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%B5%B7%E6%B4%8B)",
+            "summary": "橫跨大陸之間一望無際的鹹水水域"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6c34"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-6d77"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4eba",
+      "title": "人",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄖㄣˊ rén** · 사람\n\n家人 ㄐㄧㄚ ㄖㄣˊ jiārén · 가족\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 家人](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AE%B6%E4%BA%BA)",
+      "summary": "인구를 셀 때 한 명으로 세는 존재",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄖㄣˊ rén** · 사람\n\n家人 ㄐㄧㄚ ㄖㄣˊ jiārén · 가족\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 家人](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AE%B6%E4%BA%BA)",
+            "summary": "인구를 셀 때 한 명으로 세는 존재"
+          },
+          "en-US": {
+            "description": "**ㄖㄣˊ rén** · a person\n\n家人 ㄐㄧㄚ ㄖㄣˊ jiārén · a member of one's family\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 家人](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AE%B6%E4%BA%BA)",
+            "summary": "An individual counted as one member of the population"
+          },
+          "ja": {
+            "description": "**ㄖㄣˊ rén** · 人\n\n家人 ㄐㄧㄚ ㄖㄣˊ jiārén · 家族の一員\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 家人](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AE%B6%E4%BA%BA)",
+            "summary": "住民の数を調べる際に一名として数える存在"
+          },
+          "zh-TW": {
+            "description": "**ㄖㄣˊ rén** · 人\n\n家人 ㄐㄧㄚ ㄖㄣˊ jiārén · 家中的一員\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 家人](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AE%B6%E4%BA%BA)",
+            "summary": "統計居民數量時可以用「一名」計數的個體"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4f11",
+      "title": "休",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄒㄧㄡ xiū** · 쉬다\n\n休假 ㄒㄧㄡ ㄐㄧㄚˋ xiūjià · 휴가를 내다\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 休假](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BC%91%E5%81%87)",
+      "summary": "하던 일을 잠시 멈추어 몸이나 마음을 쉬게 함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄒㄧㄡ xiū** · 쉬다\n\n休假 ㄒㄧㄡ ㄐㄧㄚˋ xiūjià · 휴가를 내다\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 休假](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BC%91%E5%81%87)",
+            "summary": "하던 일을 잠시 멈추어 몸이나 마음을 쉬게 함"
+          },
+          "en-US": {
+            "description": "**ㄒㄧㄡ xiū** · to rest\n\n休假 ㄒㄧㄡ ㄐㄧㄚˋ xiūjià · to take time off from work or school\n\nLook for the `亻` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 休假](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BC%91%E5%81%87)",
+            "summary": "Pausing an activity to recover physically or mentally"
+          },
+          "ja": {
+            "description": "**ㄒㄧㄡ xiū** · 休む\n\n休假 ㄒㄧㄡ ㄐㄧㄚˋ xiūjià · 仕事や学校を休んで休暇を取る\n\nこの字の中から `亻` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 休假](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BC%91%E5%81%87)",
+            "summary": "作業を一時中断して心や体を回復させること"
+          },
+          "zh-TW": {
+            "description": "**ㄒㄧㄡ xiū** · 休息\n\n休假 ㄒㄧㄡ ㄐㄧㄚˋ xiūjià · 放假休息或請假休息\n\n在這個字裡找出 `亻` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 休假](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BC%91%E5%81%87)",
+            "summary": "暫停手邊的活動，讓身心恢復"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-4eba"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4f4f",
+      "title": "住",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄓㄨˋ zhù** · 살다, 머무르다\n\n住址 ㄓㄨˋ ㄓˇ zhùzhǐ · 거주지 주소\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 住址](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BD%8F%E5%9D%80)",
+      "summary": "어떤 곳을 생활의 터전으로 삼아 지냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄓㄨˋ zhù** · 살다, 머무르다\n\n住址 ㄓㄨˋ ㄓˇ zhùzhǐ · 거주지 주소\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 住址](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BD%8F%E5%9D%80)",
+            "summary": "어떤 곳을 생활의 터전으로 삼아 지냄"
+          },
+          "en-US": {
+            "description": "**ㄓㄨˋ zhù** · to live or stay in a place\n\n住址 ㄓㄨˋ ㄓˇ zhùzhǐ · the address where a person lives\n\nLook for the `亻` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 住址](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BD%8F%E5%9D%80)",
+            "summary": "Making a place one's home"
+          },
+          "ja": {
+            "description": "**ㄓㄨˋ zhù** · 住む、滞在する\n\n住址 ㄓㄨˋ ㄓˇ zhùzhǐ · 住んでいる場所の住所\n\nこの字の中から `亻` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 住址](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BD%8F%E5%9D%80)",
+            "summary": "ある場所を生活の拠点にすること"
+          },
+          "zh-TW": {
+            "description": "**ㄓㄨˋ zhù** · 居住、留宿\n\n住址 ㄓㄨˋ ㄓˇ zhùzhǐ · 居住地的地址\n\n在這個字裡找出 `亻` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 住址](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BD%8F%E5%9D%80)",
+            "summary": "把某個地方當作日常生活的居所"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-4eba"
+        }
+      ]
+    },
+    {
+      "cardId": "han-9ad4",
+      "title": "體",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄊㄧˇ tǐ** · 몸\n\n體溫 ㄊㄧˇ ㄨㄣ tǐwēn · 체온\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 體溫](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%AB%94%E6%BA%AB)",
+      "summary": "머리와 팔다리를 비롯한 몸 전체",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄊㄧˇ tǐ** · 몸\n\n體溫 ㄊㄧˇ ㄨㄣ tǐwēn · 체온\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 體溫](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%AB%94%E6%BA%AB)",
+            "summary": "머리와 팔다리를 비롯한 몸 전체"
+          },
+          "en-US": {
+            "description": "**ㄊㄧˇ tǐ** · the body\n\n體溫 ㄊㄧˇ ㄨㄣ tǐwēn · the temperature of the body\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 體溫](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%AB%94%E6%BA%AB)",
+            "summary": "The whole physical form, including the head and limbs"
+          },
+          "ja": {
+            "description": "**ㄊㄧˇ tǐ** · 身体、からだ\n\n體溫 ㄊㄧˇ ㄨㄣ tǐwēn · 体の温度\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 體溫](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%AB%94%E6%BA%AB)",
+            "summary": "頭や手足まで含めたからだ"
+          },
+          "zh-TW": {
+            "description": "**ㄊㄧˇ tǐ** · 身體\n\n體溫 ㄊㄧˇ ㄨㄣ tǐwēn · 身體的溫度\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 體溫](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%AB%94%E6%BA%AB)",
+            "summary": "包含頭部和四肢在內的整個身軀"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-624b",
+      "title": "手",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄕㄡˇ shǒu** · 손\n\n手套 ㄕㄡˇ ㄊㄠˋ shǒutào · 장갑\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 手套](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%8B%E5%A5%97)",
+      "summary": "팔 끝에 있어 물건을 잡는 신체 부위",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄕㄡˇ shǒu** · 손\n\n手套 ㄕㄡˇ ㄊㄠˋ shǒutào · 장갑\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 手套](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%8B%E5%A5%97)",
+            "summary": "팔 끝에 있어 물건을 잡는 신체 부위"
+          },
+          "en-US": {
+            "description": "**ㄕㄡˇ shǒu** · a hand\n\n手套 ㄕㄡˇ ㄊㄠˋ shǒutào · a glove\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 手套](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%8B%E5%A5%97)",
+            "summary": "The part at the end of the arm used to grasp things"
+          },
+          "ja": {
+            "description": "**ㄕㄡˇ shǒu** · 手\n\n手套 ㄕㄡˇ ㄊㄠˋ shǒutào · 手を覆う手袋\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 手套](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%8B%E5%A5%97)",
+            "summary": "腕の先にあり、物をつかむ部位"
+          },
+          "zh-TW": {
+            "description": "**ㄕㄡˇ shǒu** · 手\n\n手套 ㄕㄡˇ ㄊㄠˋ shǒutào · 戴在手上以保護手部或保暖的衣物\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 手套](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%8B%E5%A5%97)",
+            "summary": "位於上肢末端、能抓住物品的部位"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-6307"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6253",
+      "title": "打",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄉㄚˇ dǎ** · 치다, 어떤 동작을 나타내다\n\n打開 ㄉㄚˇ ㄎㄞ dǎkāi · 열다\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 打開](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%93%E9%96%8B)",
+      "summary": "손이나 도구로 물체에 힘을 가하거나, 열기 같은 동작을 나타냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄉㄚˇ dǎ** · 치다, 어떤 동작을 나타내다\n\n打開 ㄉㄚˇ ㄎㄞ dǎkāi · 열다\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 打開](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%93%E9%96%8B)",
+            "summary": "손이나 도구로 물체에 힘을 가하거나, 열기 같은 동작을 나타냄"
+          },
+          "en-US": {
+            "description": "**ㄉㄚˇ dǎ** · to hit, or to perform an action\n\n打開 ㄉㄚˇ ㄎㄞ dǎkāi · to open something\n\nLook for the `扌` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 打開](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%93%E9%96%8B)",
+            "summary": "To strike an object, also used in expressions for actions such as opening something"
+          },
+          "ja": {
+            "description": "**ㄉㄚˇ dǎ** · 打つ、ある動作をする\n\n打開 ㄉㄚˇ ㄎㄞ dǎkāi · 閉じたものを開ける\n\nこの字の中から `扌` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 打開](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%93%E9%96%8B)",
+            "summary": "物をたたく動作のほか、開けるなどの日常動作にも用いる"
+          },
+          "zh-TW": {
+            "description": "**ㄉㄚˇ dǎ** · 擊打，或表示進行某種動作\n\n打開 ㄉㄚˇ ㄎㄞ dǎkāi · 把關閉的東西弄開\n\n在這個字裡找出 `扌` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 打開](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%93%E9%96%8B)",
+            "summary": "可表示敲擊物品，也用於開啟等日常動作"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-624b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6301",
+      "title": "持",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄔˊ chí** · 가지다, 유지하다\n\n保持 ㄅㄠˇ ㄔˊ bǎochí · 유지하다\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 保持](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BF%9D%E6%8C%81)",
+      "summary": "어떤 상태를 바뀌지 않게 이어 가거나 물건을 손에 쥠",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄔˊ chí** · 가지다, 유지하다\n\n保持 ㄅㄠˇ ㄔˊ bǎochí · 유지하다\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 保持](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BF%9D%E6%8C%81)",
+            "summary": "어떤 상태를 바뀌지 않게 이어 가거나 물건을 손에 쥠"
+          },
+          "en-US": {
+            "description": "**ㄔˊ chí** · to hold or maintain\n\n保持 ㄅㄠˇ ㄔˊ bǎochí · to keep a state or condition unchanged\n\nLook for the `扌` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 保持](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BF%9D%E6%8C%81)",
+            "summary": "Keeping a condition unchanged or holding something in the hand"
+          },
+          "ja": {
+            "description": "**ㄔˊ chí** · 持つ、維持する\n\n保持 ㄅㄠˇ ㄔˊ bǎochí · ある状態を保つ\n\nこの字の中から `扌` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 保持](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BF%9D%E6%8C%81)",
+            "summary": "ある状態を保ち続けるか、物を手でつかんでいること"
+          },
+          "zh-TW": {
+            "description": "**ㄔˊ chí** · 持有、維持\n\n保持 ㄅㄠˇ ㄔˊ bǎochí · 使狀態維持不變\n\n在這個字裡找出 `扌` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 保持](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BF%9D%E6%8C%81)",
+            "summary": "使某種狀態不變，或把物品拿在手中"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-624b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6307",
+      "title": "指",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄓˇ zhǐ** · 손가락, 가리키다\n\n手指 ㄕㄡˇ ㄓˇ shǒuzhǐ · 손가락\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 手指](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%8B%E6%8C%87)",
+      "summary": "손바닥 끝의 다섯 부분, 또는 그중 하나로 방향을 알리는 동작",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄓˇ zhǐ** · 손가락, 가리키다\n\n手指 ㄕㄡˇ ㄓˇ shǒuzhǐ · 손가락\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 手指](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%8B%E6%8C%87)",
+            "summary": "손바닥 끝의 다섯 부분, 또는 그중 하나로 방향을 알리는 동작"
+          },
+          "en-US": {
+            "description": "**ㄓˇ zhǐ** · a finger or the act of pointing\n\n手指 ㄕㄡˇ ㄓˇ shǒuzhǐ · a finger at the end of the hand\n\nLook for the `扌` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 手指](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%8B%E6%8C%87)",
+            "summary": "One of the five digits of a hand, or using one to show direction"
+          },
+          "ja": {
+            "description": "**ㄓˇ zhǐ** · 指、指し示すこと\n\n手指 ㄕㄡˇ ㄓˇ shǒuzhǐ · 手の先の指\n\nこの字の中から `扌` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 手指](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%8B%E6%8C%87)",
+            "summary": "手の先の五つの部分、またはその一つで方向を示すこと"
+          },
+          "zh-TW": {
+            "description": "**ㄓˇ zhǐ** · 手指、指向\n\n手指 ㄕㄡˇ ㄓˇ shǒuzhǐ · 手掌末端的指頭\n\n在這個字裡找出 `扌` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 手指](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%89%8B%E6%8C%87)",
+            "summary": "手掌末端的五個部位之一，也可用來示意方向"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-624b"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-624b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6728",
+      "title": "木",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄇㄨˋ mù** · 나무\n\n木材 ㄇㄨˋ ㄘㄞˊ mùcái · 목재\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 木材](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%A8%E6%9D%90)",
+      "summary": "줄기가 단단하고 가지를 내는 식물",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄇㄨˋ mù** · 나무\n\n木材 ㄇㄨˋ ㄘㄞˊ mùcái · 목재\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 木材](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%A8%E6%9D%90)",
+            "summary": "줄기가 단단하고 가지를 내는 식물"
+          },
+          "en-US": {
+            "description": "**ㄇㄨˋ mù** · a tree or wood\n\n木材 ㄇㄨˋ ㄘㄞˊ mùcái · wood used as a material\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 木材](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%A8%E6%9D%90)",
+            "summary": "A plant with a hard trunk and branches"
+          },
+          "ja": {
+            "description": "**ㄇㄨˋ mù** · 木、木材\n\n木材 ㄇㄨˋ ㄘㄞˊ mùcái · 材料として使う木\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 木材](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%A8%E6%9D%90)",
+            "summary": "硬い幹があり、枝を伸ばす植物"
+          },
+          "zh-TW": {
+            "description": "**ㄇㄨˋ mù** · 樹木、木材\n\n木材 ㄇㄨˋ ㄘㄞˊ mùcái · 用於建造或製作物品的木料\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 木材](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%A8%E6%9D%90)",
+            "summary": "有堅硬樹幹並會長出枝條的植物"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6797",
+      "title": "林",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄌㄧㄣˊ lín** · 수풀\n\n森林 ㄙㄣ ㄌㄧㄣˊ sēnlín · 숲\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 森林](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%A3%AE%E6%9E%97)",
+      "summary": "여러 그루의 나무가 한곳에 모여 자라는 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄌㄧㄣˊ lín** · 수풀\n\n森林 ㄙㄣ ㄌㄧㄣˊ sēnlín · 숲\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 森林](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%A3%AE%E6%9E%97)",
+            "summary": "여러 그루의 나무가 한곳에 모여 자라는 곳"
+          },
+          "en-US": {
+            "description": "**ㄌㄧㄣˊ lín** · a grove or woodland\n\n森林 ㄙㄣ ㄌㄧㄣˊ sēnlín · a forest with many trees\n\nLook for the `木` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 森林](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%A3%AE%E6%9E%97)",
+            "summary": "A place where many trees grow close together"
+          },
+          "ja": {
+            "description": "**ㄌㄧㄣˊ lín** · 林\n\n森林 ㄙㄣ ㄌㄧㄣˊ sēnlín · 木が生い茂る森林\n\nこの字の中から `木` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 森林](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%A3%AE%E6%9E%97)",
+            "summary": "多くの木が集まって生えている場所"
+          },
+          "zh-TW": {
+            "description": "**ㄌㄧㄣˊ lín** · 樹林\n\n森林 ㄙㄣ ㄌㄧㄣˊ sēnlín · 樹木密集生長的大片地方\n\n在這個字裡找出 `木` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 森林](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%A3%AE%E6%9E%97)",
+            "summary": "許多樹木聚集生長的地方"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6728"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6821",
+      "title": "校",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄒㄧㄠˋ xiào** · 학교\n\n學校 ㄒㄩㄝˊ ㄒㄧㄠˋ xuéxiào · 학교\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 學校](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AD%B8%E6%A0%A1)",
+      "summary": "학생이 다니며 수업을 받는 기관",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄒㄧㄠˋ xiào** · 학교\n\n學校 ㄒㄩㄝˊ ㄒㄧㄠˋ xuéxiào · 학교\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 學校](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AD%B8%E6%A0%A1)",
+            "summary": "학생이 다니며 수업을 받는 기관"
+          },
+          "en-US": {
+            "description": "**ㄒㄧㄠˋ xiào** · a school\n\n學校 ㄒㄩㄝˊ ㄒㄧㄠˋ xuéxiào · an institution where students study\n\nLook for the `木` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 學校](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AD%B8%E6%A0%A1)",
+            "summary": "An institution students attend to take classes"
+          },
+          "ja": {
+            "description": "**ㄒㄧㄠˋ xiào** · 学校\n\n學校 ㄒㄩㄝˊ ㄒㄧㄠˋ xuéxiào · 生徒や学生が学ぶ学校\n\nこの字の中から `木` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 學校](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AD%B8%E6%A0%A1)",
+            "summary": "児童や生徒が通い、授業を受ける施設"
+          },
+          "zh-TW": {
+            "description": "**ㄒㄧㄠˋ xiào** · 學校\n\n學校 ㄒㄩㄝˊ ㄒㄧㄠˋ xuéxiào · 學生接受教學的機構\n\n在這個字裡找出 `木` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 學校](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AD%B8%E6%A0%A1)",
+            "summary": "學生前往上課的教育機構"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6728"
+        }
+      ]
+    },
+    {
+      "cardId": "han-672c",
+      "title": "本",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄅㄣˇ běn** · 책이나 공책과 관련된 글자\n\n本子 ㄅㄣˇ ˙ㄗ běnzi · 공책\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 本子](https://dict.revised.moe.edu.tw/dictView.jsp?ID=17109)",
+      "summary": "글이나 그림이 실린 여러 장의 종이를 묶어 읽게 한 것",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄅㄣˇ běn** · 책이나 공책과 관련된 글자\n\n本子 ㄅㄣˇ ˙ㄗ běnzi · 공책\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 本子](https://dict.revised.moe.edu.tw/dictView.jsp?ID=17109)",
+            "summary": "글이나 그림이 실린 여러 장의 종이를 묶어 읽게 한 것"
+          },
+          "en-US": {
+            "description": "**ㄅㄣˇ běn** · used in words for books and bound notebooks\n\n本子 ㄅㄣˇ ˙ㄗ běnzi · a bound notebook\n\nLook for the `木` shape in this character.\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 本子](https://dict.revised.moe.edu.tw/dictView.jsp?ID=17109)",
+            "summary": "Bound pages of writing or pictures made for reading"
+          },
+          "ja": {
+            "description": "**ㄅㄣˇ běn** · 書物や冊子を表す字\n\n本子 ㄅㄣˇ ˙ㄗ běnzi · 書き込みに使うノート\n\nこの字の中から `木` の形を探しましょう。\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 本子](https://dict.revised.moe.edu.tw/dictView.jsp?ID=17109)",
+            "summary": "文章や絵のある紙をまとめ、読めるようにした物"
+          },
+          "zh-TW": {
+            "description": "**ㄅㄣˇ běn** · 可用於表示書冊的詞裡\n\n本子 ㄅㄣˇ ˙ㄗ běnzi · 裝訂成冊、用來書寫的簿子\n\n在這個字裡找出 `木` 的形狀。\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 本子](https://dict.revised.moe.edu.tw/dictView.jsp?ID=17109)",
+            "summary": "把印有文字或圖畫的紙頁裝訂成冊的讀物"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6728"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4e00",
+      "title": "一",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄧ yī** · 하나\n\n第一 ㄉㄧˋ ㄧ dìyī · 첫째\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 第一](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E7%AC%AC%E4%B8%80)",
+      "summary": "가장 작은 양의 정수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄧ yī** · 하나\n\n第一 ㄉㄧˋ ㄧ dìyī · 첫째\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 第一](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E7%AC%AC%E4%B8%80)",
+            "summary": "가장 작은 양의 정수"
+          },
+          "en-US": {
+            "description": "**ㄧ yī** · the number one\n\n第一 ㄉㄧˋ ㄧ dìyī · first in order or rank\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 第一](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E7%AC%AC%E4%B8%80)",
+            "summary": "The smallest positive whole number"
+          },
+          "ja": {
+            "description": "**ㄧ yī** · 数の一\n\n第一 ㄉㄧˋ ㄧ dìyī · 順序や順位で一番目\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 第一](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E7%AC%AC%E4%B8%80)",
+            "summary": "正の整数のうち最も小さい数"
+          },
+          "zh-TW": {
+            "description": "**ㄧ yī** · 數字一\n\n第一 ㄉㄧˋ ㄧ dìyī · 順序或名次排在最前面\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 第一](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E7%AC%AC%E4%B8%80)",
+            "summary": "最小的正整數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e8c",
+      "title": "二",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄦˋ èr** · 둘\n\n二 ㄦˋ èr · 숫자 2\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 二](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BA%8C)",
+      "summary": "하나에 하나를 더한 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄦˋ èr** · 둘\n\n二 ㄦˋ èr · 숫자 2\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 二](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BA%8C)",
+            "summary": "하나에 하나를 더한 수"
+          },
+          "en-US": {
+            "description": "**ㄦˋ èr** · the number two\n\n二 ㄦˋ èr · the number two\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 二](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BA%8C)",
+            "summary": "The number obtained by adding one to one"
+          },
+          "ja": {
+            "description": "**ㄦˋ èr** · 数の二\n\n二 ㄦˋ èr · 一足す一で得られる数\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 二](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BA%8C)",
+            "summary": "一に一を加えた数"
+          },
+          "zh-TW": {
+            "description": "**ㄦˋ èr** · 數字二\n\n二 ㄦˋ èr · 由一加一所得的數\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 二](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BA%8C)",
+            "summary": "把一再加上一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e09",
+      "title": "三",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄙㄢ sān** · 셋\n\n三角形 ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ sānjiǎoxíng · 삼각형\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 三角形](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%89%E8%A7%92%E5%BD%A2)",
+      "summary": "삼각형의 변을 모두 셌을 때의 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄙㄢ sān** · 셋\n\n三角形 ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ sānjiǎoxíng · 삼각형\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 三角形](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%89%E8%A7%92%E5%BD%A2)",
+            "summary": "삼각형의 변을 모두 셌을 때의 수"
+          },
+          "en-US": {
+            "description": "**ㄙㄢ sān** · the number three\n\n三角形 ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ sānjiǎoxíng · a shape with three sides\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 三角形](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%89%E8%A7%92%E5%BD%A2)",
+            "summary": "The number of sides of a triangle"
+          },
+          "ja": {
+            "description": "**ㄙㄢ sān** · 数の三\n\n三角形 ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ sānjiǎoxíng · 三つの辺で囲まれた図形\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 三角形](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%89%E8%A7%92%E5%BD%A2)",
+            "summary": "さんかく形の辺をすべて数えた数"
+          },
+          "zh-TW": {
+            "description": "**ㄙㄢ sān** · 數字三\n\n三角形 ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ sānjiǎoxíng · 由三條邊圍成的圖形\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 三角形](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%89%E8%A7%92%E5%BD%A2)",
+            "summary": "兩個加上一個所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-767c",
+      "title": "發",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄈㄚ fā** · 보내다, 떠나다\n\n出發 ㄔㄨ ㄈㄚ chūfā · 출발하다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 出發](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%87%BA%E7%99%BC)",
+      "summary": "목적지를 향해 길을 떠나는 동작",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄈㄚ fā** · 보내다, 떠나다\n\n出發 ㄔㄨ ㄈㄚ chūfā · 출발하다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 出發](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%87%BA%E7%99%BC)",
+            "summary": "목적지를 향해 길을 떠나는 동작"
+          },
+          "en-US": {
+            "description": "**ㄈㄚ fā** · to send or set out\n\n出發 ㄔㄨ ㄈㄚ chūfā · to set off for a destination\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 出發](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%87%BA%E7%99%BC)",
+            "summary": "The act of setting out for a destination"
+          },
+          "ja": {
+            "description": "**ㄈㄚ fā** · 送る、出発する\n\n出發 ㄔㄨ ㄈㄚ chūfā · 目的地へ向けて出かける\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 出發](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%87%BA%E7%99%BC)",
+            "summary": "目的地に向けて出かける動作"
+          },
+          "zh-TW": {
+            "description": "**ㄈㄚ fā** · 送出、啟程\n\n出發 ㄔㄨ ㄈㄚ chūfā · 朝目的地啟程\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 出發](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%87%BA%E7%99%BC)",
+            "summary": "朝著目的地啟程的動作"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-7684",
+      "title": "的",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**˙ㄉㄜ de** · 꾸미는 말과 뒤의 명사를 잇거나 소유 관계를 나타내는 조사\n\n的 ˙ㄉㄜ de · 명사 앞에 붙이는 소유·수식 표지\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 的](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E7%9A%84)",
+      "summary": "꾸미는 말과 뒤의 명사를 잇거나 소유 관계를 나타내는 조사",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**˙ㄉㄜ de** · 꾸미는 말과 뒤의 명사를 잇거나 소유 관계를 나타내는 조사\n\n的 ˙ㄉㄜ de · 명사 앞에 붙이는 소유·수식 표지\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 的](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E7%9A%84)",
+            "summary": "꾸미는 말과 뒤의 명사를 잇거나 소유 관계를 나타내는 조사"
+          },
+          "en-US": {
+            "description": "**˙ㄉㄜ de** · A particle linking a modifier to a noun or marking possession\n\n的 ˙ㄉㄜ de · a possessive or attributive marker before a noun\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 的](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E7%9A%84)",
+            "summary": "A particle linking a modifier to a noun or marking possession"
+          },
+          "ja": {
+            "description": "**˙ㄉㄜ de** · 修飾語を名詞につないだり所有関係を示したりする助詞\n\n的 ˙ㄉㄜ de · 名詞の前で所有や修飾を示す助詞\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 的](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E7%9A%84)",
+            "summary": "修飾語を名詞につないだり所有関係を示したりする助詞"
+          },
+          "zh-TW": {
+            "description": "**˙ㄉㄜ de** · 連接修飾成分與名詞，或用來標示所屬關係之助詞\n\n的 ˙ㄉㄜ de · 置於名詞前，標示所屬或修飾關係\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 的](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E7%9A%84)",
+            "summary": "連接修飾成分與名詞，或用來標示所屬關係之助詞"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-662f",
+      "title": "是",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄕˋ shì** · 주어가 무엇인지 설명하거나 판단을 긍정함\n\n是 ㄕˋ shì · ~이다, 무엇인지 긍정해 설명하는 말\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 是](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%98%AF)",
+      "summary": "주어가 무엇인지 설명하거나 판단을 긍정함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄕˋ shì** · 주어가 무엇인지 설명하거나 판단을 긍정함\n\n是 ㄕˋ shì · ~이다, 무엇인지 긍정해 설명하는 말\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 是](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%98%AF)",
+            "summary": "주어가 무엇인지 설명하거나 판단을 긍정함"
+          },
+          "en-US": {
+            "description": "**ㄕˋ shì** · Identifying what a subject is or making an affirmative judgment\n\n是 ㄕˋ shì · to be, when identifying or explaining something\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 是](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%98%AF)",
+            "summary": "Identifying what a subject is or making an affirmative judgment"
+          },
+          "ja": {
+            "description": "**ㄕˋ shì** · 主語が何かを説明したり判断を肯定したりする\n\n是 ㄕˋ shì · 主語が何であるかを示すことば\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 是](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%98%AF)",
+            "summary": "主語が何かを説明したり判断を肯定したりする"
+          },
+          "zh-TW": {
+            "description": "**ㄕˋ shì** · 說明主語的身分或類別，或肯定某項判斷\n\n是 ㄕˋ shì · 用來說明某物或某人身分的判斷詞\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 是](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%98%AF)",
+            "summary": "說明主語的身分或類別，或肯定某項判斷"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6211",
+      "title": "我",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄨㄛˇ wǒ** · 말하는 사람이 자기 자신을 가리키는 대명사\n\n我 ㄨㄛˇ wǒ · 나, 말하는 사람 자신\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 我](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%88%91)",
+      "summary": "말하는 사람이 자기 자신을 가리키는 대명사",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄨㄛˇ wǒ** · 말하는 사람이 자기 자신을 가리키는 대명사\n\n我 ㄨㄛˇ wǒ · 나, 말하는 사람 자신\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 我](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%88%91)",
+            "summary": "말하는 사람이 자기 자신을 가리키는 대명사"
+          },
+          "en-US": {
+            "description": "**ㄨㄛˇ wǒ** · The pronoun a speaker uses for themself\n\n我 ㄨㄛˇ wǒ · I or me, referring to the speaker\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 我](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%88%91)",
+            "summary": "The pronoun a speaker uses for themself"
+          },
+          "ja": {
+            "description": "**ㄨㄛˇ wǒ** · 話し手が自分自身を指す代名詞\n\n我 ㄨㄛˇ wǒ · 話し手自身、わたし\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 我](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%88%91)",
+            "summary": "話し手が自分自身を指す代名詞"
+          },
+          "zh-TW": {
+            "description": "**ㄨㄛˇ wǒ** · 說話者用來指稱自己的代名詞\n\n我 ㄨㄛˇ wǒ · 第一人稱自稱\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 我](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%88%91)",
+            "summary": "說話者用來指稱自己的代名詞"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e0d",
+      "title": "不",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄅㄨˋ bù** · 뒤에 나오는 동작이나 상태를 부정하는 말\n\n不 ㄅㄨˋ bù · 아니다, 하지 않다를 나타내는 부정어\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 不](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%8D)",
+      "summary": "뒤에 나오는 동작이나 상태를 부정하는 말",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄅㄨˋ bù** · 뒤에 나오는 동작이나 상태를 부정하는 말\n\n不 ㄅㄨˋ bù · 아니다, 하지 않다를 나타내는 부정어\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 不](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%8D)",
+            "summary": "뒤에 나오는 동작이나 상태를 부정하는 말"
+          },
+          "en-US": {
+            "description": "**ㄅㄨˋ bù** · A word that negates the action or state that follows\n\n不 ㄅㄨˋ bù · not, a marker of negation\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 不](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%8D)",
+            "summary": "A word that negates the action or state that follows"
+          },
+          "ja": {
+            "description": "**ㄅㄨˋ bù** · 後に続く動作や状態を打ち消すことば\n\n不 ㄅㄨˋ bù · 「〜しない」「〜でない」を表す否定の語\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 不](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%8D)",
+            "summary": "後に続く動作や状態を打ち消すことば"
+          },
+          "zh-TW": {
+            "description": "**ㄅㄨˋ bù** · 用來否定後續動作或狀態的詞\n\n不 ㄅㄨˋ bù · 表示否定的副詞\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 不](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%8D)",
+            "summary": "用來否定後續動作或狀態的詞"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6709",
+      "title": "有",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄧㄡˇ yǒu** · 무언가를 가지고 있거나 그 대상이 존재함\n\n有 ㄧㄡˇ yǒu · 있다, 어떤 대상이 존재하다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 有](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%89)",
+      "summary": "무언가를 가지고 있거나 그 대상이 존재함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄧㄡˇ yǒu** · 무언가를 가지고 있거나 그 대상이 존재함\n\n有 ㄧㄡˇ yǒu · 있다, 어떤 대상이 존재하다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 有](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%89)",
+            "summary": "무언가를 가지고 있거나 그 대상이 존재함"
+          },
+          "en-US": {
+            "description": "**ㄧㄡˇ yǒu** · Possessing something or indicating its existence\n\n有 ㄧㄡˇ yǒu · there is or exists\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 有](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%89)",
+            "summary": "Possessing something or indicating its existence"
+          },
+          "ja": {
+            "description": "**ㄧㄡˇ yǒu** · 物を持っているか、それが存在すること\n\n有 ㄧㄡˇ yǒu · あるものが存在する\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 有](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%89)",
+            "summary": "物を持っているか、それが存在すること"
+          },
+          "zh-TW": {
+            "description": "**ㄧㄡˇ yǒu** · 手中持著某物，或某物確實存在\n\n有 ㄧㄡˇ yǒu · 表示某物存在\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 有](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%89)",
+            "summary": "手中持著某物，或某物確實存在"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-9019",
+      "title": "這",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄓㄜˋ zhè** · 말하는 쪽에 가까운 대상이나 곳을 가리킴\n\n這裡 ㄓㄜˋ ㄌㄧˇ zhèlǐ · 여기, 말하는 사람에게 가까운 곳\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 這裡](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%80%99%E8%A3%A1)",
+      "summary": "말하는 쪽에 가까운 대상이나 곳을 가리킴",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄓㄜˋ zhè** · 말하는 쪽에 가까운 대상이나 곳을 가리킴\n\n這裡 ㄓㄜˋ ㄌㄧˇ zhèlǐ · 여기, 말하는 사람에게 가까운 곳\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 這裡](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%80%99%E8%A3%A1)",
+            "summary": "말하는 쪽에 가까운 대상이나 곳을 가리킴"
+          },
+          "en-US": {
+            "description": "**ㄓㄜˋ zhè** · Pointing to something or somewhere near the speaker\n\n這裡 ㄓㄜˋ ㄌㄧˇ zhèlǐ · here, a place near the speaker\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 這裡](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%80%99%E8%A3%A1)",
+            "summary": "Pointing to something or somewhere near the speaker"
+          },
+          "ja": {
+            "description": "**ㄓㄜˋ zhè** · 話し手に近い物や場所を指す\n\n這裡 ㄓㄜˋ ㄌㄧˇ zhèlǐ · ここ、話し手に近い場所\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 這裡](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%80%99%E8%A3%A1)",
+            "summary": "話し手に近い物や場所を指す"
+          },
+          "zh-TW": {
+            "description": "**ㄓㄜˋ zhè** · 指說話者附近的事物或地點\n\n這裡 ㄓㄜˋ ㄌㄧˇ zhèlǐ · 這裡，靠近說話者的地點\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 這裡](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%80%99%E8%A3%A1)",
+            "summary": "指說話者附近的事物或地點"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-opposite",
+          "targetCardId": "han-90a3"
+        }
+      ]
+    },
+    {
+      "cardId": "han-500b",
+      "title": "個",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄍㄜˋ gè** · 사람이나 물건을 낱낱이 세는 단위\n\n個 ㄍㄜˋ gè · 명사 앞에서 수와 함께 쓰는 단위\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 個](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%80%8B)",
+      "summary": "사람이나 물건을 낱낱이 세는 단위",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄍㄜˋ gè** · 사람이나 물건을 낱낱이 세는 단위\n\n個 ㄍㄜˋ gè · 명사 앞에서 수와 함께 쓰는 단위\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 個](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%80%8B)",
+            "summary": "사람이나 물건을 낱낱이 세는 단위"
+          },
+          "en-US": {
+            "description": "**ㄍㄜˋ gè** · A general measure word for counting people or things\n\n個 ㄍㄜˋ gè · a general classifier between a number and a noun\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 個](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%80%8B)",
+            "summary": "A general measure word for counting people or things"
+          },
+          "ja": {
+            "description": "**ㄍㄜˋ gè** · 人や物を一つずつ数える助数詞\n\n個 ㄍㄜˋ gè · 数字と名詞の間で使う助数詞\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 個](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%80%8B)",
+            "summary": "人や物を一つずつ数える助数詞"
+          },
+          "zh-TW": {
+            "description": "**ㄍㄜˋ gè** · 逐一計算人或物品時使用的通用量詞\n\n個 ㄍㄜˋ gè · 置於數量和名詞之間的通用量詞\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 個](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%80%8B)",
+            "summary": "逐一計算人或物品時使用的通用量詞"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5728",
+      "title": "在",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄗㄞˋ zài** · 어떤 곳에 머물러 있거나 일정한 상태에 처해 있음\n\n在 ㄗㄞˋ zài · 있다, 특정 장소나 자리에 있다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 在](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%9C%A8)",
+      "summary": "어떤 곳에 머물러 있거나 일정한 상태에 처해 있음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄗㄞˋ zài** · 어떤 곳에 머물러 있거나 일정한 상태에 처해 있음\n\n在 ㄗㄞˋ zài · 있다, 특정 장소나 자리에 있다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 在](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%9C%A8)",
+            "summary": "어떤 곳에 머물러 있거나 일정한 상태에 처해 있음"
+          },
+          "en-US": {
+            "description": "**ㄗㄞˋ zài** · Being at a place or occupying a state\n\n在 ㄗㄞˋ zài · to be present at a place or in a position\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 在](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%9C%A8)",
+            "summary": "Being at a place or occupying a state"
+          },
+          "ja": {
+            "description": "**ㄗㄞˋ zài** · ある場所にいる、またはある状態にあること\n\n在 ㄗㄞˋ zài · 特定の場所や位置にいる\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 在](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%9C%A8)",
+            "summary": "ある場所にいる、またはある状態にあること"
+          },
+          "zh-TW": {
+            "description": "**ㄗㄞˋ zài** · 身處某個地點或處於某種狀態\n\n在 ㄗㄞˋ zài · 處於某個位置或場所\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 在](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%9C%A8)",
+            "summary": "身處某個地點或處於某種狀態"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5011",
+      "title": "們",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**˙ㄇㄣ men** · 사람을 가리키는 말 뒤에 붙어 복수를 나타냄\n\n他們 ㄊㄚ ˙ㄇㄣ tāmen · 그들, 대화에 직접 참여하지 않는 여러 사람\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 他們](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%96%E5%80%91)",
+      "summary": "사람을 가리키는 말 뒤에 붙어 복수를 나타냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**˙ㄇㄣ men** · 사람을 가리키는 말 뒤에 붙어 복수를 나타냄\n\n他們 ㄊㄚ ˙ㄇㄣ tāmen · 그들, 대화에 직접 참여하지 않는 여러 사람\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 他們](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%96%E5%80%91)",
+            "summary": "사람을 가리키는 말 뒤에 붙어 복수를 나타냄"
+          },
+          "en-US": {
+            "description": "**˙ㄇㄣ men** · A suffix marking the plural of a pronoun or person noun\n\n他們 ㄊㄚ ˙ㄇㄣ tāmen · they, referring to multiple people outside the conversation\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 他們](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%96%E5%80%91)",
+            "summary": "A suffix marking the plural of a pronoun or person noun"
+          },
+          "ja": {
+            "description": "**˙ㄇㄣ men** · 人を指す語の後につけて複数を示す接尾辞\n\n他們 ㄊㄚ ˙ㄇㄣ tāmen · 彼ら、会話の外にいる複数の人\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 他們](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%96%E5%80%91)",
+            "summary": "人を指す語の後につけて複数を示す接尾辞"
+          },
+          "zh-TW": {
+            "description": "**˙ㄇㄣ men** · 接在人稱代名詞或指人名詞後表示複數的詞綴\n\n他們 ㄊㄚ ˙ㄇㄣ tāmen · 第三人稱複數\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 他們](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%96%E5%80%91)",
+            "summary": "接在人稱代名詞或指人名詞後表示複數的詞綴"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-4ed6"
+        }
+      ]
+    },
+    {
+      "cardId": "han-5c31",
+      "title": "就",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄐㄧㄡˋ jiù** · 어떤 일이 곧바로 이어서 일어남을 나타냄\n\n就 ㄐㄧㄡˋ jiù · 곧, 바로 이어서\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 就](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%B0%B1)",
+      "summary": "어떤 일이 곧바로 이어서 일어남을 나타냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄐㄧㄡˋ jiù** · 어떤 일이 곧바로 이어서 일어남을 나타냄\n\n就 ㄐㄧㄡˋ jiù · 곧, 바로 이어서\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 就](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%B0%B1)",
+            "summary": "어떤 일이 곧바로 이어서 일어남을 나타냄"
+          },
+          "en-US": {
+            "description": "**ㄐㄧㄡˋ jiù** · Showing that one event follows another right away\n\n就 ㄐㄧㄡˋ jiù · immediately, right afterward\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 就](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%B0%B1)",
+            "summary": "Showing that one event follows another right away"
+          },
+          "ja": {
+            "description": "**ㄐㄧㄡˋ jiù** · ある出来事の後にすぐ次が起こると示す\n\n就 ㄐㄧㄡˋ jiù · すぐ、引き続いて\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 就](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%B0%B1)",
+            "summary": "ある出来事の後にすぐ次が起こると示す"
+          },
+          "zh-TW": {
+            "description": "**ㄐㄧㄡˋ jiù** · 表示一件事緊接在另一件事之後發生\n\n就 ㄐㄧㄡˋ jiù · 立刻，緊接著\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 就](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%B0%B1)",
+            "summary": "表示一件事緊接在另一件事之後發生"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4ed6",
+      "title": "他",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄊㄚ tā** · 나와 상대가 아닌 세 번째 사람을 가리키는 말\n\n他 ㄊㄚ tā · 그, 대화 당사자가 아닌 사람\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 他](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%96)",
+      "summary": "나와 상대가 아닌 세 번째 사람을 가리키는 말",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄊㄚ tā** · 나와 상대가 아닌 세 번째 사람을 가리키는 말\n\n他 ㄊㄚ tā · 그, 대화 당사자가 아닌 사람\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 他](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%96)",
+            "summary": "나와 상대가 아닌 세 번째 사람을 가리키는 말"
+          },
+          "en-US": {
+            "description": "**ㄊㄚ tā** · A pronoun for a third person, outside speaker and listener\n\n他 ㄊㄚ tā · he, a person outside the immediate conversation\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 他](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%96)",
+            "summary": "A pronoun for a third person, outside speaker and listener"
+          },
+          "ja": {
+            "description": "**ㄊㄚ tā** · 話し手と聞き手以外の人を指す代名詞\n\n他 ㄊㄚ tā · 彼、その会話の当事者ではない人\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 他](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%96)",
+            "summary": "話し手と聞き手以外の人を指す代名詞"
+          },
+          "zh-TW": {
+            "description": "**ㄊㄚ tā** · 指說話者與聽話者以外的第三人\n\n他 ㄊㄚ tā · 第三人稱單數，通常指男性\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 他](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%96)",
+            "summary": "指說話者與聽話者以外的第三人"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-5011"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4f86",
+      "title": "來",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄌㄞˊ lái** · 말하는 사람이나 기준점 쪽으로 움직임\n\n來 ㄌㄞˊ lái · 오다, 다른 곳에서 이쪽으로 움직이다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 來](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BE%86)",
+      "summary": "말하는 사람이나 기준점 쪽으로 움직임",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄌㄞˊ lái** · 말하는 사람이나 기준점 쪽으로 움직임\n\n來 ㄌㄞˊ lái · 오다, 다른 곳에서 이쪽으로 움직이다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 來](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BE%86)",
+            "summary": "말하는 사람이나 기준점 쪽으로 움직임"
+          },
+          "en-US": {
+            "description": "**ㄌㄞˊ lái** · Moving toward the speaker or a reference point\n\n來 ㄌㄞˊ lái · to come from elsewhere toward here\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 來](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BE%86)",
+            "summary": "Moving toward the speaker or a reference point"
+          },
+          "ja": {
+            "description": "**ㄌㄞˊ lái** · 話し手や基準の場所の方へ移動すること\n\n來 ㄌㄞˊ lái · 別の所からこちらへ移動する\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 來](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BE%86)",
+            "summary": "話し手や基準の場所の方へ移動すること"
+          },
+          "zh-TW": {
+            "description": "**ㄌㄞˊ lái** · 朝說話者或基準地點移動\n\n來 ㄌㄞˊ lái · 由別處往這裡移動\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 來](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BE%86)",
+            "summary": "朝說話者或基準地點移動"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4ee5",
+      "title": "以",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄧˇ yǐ** · 무엇을 수단이나 기준점으로 삼음을 나타냄\n\n以前 ㄧˇ ㄑㄧㄢˊ yǐqián · 예전, 특정 시점보다 앞서서\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 以前](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%A5%E5%89%8D)",
+      "summary": "무엇을 수단이나 기준점으로 삼음을 나타냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄧˇ yǐ** · 무엇을 수단이나 기준점으로 삼음을 나타냄\n\n以前 ㄧˇ ㄑㄧㄢˊ yǐqián · 예전, 특정 시점보다 앞서서\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 以前](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%A5%E5%89%8D)",
+            "summary": "무엇을 수단이나 기준점으로 삼음을 나타냄"
+          },
+          "en-US": {
+            "description": "**ㄧˇ yǐ** · Taking something as a means or point of reference\n\n以前 ㄧˇ ㄑㄧㄢˊ yǐqián · before a given time, formerly\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 以前](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%A5%E5%89%8D)",
+            "summary": "Taking something as a means or point of reference"
+          },
+          "ja": {
+            "description": "**ㄧˇ yǐ** · ある物事を手段や基準にすることを示す\n\n以前 ㄧˇ ㄑㄧㄢˊ yǐqián · ある時点より前、以前\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 以前](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%A5%E5%89%8D)",
+            "summary": "ある物事を手段や基準にすることを示す"
+          },
+          "zh-TW": {
+            "description": "**ㄧˇ yǐ** · 表示拿某事物當作手段或基準\n\n以前 ㄧˇ ㄑㄧㄢˊ yǐqián · 某個時點之前\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 以前](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%A5%E5%89%8D)",
+            "summary": "表示拿某事物當作手段或基準"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-5f8c"
+        }
+      ]
+    },
+    {
+      "cardId": "han-5230",
+      "title": "到",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄉㄠˋ dào** · 움직여 목적지나 목표에 닿음\n\n到 ㄉㄠˋ dào · 도착하다, 목적지에 이르다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 到](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%88%B0)",
+      "summary": "움직여 목적지나 목표에 닿음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄉㄠˋ dào** · 움직여 목적지나 목표에 닿음\n\n到 ㄉㄠˋ dào · 도착하다, 목적지에 이르다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 到](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%88%B0)",
+            "summary": "움직여 목적지나 목표에 닿음"
+          },
+          "en-US": {
+            "description": "**ㄉㄠˋ dào** · Moving until a destination or target is reached\n\n到 ㄉㄠˋ dào · to arrive at or reach a destination\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 到](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%88%B0)",
+            "summary": "Moving until a destination or target is reached"
+          },
+          "ja": {
+            "description": "**ㄉㄠˋ dào** · 移動して行き先や目標に着くこと\n\n到 ㄉㄠˋ dào · 行き先に着く\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 到](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%88%B0)",
+            "summary": "移動して行き先や目標に着くこと"
+          },
+          "zh-TW": {
+            "description": "**ㄉㄠˋ dào** · 移動後抵達目的地或目標\n\n到 ㄉㄠˋ dào · 抵達目的地\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 到](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%88%B0)",
+            "summary": "移動後抵達目的地或目標"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8981",
+      "title": "要",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄧㄠˋ yào** · 필요하거나 얻고 싶은 것을 나타냄\n\n要 ㄧㄠˋ yào · 달라고 하다, 얻고 싶어 하다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 要](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E8%A6%81)",
+      "summary": "필요하거나 얻고 싶은 것을 나타냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄧㄠˋ yào** · 필요하거나 얻고 싶은 것을 나타냄\n\n要 ㄧㄠˋ yào · 달라고 하다, 얻고 싶어 하다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 要](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E8%A6%81)",
+            "summary": "필요하거나 얻고 싶은 것을 나타냄"
+          },
+          "en-US": {
+            "description": "**ㄧㄠˋ yào** · Expressing that one needs or wants something\n\n要 ㄧㄠˋ yào · to ask for or want to get something\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 要](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E8%A6%81)",
+            "summary": "Expressing that one needs or wants something"
+          },
+          "ja": {
+            "description": "**ㄧㄠˋ yào** · なくてはならない物や欲しい物があることを示す\n\n要 ㄧㄠˋ yào · 求めたり何かを得たいと望んだりする\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 要](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E8%A6%81)",
+            "summary": "なくてはならない物や欲しい物があることを示す"
+          },
+          "zh-TW": {
+            "description": "**ㄧㄠˋ yào** · 表示某物為必需，或希望取得它\n\n要 ㄧㄠˋ yào · 索取或希望得到\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 要](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E8%A6%81)",
+            "summary": "表示某物為必需，或希望取得它"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6703",
+      "title": "會",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄏㄨㄟˋ huì** · 배우거나 익혀서 무엇을 할 수 있음을 나타냄\n\n會 ㄏㄨㄟˋ huì · 할 수 있다, 방법을 알다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 會](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%83)",
+      "summary": "배우거나 익혀서 무엇을 할 수 있음을 나타냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄏㄨㄟˋ huì** · 배우거나 익혀서 무엇을 할 수 있음을 나타냄\n\n會 ㄏㄨㄟˋ huì · 할 수 있다, 방법을 알다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 會](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%83)",
+            "summary": "배우거나 익혀서 무엇을 할 수 있음을 나타냄"
+          },
+          "en-US": {
+            "description": "**ㄏㄨㄟˋ huì** · Being able to do something through knowledge or skill\n\n會 ㄏㄨㄟˋ huì · to know how to do something\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 會](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%83)",
+            "summary": "Being able to do something through knowledge or skill"
+          },
+          "ja": {
+            "description": "**ㄏㄨㄟˋ huì** · 覚えたり身につけたりして何かができること\n\n會 ㄏㄨㄟˋ huì · やり方がわかり、できる\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 會](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%83)",
+            "summary": "覚えたり身につけたりして何かができること"
+          },
+          "zh-TW": {
+            "description": "**ㄏㄨㄟˋ huì** · 經過學習或習得技能後能做某事\n\n會 ㄏㄨㄟˋ huì · 知道方法而能夠做到\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 會](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%9C%83)",
+            "summary": "經過學習或習得技能後能做某事"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5927",
+      "title": "大",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄉㄚˋ dà** · 크기나 규모가 보통보다 크다\n\n大學 ㄉㄚˋ ㄒㄩㄝˊ dàxué · 대학교, 고등 교육 기관\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 大學](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%A4%A7%E5%AD%B8)",
+      "summary": "크기나 규모가 보통보다 크다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄉㄚˋ dà** · 크기나 규모가 보통보다 크다\n\n大學 ㄉㄚˋ ㄒㄩㄝˊ dàxué · 대학교, 고등 교육 기관\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 大學](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%A4%A7%E5%AD%B8)",
+            "summary": "크기나 규모가 보통보다 크다"
+          },
+          "en-US": {
+            "description": "**ㄉㄚˋ dà** · Larger in size or scale than usual\n\n大學 ㄉㄚˋ ㄒㄩㄝˊ dàxué · a university or institution for higher education\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 大學](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%A4%A7%E5%AD%B8)",
+            "summary": "Larger in size or scale than usual"
+          },
+          "ja": {
+            "description": "**ㄉㄚˋ dà** · 普通より寸法や規模が上である\n\n大學 ㄉㄚˋ ㄒㄩㄝˊ dàxué · 高等教育を行う大学\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 大學](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%A4%A7%E5%AD%B8)",
+            "summary": "普通より寸法や規模が上である"
+          },
+          "zh-TW": {
+            "description": "**ㄉㄚˋ dà** · 體積或規模超過一般水準\n\n大學 ㄉㄚˋ ㄒㄩㄝˊ dàxué · 提供高等教育的大學\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 大學](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%A4%A7%E5%AD%B8)",
+            "summary": "體積或規模超過一般水準"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-70ba",
+      "title": "為",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄨㄟˋ wèi** · 어떤 행동의 이유나 목적을 나타내는 데 쓰임\n\n因為 ㄧㄣ ㄨㄟˋ yīnwèi · 왜냐하면, 원인을 이끄는 말\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 因為](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%9B%A0%E7%82%BA)",
+      "summary": "어떤 행동의 이유나 목적을 나타내는 데 쓰임",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄨㄟˋ wèi** · 어떤 행동의 이유나 목적을 나타내는 데 쓰임\n\n因為 ㄧㄣ ㄨㄟˋ yīnwèi · 왜냐하면, 원인을 이끄는 말\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 因為](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%9B%A0%E7%82%BA)",
+            "summary": "어떤 행동의 이유나 목적을 나타내는 데 쓰임"
+          },
+          "en-US": {
+            "description": "**ㄨㄟˋ wèi** · Appears in expressions giving a reason or purpose\n\n因為 ㄧㄣ ㄨㄟˋ yīnwèi · because, introducing a reason\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 因為](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%9B%A0%E7%82%BA)",
+            "summary": "Appears in expressions giving a reason or purpose"
+          },
+          "ja": {
+            "description": "**ㄨㄟˋ wèi** · 行動の理由や目的を示すときに使う字\n\n因為 ㄧㄣ ㄨㄟˋ yīnwèi · 理由を述べるときの「なぜなら」\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 因為](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%9B%A0%E7%82%BA)",
+            "summary": "行動の理由や目的を示すときに使う字"
+          },
+          "zh-TW": {
+            "description": "**ㄨㄟˋ wèi** · 用於說明行動的原因或目的\n\n因為 ㄧㄣ ㄨㄟˋ yīnwèi · 因為，引出原因\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 因為](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%9B%A0%E7%82%BA)",
+            "summary": "用於說明行動的原因或目的"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4f60",
+      "title": "你",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄋㄧˇ nǐ** · 대화에서 말을 듣는 상대를 가리키는 대명사\n\n你 ㄋㄧˇ nǐ · 너, 말하는 상대\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 你](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BD%A0)",
+      "summary": "대화에서 말을 듣는 상대를 가리키는 대명사",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄋㄧˇ nǐ** · 대화에서 말을 듣는 상대를 가리키는 대명사\n\n你 ㄋㄧˇ nǐ · 너, 말하는 상대\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 你](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BD%A0)",
+            "summary": "대화에서 말을 듣는 상대를 가리키는 대명사"
+          },
+          "en-US": {
+            "description": "**ㄋㄧˇ nǐ** · The pronoun referring to the listener\n\n你 ㄋㄧˇ nǐ · you, the person being addressed\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 你](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BD%A0)",
+            "summary": "The pronoun referring to the listener"
+          },
+          "ja": {
+            "description": "**ㄋㄧˇ nǐ** · 会話で聞き手を指す代名詞\n\n你 ㄋㄧˇ nǐ · あなた、話しかける相手\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 你](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BD%A0)",
+            "summary": "会話で聞き手を指す代名詞"
+          },
+          "zh-TW": {
+            "description": "**ㄋㄧˇ nǐ** · 對話中指稱聽話者的代名詞\n\n你 ㄋㄧˇ nǐ · 第二人稱單數\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 你](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BD%A0)",
+            "summary": "對話中指稱聽話者的代名詞"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8aaa",
+      "title": "說",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄕㄨㄛ shuō** · 입으로 말을 하여 생각이나 내용을 전함\n\n說話 ㄕㄨㄛ ㄏㄨㄚˋ shuōhuà · 말하다, 말을 하다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 說話](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E8%AA%AA%E8%A9%B1)",
+      "summary": "입으로 말을 하여 생각이나 내용을 전함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄕㄨㄛ shuō** · 입으로 말을 하여 생각이나 내용을 전함\n\n說話 ㄕㄨㄛ ㄏㄨㄚˋ shuōhuà · 말하다, 말을 하다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 說話](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E8%AA%AA%E8%A9%B1)",
+            "summary": "입으로 말을 하여 생각이나 내용을 전함"
+          },
+          "en-US": {
+            "description": "**ㄕㄨㄛ shuō** · Communicating thoughts or information by speaking\n\n說話 ㄕㄨㄛ ㄏㄨㄚˋ shuōhuà · to speak or talk\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 說話](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E8%AA%AA%E8%A9%B1)",
+            "summary": "Communicating thoughts or information by speaking"
+          },
+          "ja": {
+            "description": "**ㄕㄨㄛ shuō** · 口で言葉を発して考えや内容を伝えること\n\n說話 ㄕㄨㄛ ㄏㄨㄚˋ shuōhuà · 声に出して話す\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 說話](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E8%AA%AA%E8%A9%B1)",
+            "summary": "口で言葉を発して考えや内容を伝えること"
+          },
+          "zh-TW": {
+            "description": "**ㄕㄨㄛ shuō** · 開口用語言傳達想法或內容\n\n說話 ㄕㄨㄛ ㄏㄨㄚˋ shuōhuà · 開口說出話語\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 說話](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E8%AA%AA%E8%A9%B1)",
+            "summary": "開口用語言傳達想法或內容"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-90a3",
+      "title": "那",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄋㄚˋ nà** · 말하는 쪽에서 먼 대상이나 곳을 가리킴\n\n那裡 ㄋㄚˋ ㄌㄧˇ nàlǐ · 거기, 말하는 사람에게서 떨어진 곳\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 那裡](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%82%A3%E8%A3%A1)",
+      "summary": "말하는 쪽에서 먼 대상이나 곳을 가리킴",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄋㄚˋ nà** · 말하는 쪽에서 먼 대상이나 곳을 가리킴\n\n那裡 ㄋㄚˋ ㄌㄧˇ nàlǐ · 거기, 말하는 사람에게서 떨어진 곳\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 那裡](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%82%A3%E8%A3%A1)",
+            "summary": "말하는 쪽에서 먼 대상이나 곳을 가리킴"
+          },
+          "en-US": {
+            "description": "**ㄋㄚˋ nà** · Pointing to something or somewhere distant from the speaker\n\n那裡 ㄋㄚˋ ㄌㄧˇ nàlǐ · there, a place away from the speaker\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 那裡](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%82%A3%E8%A3%A1)",
+            "summary": "Pointing to something or somewhere distant from the speaker"
+          },
+          "ja": {
+            "description": "**ㄋㄚˋ nà** · 話し手から離れた物や場所を指す\n\n那裡 ㄋㄚˋ ㄌㄧˇ nàlǐ · そこ、話し手から離れた場所\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 那裡](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%82%A3%E8%A3%A1)",
+            "summary": "話し手から離れた物や場所を指す"
+          },
+          "zh-TW": {
+            "description": "**ㄋㄚˋ nà** · 指離說話者較遠的事物或地點\n\n那裡 ㄋㄚˋ ㄌㄧˇ nàlǐ · 離說話者較遠的地點\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 那裡](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E9%82%A3%E8%A3%A1)",
+            "summary": "指離說話者較遠的事物或地點"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-opposite",
+          "targetCardId": "han-9019"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6642",
+      "title": "時",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄕˊ shí** · 어떤 때 또는 시작에서 끝까지 이어지는 동안\n\n時間 ㄕˊ ㄐㄧㄢ shíjiān · 시간, 시작과 끝이 있는 동안\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 時間](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%99%82%E9%96%93)",
+      "summary": "어떤 때 또는 시작에서 끝까지 이어지는 동안",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄕˊ shí** · 어떤 때 또는 시작에서 끝까지 이어지는 동안\n\n時間 ㄕˊ ㄐㄧㄢ shíjiān · 시간, 시작과 끝이 있는 동안\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 時間](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%99%82%E9%96%93)",
+            "summary": "어떤 때 또는 시작에서 끝까지 이어지는 동안"
+          },
+          "en-US": {
+            "description": "**ㄕˊ shí** · A point in time or a span from start to finish\n\n時間 ㄕˊ ㄐㄧㄢ shíjiān · time, a period with a beginning and end\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 時間](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%99%82%E9%96%93)",
+            "summary": "A point in time or a span from start to finish"
+          },
+          "ja": {
+            "description": "**ㄕˊ shí** · ある瞬間、または初めから終わりまでの長さ\n\n時間 ㄕˊ ㄐㄧㄢ shíjiān · 始まりと終わりがある時間の長さ\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 時間](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%99%82%E9%96%93)",
+            "summary": "ある瞬間、または初めから終わりまでの長さ"
+          },
+          "zh-TW": {
+            "description": "**ㄕˊ shí** · 某個片刻，或由起點延續至終點的一段長度\n\n時間 ㄕˊ ㄐㄧㄢ shíjiān · 有起點和終點的一段時間\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 時間](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E6%99%82%E9%96%93)",
+            "summary": "某個片刻，或由起點延續至終點的一段長度"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-53ef",
+      "title": "可",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄎㄜˇ kě** · 할 수 있거나 허락됨을 나타냄\n\n可以 ㄎㄜˇ ㄧˇ kěyǐ · 할 수 있다, 가능하다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 可以](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%8F%AF%E4%BB%A5)",
+      "summary": "할 수 있거나 허락됨을 나타냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄎㄜˇ kě** · 할 수 있거나 허락됨을 나타냄\n\n可以 ㄎㄜˇ ㄧˇ kěyǐ · 할 수 있다, 가능하다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 可以](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%8F%AF%E4%BB%A5)",
+            "summary": "할 수 있거나 허락됨을 나타냄"
+          },
+          "en-US": {
+            "description": "**ㄎㄜˇ kě** · Indicating ability or permission\n\n可以 ㄎㄜˇ ㄧˇ kěyǐ · to be able to do something\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 可以](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%8F%AF%E4%BB%A5)",
+            "summary": "Indicating ability or permission"
+          },
+          "ja": {
+            "description": "**ㄎㄜˇ kě** · できること、または許されていることを示す\n\n可以 ㄎㄜˇ ㄧˇ kěyǐ · 何かができる\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 可以](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%8F%AF%E4%BB%A5)",
+            "summary": "できること、または許されていることを示す"
+          },
+          "zh-TW": {
+            "description": "**ㄎㄜˇ kě** · 表示能夠做到或得到允許\n\n可以 ㄎㄜˇ ㄧˇ kěyǐ · 有能力做到\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 可以](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%8F%AF%E4%BB%A5)",
+            "summary": "表示能夠做到或得到允許"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e0a",
+      "title": "上",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄕㄤˋ shàng** · 위쪽이거나 학교나 수업 등의 활동에 나섬\n\n上課 ㄕㄤˋ ㄎㄜˋ shàngkè · 수업을 받거나 가르치다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 上課](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%8A%E8%AA%B2)",
+      "summary": "위쪽이거나 학교나 수업 등의 활동에 나섬",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄕㄤˋ shàng** · 위쪽이거나 학교나 수업 등의 활동에 나섬\n\n上課 ㄕㄤˋ ㄎㄜˋ shàngkè · 수업을 받거나 가르치다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 上課](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%8A%E8%AA%B2)",
+            "summary": "위쪽이거나 학교나 수업 등의 활동에 나섬"
+          },
+          "en-US": {
+            "description": "**ㄕㄤˋ shàng** · A higher position, or setting out for an activity like a class\n\n上課 ㄕㄤˋ ㄎㄜˋ shàngkè · to attend or teach a class\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 上課](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%8A%E8%AA%B2)",
+            "summary": "A higher position, or setting out for an activity like a class"
+          },
+          "ja": {
+            "description": "**ㄕㄤˋ shàng** · 高い側、または授業などの活動に出向くこと\n\n上課 ㄕㄤˋ ㄎㄜˋ shàngkè · 授業を受ける、または教える\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 上課](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%8A%E8%AA%B2)",
+            "summary": "高い側、または授業などの活動に出向くこと"
+          },
+          "zh-TW": {
+            "description": "**ㄕㄤˋ shàng** · 較高的一側，或前去參與課程等活動\n\n上課 ㄕㄤˋ ㄎㄜˋ shàngkè · 上課、授課或聽課\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 上課](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B8%8A%E8%AA%B2)",
+            "summary": "較高的一側，或前去參與課程等活動"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e5f",
+      "title": "也",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄧㄝˇ yě** · 앞의 사람이나 상황과 마찬가지임을 나타냄\n\n也 ㄧㄝˇ yě · 또, ~도 그렇다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 也](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B9%9F)",
+      "summary": "앞의 사람이나 상황과 마찬가지임을 나타냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄧㄝˇ yě** · 앞의 사람이나 상황과 마찬가지임을 나타냄\n\n也 ㄧㄝˇ yě · 또, ~도 그렇다\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 也](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B9%9F)",
+            "summary": "앞의 사람이나 상황과 마찬가지임을 나타냄"
+          },
+          "en-US": {
+            "description": "**ㄧㄝˇ yě** · Showing that the same thing also applies\n\n也 ㄧㄝˇ yě · also, the same applies\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 也](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B9%9F)",
+            "summary": "Showing that the same thing also applies"
+          },
+          "ja": {
+            "description": "**ㄧㄝˇ yě** · 前の人や状況と同じであることを示す\n\n也 ㄧㄝˇ yě · 〜もまた、同じく\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 也](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B9%9F)",
+            "summary": "前の人や状況と同じであることを示す"
+          },
+          "zh-TW": {
+            "description": "**ㄧㄝˇ yě** · 表示與前面提到的人或情況相同\n\n也 ㄧㄝˇ yě · 同樣，亦然\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 也](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%B9%9F)",
+            "summary": "表示與前面提到的人或情況相同"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-597d",
+      "title": "好",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄏㄠˇ hǎo** · 품질이나 상태가 훌륭하거나 마음에 듦\n\n好處 ㄏㄠˇ ㄔㄨˋ hǎochù · 이점, 도움이 되는 점\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 好處](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%A5%BD%E8%99%95)",
+      "summary": "품질이나 상태가 훌륭하거나 마음에 듦",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄏㄠˇ hǎo** · 품질이나 상태가 훌륭하거나 마음에 듦\n\n好處 ㄏㄠˇ ㄔㄨˋ hǎochù · 이점, 도움이 되는 점\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 好處](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%A5%BD%E8%99%95)",
+            "summary": "품질이나 상태가 훌륭하거나 마음에 듦"
+          },
+          "en-US": {
+            "description": "**ㄏㄠˇ hǎo** · Being good in quality or pleasing\n\n好處 ㄏㄠˇ ㄔㄨˋ hǎochù · a benefit or advantage\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 好處](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%A5%BD%E8%99%95)",
+            "summary": "Being good in quality or pleasing"
+          },
+          "ja": {
+            "description": "**ㄏㄠˇ hǎo** · 質や状態がすぐれていたり気に入ったりすること\n\n好處 ㄏㄠˇ ㄔㄨˋ hǎochù · 利益になることや利点\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 好處](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%A5%BD%E8%99%95)",
+            "summary": "質や状態がすぐれていたり気に入ったりすること"
+          },
+          "zh-TW": {
+            "description": "**ㄏㄠˇ hǎo** · 品質或狀態優良，令人滿意\n\n好處 ㄏㄠˇ ㄔㄨˋ hǎochù · 利益、好處\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 好處](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%A5%BD%E8%99%95)",
+            "summary": "品質或狀態優良，令人滿意"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5c0d",
+      "title": "對",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄉㄨㄟˋ duì** · 서로 마주 보거나 대상과 맞아 들어맞음\n\n對面 ㄉㄨㄟˋ ㄇㄧㄢˋ duìmiàn · 맞은편, 서로 마주하는 쪽\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 對面](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%B0%8D%E9%9D%A2)",
+      "summary": "서로 마주 보거나 대상과 맞아 들어맞음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄉㄨㄟˋ duì** · 서로 마주 보거나 대상과 맞아 들어맞음\n\n對面 ㄉㄨㄟˋ ㄇㄧㄢˋ duìmiàn · 맞은편, 서로 마주하는 쪽\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 對面](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%B0%8D%E9%9D%A2)",
+            "summary": "서로 마주 보거나 대상과 맞아 들어맞음"
+          },
+          "en-US": {
+            "description": "**ㄉㄨㄟˋ duì** · Facing one another or matching a reference\n\n對面 ㄉㄨㄟˋ ㄇㄧㄢˋ duìmiàn · the opposite side, facing this one\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 對面](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%B0%8D%E9%9D%A2)",
+            "summary": "Facing one another or matching a reference"
+          },
+          "ja": {
+            "description": "**ㄉㄨㄟˋ duì** · 互いに向き合う、または対象と合っていること\n\n對面 ㄉㄨㄟˋ ㄇㄧㄢˋ duìmiàn · 向かい側\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 對面](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%B0%8D%E9%9D%A2)",
+            "summary": "互いに向き合う、または対象と合っていること"
+          },
+          "zh-TW": {
+            "description": "**ㄉㄨㄟˋ duì** · 彼此面向，或與某個準則相符\n\n對面 ㄉㄨㄟˋ ㄇㄧㄢˋ duìmiàn · 相向的一側\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 對面](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%B0%8D%E9%9D%A2)",
+            "summary": "彼此面向，或與某個準則相符"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-751f",
+      "title": "生",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄕㄥ shēng** · 태어나거나 살아감, 또는 배우는 사람을 가리키는 말의 요소\n\n學生 ㄒㄩㄝˊ ㄕㄥ xuéshēng · 학생, 학교에 다니는 사람\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 學生](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AD%B8%E7%94%9F)",
+      "summary": "태어나거나 살아감, 또는 배우는 사람을 가리키는 말의 요소",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄕㄥ shēng** · 태어나거나 살아감, 또는 배우는 사람을 가리키는 말의 요소\n\n學生 ㄒㄩㄝˊ ㄕㄥ xuéshēng · 학생, 학교에 다니는 사람\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 學生](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AD%B8%E7%94%9F)",
+            "summary": "태어나거나 살아감, 또는 배우는 사람을 가리키는 말의 요소"
+          },
+          "en-US": {
+            "description": "**ㄕㄥ shēng** · Being born or living, or a character used in words for learners\n\n學生 ㄒㄩㄝˊ ㄕㄥ xuéshēng · a student who attends a school\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 學生](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AD%B8%E7%94%9F)",
+            "summary": "Being born or living, or a character used in words for learners"
+          },
+          "ja": {
+            "description": "**ㄕㄥ shēng** · 世に出ることや暮らすこと、または学ぶ者を表す語に使う字\n\n學生 ㄒㄩㄝˊ ㄕㄥ xuéshēng · 学校に通って学ぶ人\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 學生](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AD%B8%E7%94%9F)",
+            "summary": "世に出ることや暮らすこと、または学ぶ者を表す語に使う字"
+          },
+          "zh-TW": {
+            "description": "**ㄕㄥ shēng** · 來到世上或活著，也用於指在校求學者的詞\n\n學生 ㄒㄩㄝˊ ㄕㄥ xuéshēng · 在校就讀的人\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 學生](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%AD%B8%E7%94%9F)",
+            "summary": "來到世上或活著，也用於指在校求學者的詞"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5f8c",
+      "title": "後",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄏㄡˋ hòu** · 공간에서 뒤쪽이거나 시간과 순서가 나중임\n\n以後 ㄧˇ ㄏㄡˋ yǐhòu · 어떤 때나 일 다음부터\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 以後](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%A5%E5%BE%8C)",
+      "summary": "공간에서 뒤쪽이거나 시간과 순서가 나중임",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄏㄡˋ hòu** · 공간에서 뒤쪽이거나 시간과 순서가 나중임\n\n以後 ㄧˇ ㄏㄡˋ yǐhòu · 어떤 때나 일 다음부터\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 以後](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%A5%E5%BE%8C)",
+            "summary": "공간에서 뒤쪽이거나 시간과 순서가 나중임"
+          },
+          "en-US": {
+            "description": "**ㄏㄡˋ hòu** · Farther back in space or later in time or order\n\n以後 ㄧˇ ㄏㄡˋ yǐhòu · after a certain time or event\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 以後](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%A5%E5%BE%8C)",
+            "summary": "Farther back in space or later in time or order"
+          },
+          "ja": {
+            "description": "**ㄏㄡˋ hòu** · 空間ではうしろ側で、時や順番ではあとになること\n\n以後 ㄧˇ ㄏㄡˋ yǐhòu · ある時点や出来事よりあと\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 以後](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%A5%E5%BE%8C)",
+            "summary": "空間ではうしろ側で、時や順番ではあとになること"
+          },
+          "zh-TW": {
+            "description": "**ㄏㄡˋ hòu** · 空間中背面的一側，或時間與順序較晚\n\n以後 ㄧˇ ㄏㄡˋ yǐhòu · 某個時間或事件以後\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 以後](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E4%BB%A5%E5%BE%8C)",
+            "summary": "空間中背面的一側，或時間與順序較晚"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-4ee5"
+        }
+      ]
+    },
+    {
+      "cardId": "han-5b50",
+      "title": "子",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**ㄗˇ zǐ** · 자녀를 뜻하거나 일부 명사의 뒤에 붙음\n\n兒子 ㄦˊ ˙ㄗ érzi · 아들\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 兒子](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%85%92%E5%AD%90)",
+      "summary": "자녀를 뜻하거나 일부 명사의 뒤에 붙음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**ㄗˇ zǐ** · 자녀를 뜻하거나 일부 명사의 뒤에 붙음\n\n兒子 ㄦˊ ˙ㄗ érzi · 아들\n\n출처 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 兒子](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%85%92%E5%AD%90)",
+            "summary": "자녀를 뜻하거나 일부 명사의 뒤에 붙음"
+          },
+          "en-US": {
+            "description": "**ㄗˇ zǐ** · Refers to offspring or is used as a suffix in some nouns\n\n兒子 ㄦˊ ˙ㄗ érzi · a son\n\nSources [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 兒子](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%85%92%E5%AD%90)",
+            "summary": "Refers to offspring or is used as a suffix in some nouns"
+          },
+          "ja": {
+            "description": "**ㄗˇ zǐ** · 親から生まれた者を指すか、一部の名詞の末尾につく\n\n兒子 ㄦˊ ˙ㄗ érzi · 親の息子\n\n出典 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 兒子](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%85%92%E5%AD%90)",
+            "summary": "親から生まれた者を指すか、一部の名詞の末尾につく"
+          },
+          "zh-TW": {
+            "description": "**ㄗˇ zǐ** · 指父母所生的後代，也附在部分名詞末尾\n\n兒子 ㄦˊ ˙ㄗ érzi · 兒子\n\n來源 [國家教育研究院・漢字表](https://coct.naer.edu.tw/page.jsp?ID=41#hanzi) · [教育部・國語辭典 · 兒子](https://dict.concised.moe.edu.tw/search.jsp?la=0&powerMode=0&word=%E5%85%92%E5%AD%90)",
+            "summary": "指父母所生的後代，也附在部分名詞末尾"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    }
+  ]
+}

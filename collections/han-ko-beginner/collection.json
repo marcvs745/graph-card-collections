@@ -1,0 +1,1731 @@
+{
+  "protocolVersion": 2,
+  "collectionId": "builtin-han-ko-beginner",
+  "contentVersion": "han-regional-1",
+  "title": "한국 한자 · 초급",
+  "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다.\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)",
+  "localization": {
+    "sourceLocale": "ko",
+    "translations": {
+      "ko": {
+        "title": "한국 한자 · 초급",
+        "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다.\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)"
+      },
+      "en-US": {
+        "title": "Korean Hanja · Beginner",
+        "description": "Learn Korean Hanja readings and meanings through words used in Korean.\n\nSources and terms\n\nCharacters and examples were selected using the sources below. Explanations and translations were newly written.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)"
+      },
+      "ja": {
+        "title": "韓国漢字 · 初級",
+        "description": "韓国漢字の読みと意味を韓国語の単語で学びます。\n\n資料と利用条件\n\n以下の資料で表記と読みを照合して収録字と用例を選び、意味と訳を新しく執筆しました。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)"
+      },
+      "zh-TW": {
+        "title": "韓國漢字 · 初級",
+        "description": "透過實際韓語詞彙學習韓國漢字的讀音和字義。\n\n資料與使用條款\n\n以以下資料核對字形與讀音後選錄字詞，字義與譯文均另外撰寫。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)"
+      }
+    }
+  },
+  "publishedAt": "2026-12-10T15:28:25+09:00",
+  "topics": [
+    "한자",
+    "문자·부수",
+    "한국어",
+    "초급"
+  ],
+  "viewMode": "both",
+  "assets": [],
+  "customRelations": [
+    {
+      "id": "custom:han-component",
+      "label": "구성 요소",
+      "localizedLabels": {
+        "ko": "구성 요소",
+        "en-US": "Component",
+        "ja": "構成要素",
+        "zh-TW": "構件"
+      }
+    },
+    {
+      "id": "custom:han-opposite",
+      "label": "반대말",
+      "localizedLabels": {
+        "ko": "반대말",
+        "en-US": "Opposite",
+        "ja": "反対",
+        "zh-TW": "相反"
+      }
+    },
+    {
+      "id": "custom:han-compound",
+      "label": "같은 단어에서 쓰임",
+      "localizedLabels": {
+        "ko": "같은 단어에서 쓰임",
+        "en-US": "Used in the same word",
+        "ja": "同じ語に使われる",
+        "zh-TW": "用於同一詞語"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "cardId": "han-6c34",
+      "title": "水",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**물 수** · 물\n\n水分 수분 · 물기 또는 들어 있는 물의 양\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C34) · [국립국어원 한국어기초사전 · 水分](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65180)",
+      "summary": "마시거나 씻는 데 쓰는 투명한 액체",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**물 수** · 물\n\n水分 수분 · 물기 또는 들어 있는 물의 양\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C34) · [국립국어원 한국어기초사전 · 水分](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65180)",
+            "summary": "마시거나 씻는 데 쓰는 투명한 액체"
+          },
+          "en-US": {
+            "description": "**물 수** · water\n\n水分 수분 · moisture in a substance\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C34) · [National Institute of Korean Language · 水分](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65180)",
+            "summary": "The clear liquid people drink and wash with"
+          },
+          "ja": {
+            "description": "**물 수** · 水\n\n水分 수분 · 物に含まれる水分\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C34) · [国立国語院 韓国語基礎辞典 · 水分](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65180)",
+            "summary": "飲んだり洗い物をしたりするのに使う透明な液体"
+          },
+          "zh-TW": {
+            "description": "**물 수** · 水\n\n水分 수분 · 物質所含的水分\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C34) · [國立國語院韓國語基礎辭典 · 水分](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65180)",
+            "summary": "可飲用或清洗物品的透明液體"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-6d77"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6cb3",
+      "title": "河",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**물 하** · 강\n\n河川 하천 · 물이 흐르는 내나 강\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CB3) · [국립국어원 한국어기초사전 · 河川](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=84592)",
+      "summary": "육지에서 물이 한 줄기로 모여 흐르는 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**물 하** · 강\n\n河川 하천 · 물이 흐르는 내나 강\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CB3) · [국립국어원 한국어기초사전 · 河川](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=84592)",
+            "summary": "육지에서 물이 한 줄기로 모여 흐르는 곳"
+          },
+          "en-US": {
+            "description": "**물 하** · a river\n\n河川 하천 · a river or stream\n\nLook for the `氵` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CB3) · [National Institute of Korean Language · 河川](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=84592)",
+            "summary": "A natural channel along which a stream flows"
+          },
+          "ja": {
+            "description": "**물 하** · 河川\n\n河川 하천 · 川や小川\n\nこの字の中から `氵` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CB3) · [国立国語院 韓国語基礎辞典 · 河川](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=84592)",
+            "summary": "陸地を流れ下る自然の流れ"
+          },
+          "zh-TW": {
+            "description": "**물 하** · 河流\n\n河川 하천 · 河流或溪流\n\n在這個字裡找出 `氵` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CB3) · [國立國語院韓國語基礎辭典 · 河川](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=84592)",
+            "summary": "在陸地上匯流而下的天然水道"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6c34"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6d77",
+      "title": "海",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**바다 해** · 바다\n\n海水 해수 · 바닷물\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D77) · [국립국어원 한국어기초사전 · 海水](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=85693)",
+      "summary": "육지를 둘러싼 짠물이 넓게 펼쳐진 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**바다 해** · 바다\n\n海水 해수 · 바닷물\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D77) · [국립국어원 한국어기초사전 · 海水](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=85693)",
+            "summary": "육지를 둘러싼 짠물이 넓게 펼쳐진 곳"
+          },
+          "en-US": {
+            "description": "**바다 해** · the sea\n\n海水 해수 · seawater\n\nLook for the `氵` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D77) · [National Institute of Korean Language · 海水](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=85693)",
+            "summary": "A wide expanse of salt water around the land"
+          },
+          "ja": {
+            "description": "**바다 해** · 海\n\n海水 해수 · 海水\n\nこの字の中から `氵` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D77) · [国立国語院 韓国語基礎辞典 · 海水](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=85693)",
+            "summary": "陸地の周りに広がる塩分を含んだ水域"
+          },
+          "zh-TW": {
+            "description": "**바다 해** · 海\n\n海水 해수 · 海水\n\n在這個字裡找出 `氵` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D77) · [國立國語院韓國語基礎辭典 · 海水](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=85693)",
+            "summary": "環繞陸地的廣闊鹹水水域"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6c34"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-6c34"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6d0b",
+      "title": "洋",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**큰바다 양** · 큰 바다\n\n大洋 대양 · 넓고 큰 바다\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D0B) · [국립국어원 한국어기초사전 · 大洋](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=41893)",
+      "summary": "태평양처럼 대륙 사이에 걸쳐 펼쳐진 큰 바다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**큰바다 양** · 큰 바다\n\n大洋 대양 · 넓고 큰 바다\n\n이 글자 안에서 `氵` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D0B) · [국립국어원 한국어기초사전 · 大洋](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=41893)",
+            "summary": "태평양처럼 대륙 사이에 걸쳐 펼쳐진 큰 바다"
+          },
+          "en-US": {
+            "description": "**큰바다 양** · an ocean\n\n大洋 대양 · ocean, a large expanse of sea\n\nLook for the `氵` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D0B) · [National Institute of Korean Language · 大洋](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=41893)",
+            "summary": "An immense body of salt water between continents, such as the Pacific"
+          },
+          "ja": {
+            "description": "**큰바다 양** · 大洋\n\n大洋 대양 · 広い海、大洋\n\nこの字の中から `氵` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D0B) · [国立国語院 韓国語基礎辞典 · 大洋](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=41893)",
+            "summary": "大陸の間に広がる特に巨大な塩水の領域"
+          },
+          "zh-TW": {
+            "description": "**큰바다 양** · 大洋\n\n大洋 대양 · 廣大的海洋\n\n在這個字裡找出 `氵` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6D0B) · [國立國語院韓國語基礎辭典 · 大洋](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=41893)",
+            "summary": "橫跨大陸之間一望無際的鹹水水域"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6c34"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4eba",
+      "title": "人",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**사람 인** · 사람\n\n人口 인구 · 일정한 지역에 사는 사람 수\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EBA) · [국립국어원 한국어기초사전 · 人口](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62590)",
+      "summary": "인구를 셀 때 한 명으로 세는 존재",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**사람 인** · 사람\n\n人口 인구 · 일정한 지역에 사는 사람 수\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EBA) · [국립국어원 한국어기초사전 · 人口](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62590)",
+            "summary": "인구를 셀 때 한 명으로 세는 존재"
+          },
+          "en-US": {
+            "description": "**사람 인** · a person\n\n人口 인구 · the number of people living in an area\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EBA) · [National Institute of Korean Language · 人口](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62590)",
+            "summary": "An individual counted as one member of the population"
+          },
+          "ja": {
+            "description": "**사람 인** · 人\n\n人口 인구 · ある地域に住む人の数\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EBA) · [国立国語院 韓国語基礎辞典 · 人口](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62590)",
+            "summary": "住民の数を調べる際に一名として数える存在"
+          },
+          "zh-TW": {
+            "description": "**사람 인** · 人\n\n人口 인구 · 某地區的居民人數\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EBA) · [國立國語院韓國語基礎辭典 · 人口](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62590)",
+            "summary": "統計居民數量時可以用「一名」計數的個體"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4f11",
+      "title": "休",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**쉴 휴** · 쉬다\n\n休息 휴식 · 일을 잠시 멈추고 쉼\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F11) · [국립국어원 한국어기초사전 · 休息](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=88433)",
+      "summary": "하던 일을 잠시 멈추어 몸이나 마음을 쉬게 함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**쉴 휴** · 쉬다\n\n休息 휴식 · 일을 잠시 멈추고 쉼\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F11) · [국립국어원 한국어기초사전 · 休息](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=88433)",
+            "summary": "하던 일을 잠시 멈추어 몸이나 마음을 쉬게 함"
+          },
+          "en-US": {
+            "description": "**쉴 휴** · to rest\n\n休息 휴식 · a pause to rest\n\nLook for the `亻` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F11) · [National Institute of Korean Language · 休息](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=88433)",
+            "summary": "Pausing an activity to recover physically or mentally"
+          },
+          "ja": {
+            "description": "**쉴 휴** · 休む\n\n休息 휴식 · 作業などを一時中断して休むこと\n\nこの字の中から `亻` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F11) · [国立国語院 韓国語基礎辞典 · 休息](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=88433)",
+            "summary": "作業を一時中断して心や体を回復させること"
+          },
+          "zh-TW": {
+            "description": "**쉴 휴** · 休息\n\n休息 휴식 · 暫停工作或活動以休息\n\n在這個字裡找出 `亻` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F11) · [國立國語院韓國語基礎辭典 · 休息](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=88433)",
+            "summary": "暫停手邊的活動，讓身心恢復"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-4eba"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4f4f",
+      "title": "住",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**살 주** · 살다, 머무르다\n\n住所 주소 · 집이나 건물이 있는 곳을 나타내는 정보\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F4F) · [국립국어원 한국어기초사전 · 住所](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90778)",
+      "summary": "어떤 곳을 생활의 터전으로 삼아 지냄",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**살 주** · 살다, 머무르다\n\n住所 주소 · 집이나 건물이 있는 곳을 나타내는 정보\n\n이 글자 안에서 `亻` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F4F) · [국립국어원 한국어기초사전 · 住所](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90778)",
+            "summary": "어떤 곳을 생활의 터전으로 삼아 지냄"
+          },
+          "en-US": {
+            "description": "**살 주** · to live or stay somewhere\n\n住所 주소 · the address of a home or building\n\nLook for the `亻` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F4F) · [National Institute of Korean Language · 住所](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90778)",
+            "summary": "Making a place one's home"
+          },
+          "ja": {
+            "description": "**살 주** · 住む、滞在する\n\n住所 주소 · 住居や建物の所在地を示す住所\n\nこの字の中から `亻` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F4F) · [国立国語院 韓国語基礎辞典 · 住所](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90778)",
+            "summary": "ある場所を生活の拠点にすること"
+          },
+          "zh-TW": {
+            "description": "**살 주** · 居住、停留\n\n住所 주소 · 用來標示住家或建築物位置的地址\n\n在這個字裡找出 `亻` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F4F) · [國立國語院韓國語基礎辭典 · 住所](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90778)",
+            "summary": "把某個地方當作日常生活的居所"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-4eba"
+        }
+      ]
+    },
+    {
+      "cardId": "han-9ad4",
+      "title": "體",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**몸 체** · 몸\n\n體溫 체온 · 몸의 온도\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AD4) · [국립국어원 한국어기초사전 · 體溫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25363)",
+      "summary": "머리와 팔다리를 비롯한 몸 전체",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**몸 체** · 몸\n\n體溫 체온 · 몸의 온도\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AD4) · [국립국어원 한국어기초사전 · 體溫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25363)",
+            "summary": "머리와 팔다리를 비롯한 몸 전체"
+          },
+          "en-US": {
+            "description": "**몸 체** · the body\n\n體溫 체온 · body temperature\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AD4) · [National Institute of Korean Language · 體溫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25363)",
+            "summary": "The whole physical form, including the head and limbs"
+          },
+          "ja": {
+            "description": "**몸 체** · 身体\n\n體溫 체온 · 体温\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AD4) · [国立国語院 韓国語基礎辞典 · 體溫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25363)",
+            "summary": "頭や手足を含むからだ全体"
+          },
+          "zh-TW": {
+            "description": "**몸 체** · 身體\n\n體溫 체온 · 體溫\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AD4) · [國立國語院韓國語基礎辭典 · 體溫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25363)",
+            "summary": "包含頭部和四肢在內的整個身軀"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-624b",
+      "title": "手",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**손 수** · 손\n\n手術 수술 · 몸의 일부를 절개하거나 조작해 치료하는 일\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=624B) · [국립국어원 한국어기초사전 · 手術](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65022)",
+      "summary": "팔 끝에 있어 물건을 잡는 신체 부위",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**손 수** · 손\n\n手術 수술 · 몸의 일부를 절개하거나 조작해 치료하는 일\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=624B) · [국립국어원 한국어기초사전 · 手術](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65022)",
+            "summary": "팔 끝에 있어 물건을 잡는 신체 부위"
+          },
+          "en-US": {
+            "description": "**손 수** · a hand\n\n手術 수술 · surgery, treatment by operating on part of the body\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=624B) · [National Institute of Korean Language · 手術](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65022)",
+            "summary": "The part at the end of the arm used to grasp things"
+          },
+          "ja": {
+            "description": "**손 수** · 手\n\n手術 수술 · 身体の一部を処置する手術\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=624B) · [国立国語院 韓国語基礎辞典 · 手術](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65022)",
+            "summary": "腕の先にあり、物をつかむ部位"
+          },
+          "zh-TW": {
+            "description": "**손 수** · 手\n\n手術 수술 · 以手術方式處置身體部位的治療\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=624B) · [國立國語院韓國語基礎辭典 · 手術](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65022)",
+            "summary": "位於上肢末端、能抓住物品的部位"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6253",
+      "title": "打",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**칠 타** · 치다\n\n打者 타자 · 야구에서 공을 치는 선수\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6253) · [국립국어원 한국어기초사전 · 打者](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79783)",
+      "summary": "야구에서 방망이로 공에 힘을 가하는 동작",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**칠 타** · 치다\n\n打者 타자 · 야구에서 공을 치는 선수\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6253) · [국립국어원 한국어기초사전 · 打者](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79783)",
+            "summary": "야구에서 방망이로 공에 힘을 가하는 동작"
+          },
+          "en-US": {
+            "description": "**칠 타** · to hit\n\n打者 타자 · a baseball batter\n\nLook for the `扌` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6253) · [National Institute of Korean Language · 打者](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79783)",
+            "summary": "The action of striking a baseball with a bat"
+          },
+          "ja": {
+            "description": "**칠 타** · 打つ\n\n打者 타자 · 野球で打席に立つ打者\n\nこの字の中から `扌` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6253) · [国立国語院 韓国語基礎辞典 · 打者](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79783)",
+            "summary": "野球でバットをボールに当てる動作"
+          },
+          "zh-TW": {
+            "description": "**칠 타** · 擊打\n\n打者 타자 · 棒球比賽中的打者\n\n在這個字裡找出 `扌` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6253) · [國立國語院韓國語基礎辭典 · 打者](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79783)",
+            "summary": "在棒球比賽中以球棒擊球的動作"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-624b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6301",
+      "title": "持",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**가질 지** · 가지다, 지니다\n\n持參 지참 · 물건을 가지고 감\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6301) · [국립국어원 한국어기초사전 · 持參](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77389)",
+      "summary": "물건을 손에 쥐거나 몸에 지니고 다님",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**가질 지** · 가지다, 지니다\n\n持參 지참 · 물건을 가지고 감\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6301) · [국립국어원 한국어기초사전 · 持參](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77389)",
+            "summary": "물건을 손에 쥐거나 몸에 지니고 다님"
+          },
+          "en-US": {
+            "description": "**가질 지** · to hold or carry\n\n持參 지참 · bringing an item along\n\nLook for the `扌` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6301) · [National Institute of Korean Language · 持參](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77389)",
+            "summary": "Keeping something in one's hand or carrying it along"
+          },
+          "ja": {
+            "description": "**가질 지** · 持つ、携える\n\n持參 지참 · 必要なものを持って行くこと\n\nこの字の中から `扌` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6301) · [国立国語院 韓国語基礎辞典 · 持參](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77389)",
+            "summary": "物を手に取って携えていること"
+          },
+          "zh-TW": {
+            "description": "**가질 지** · 持有、攜帶\n\n持參 지참 · 把需要的物品帶去\n\n在這個字裡找出 `扌` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6301) · [國立國語院韓國語基礎辭典 · 持參](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77389)",
+            "summary": "把東西拿在手中或帶在身上"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-624b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6307",
+      "title": "指",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**가리킬 지** · 손가락, 가리키다\n\n指紋 지문 · 손가락 끝에 있는 무늬\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6307) · [국립국어원 한국어기초사전 · 指紋](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77607)",
+      "summary": "손바닥 끝의 다섯 부분, 또는 그중 하나로 방향을 알리는 동작",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**가리킬 지** · 손가락, 가리키다\n\n指紋 지문 · 손가락 끝에 있는 무늬\n\n이 글자 안에서 `扌` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6307) · [국립국어원 한국어기초사전 · 指紋](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77607)",
+            "summary": "손바닥 끝의 다섯 부분, 또는 그중 하나로 방향을 알리는 동작"
+          },
+          "en-US": {
+            "description": "**가리킬 지** · a finger or the act of pointing\n\n指紋 지문 · fingerprint, the pattern on a fingertip\n\nLook for the `扌` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6307) · [National Institute of Korean Language · 指紋](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77607)",
+            "summary": "One of the five digits of a hand, or using one to show direction"
+          },
+          "ja": {
+            "description": "**가리킬 지** · 指、指し示すこと\n\n指紋 지문 · 指先の模様、指紋\n\nこの字の中から `扌` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6307) · [国立国語院 韓国語基礎辞典 · 指紋](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77607)",
+            "summary": "手の先の五つの部分、またはその一つで方向を示すこと"
+          },
+          "zh-TW": {
+            "description": "**가리킬 지** · 手指、指向\n\n指紋 지문 · 指尖的紋路，也就是指紋\n\n在這個字裡找出 `扌` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6307) · [國立國語院韓國語基礎辭典 · 指紋](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77607)",
+            "summary": "手掌末端的五個部位之一，也可用來示意方向"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-624b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6728",
+      "title": "木",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**나무 목** · 나무\n\n木材 목재 · 재료로 쓰는 나무\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6728) · [국립국어원 한국어기초사전 · 木材](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55881)",
+      "summary": "줄기가 단단하고 가지를 내는 식물",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**나무 목** · 나무\n\n木材 목재 · 재료로 쓰는 나무\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6728) · [국립국어원 한국어기초사전 · 木材](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55881)",
+            "summary": "줄기가 단단하고 가지를 내는 식물"
+          },
+          "en-US": {
+            "description": "**나무 목** · a tree or wood\n\n木材 목재 · wood used as material\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6728) · [National Institute of Korean Language · 木材](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55881)",
+            "summary": "A plant with a hard trunk and branches"
+          },
+          "ja": {
+            "description": "**나무 목** · 木、木材\n\n木材 목재 · 材料として使う木材\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6728) · [国立国語院 韓国語基礎辞典 · 木材](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55881)",
+            "summary": "硬い幹があり、枝を伸ばす植物"
+          },
+          "zh-TW": {
+            "description": "**나무 목** · 樹木、木料\n\n木材 목재 · 用作材料的木材\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6728) · [國立國語院韓國語基礎辭典 · 木材](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55881)",
+            "summary": "有堅硬樹幹並會長出枝條的植物"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6797",
+      "title": "林",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**수풀 림** · 수풀\n\n山林 산림 · 산에 있는 숲\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6797) · [국립국어원 한국어기초사전 · 山林](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61759)",
+      "summary": "여러 그루의 나무가 한곳에 모여 자라는 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**수풀 림** · 수풀\n\n山林 산림 · 산에 있는 숲\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6797) · [국립국어원 한국어기초사전 · 山林](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61759)",
+            "summary": "여러 그루의 나무가 한곳에 모여 자라는 곳"
+          },
+          "en-US": {
+            "description": "**수풀 림** · a grove or woodland\n\n山林 산림 · mountain forest\n\nLook for the `木` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6797) · [National Institute of Korean Language · 山林](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61759)",
+            "summary": "A place where many trees grow close together"
+          },
+          "ja": {
+            "description": "**수풀 림** · 林\n\n山林 산림 · 山の森林\n\nこの字の中から `木` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6797) · [国立国語院 韓国語基礎辞典 · 山林](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61759)",
+            "summary": "多くの木が集まって生えている場所"
+          },
+          "zh-TW": {
+            "description": "**수풀 림** · 樹林\n\n山林 산림 · 山上的森林\n\n在這個字裡找出 `木` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6797) · [國立國語院韓國語基礎辭典 · 山林](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61759)",
+            "summary": "許多樹木聚集生長的地方"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6728"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6821",
+      "title": "校",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**학교 교** · 학교\n\n學校 학교 · 학생을 가르치는 기관\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6821) · [국립국어원 한국어기초사전 · 學校](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73276)",
+      "summary": "학생이 다니며 수업을 받는 기관",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**학교 교** · 학교\n\n學校 학교 · 학생을 가르치는 기관\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6821) · [국립국어원 한국어기초사전 · 學校](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73276)",
+            "summary": "학생이 다니며 수업을 받는 기관"
+          },
+          "en-US": {
+            "description": "**학교 교** · a school\n\n學校 학교 · a place where students are taught\n\nLook for the `木` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6821) · [National Institute of Korean Language · 學校](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73276)",
+            "summary": "An institution students attend to take classes"
+          },
+          "ja": {
+            "description": "**학교 교** · 学校\n\n學校 학교 · 児童や生徒などが学ぶ学校\n\nこの字の中から `木` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6821) · [国立国語院 韓国語基礎辞典 · 學校](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73276)",
+            "summary": "児童や生徒が通い、授業を受ける施設"
+          },
+          "zh-TW": {
+            "description": "**학교 교** · 學校\n\n學校 학교 · 教導學生的場所\n\n在這個字裡找出 `木` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6821) · [國立國語院韓國語基礎辭典 · 學校](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73276)",
+            "summary": "學生前往上課的教育機構"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6728"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-5b78"
+        }
+      ]
+    },
+    {
+      "cardId": "han-672c",
+      "title": "本",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**근본 본** · 뿌리, 바탕\n\n基本 기본 · 가장 바탕이 되는 것\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=672C) · [국립국어원 한국어기초사전 · 基本](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62448)",
+      "summary": "다른 부분을 떠받치는 가장 근본적인 바탕",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**근본 본** · 뿌리, 바탕\n\n基本 기본 · 가장 바탕이 되는 것\n\n이 글자 안에서 `木` 모양을 찾아보세요.\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=672C) · [국립국어원 한국어기초사전 · 基本](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62448)",
+            "summary": "다른 부분을 떠받치는 가장 근본적인 바탕"
+          },
+          "en-US": {
+            "description": "**근본 본** · the root or basis\n\n基本 기본 · a foundation or basic principle\n\nLook for the `木` shape in this character.\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=672C) · [National Institute of Korean Language · 基本](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62448)",
+            "summary": "The underlying basis on which something else rests"
+          },
+          "ja": {
+            "description": "**근본 본** · 根本、土台\n\n基本 기본 · 物事の土台となる基本\n\nこの字の中から `木` の形を探しましょう。\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=672C) · [国立国語院 韓国語基礎辞典 · 基本](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62448)",
+            "summary": "物事を支える根もとの土台"
+          },
+          "zh-TW": {
+            "description": "**근본 본** · 根本、基礎\n\n基本 기본 · 構成事物基礎的部分或原則\n\n在這個字裡找出 `木` 的形狀。\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=672C) · [國立國語院韓國語基礎辭典 · 基本](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62448)",
+            "summary": "支撐其他部分的核心基礎"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-component",
+          "targetCardId": "han-6728"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4e00",
+      "title": "一",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**한 일** · 하나\n\n一部 일부 · 전체 가운데 한 부분\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E00) · [국립국어원 한국어기초사전 · 一部](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62599)",
+      "summary": "가장 작은 양의 정수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**한 일** · 하나\n\n一部 일부 · 전체 가운데 한 부분\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E00) · [국립국어원 한국어기초사전 · 一部](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62599)",
+            "summary": "가장 작은 양의 정수"
+          },
+          "en-US": {
+            "description": "**한 일** · the number one\n\n一部 일부 · a part of a whole\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E00) · [National Institute of Korean Language · 一部](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62599)",
+            "summary": "The smallest positive whole number"
+          },
+          "ja": {
+            "description": "**한 일** · 数の一\n\n一部 일부 · 全体のうちの一部分\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E00) · [国立国語院 韓国語基礎辞典 · 一部](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62599)",
+            "summary": "正の整数のうち最も小さい数"
+          },
+          "zh-TW": {
+            "description": "**한 일** · 數字一\n\n一部 일부 · 整體中的一部分\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E00) · [國立國語院韓國語基礎辭典 · 一部](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62599)",
+            "summary": "最小的正整數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e8c",
+      "title": "二",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**두 이** · 둘\n\n二月 이월 · 한 해의 두 번째 달\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8C) · [국립국어원 한국어기초사전 · 二月](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26893)",
+      "summary": "하나에 하나를 더한 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**두 이** · 둘\n\n二月 이월 · 한 해의 두 번째 달\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8C) · [국립국어원 한국어기초사전 · 二月](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26893)",
+            "summary": "하나에 하나를 더한 수"
+          },
+          "en-US": {
+            "description": "**두 이** · the number two\n\n二月 이월 · February, the second month\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8C) · [National Institute of Korean Language · 二月](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26893)",
+            "summary": "The number obtained by adding one to one"
+          },
+          "ja": {
+            "description": "**두 이** · 数の二\n\n二月 이월 · 一年の二番目の月、二月\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8C) · [国立国語院 韓国語基礎辞典 · 二月](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26893)",
+            "summary": "一に一を加えた数"
+          },
+          "zh-TW": {
+            "description": "**두 이** · 數字二\n\n二月 이월 · 一年中的第二個月，二月\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8C) · [國立國語院韓國語基礎辭典 · 二月](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26893)",
+            "summary": "把一再加上一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e09",
+      "title": "三",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**석 삼** · 셋\n\n三角形 삼각형 · 세 변을 가진 도형\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E09) · [국립국어원 한국어기초사전 · 三角形](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61844)",
+      "summary": "삼각형의 변을 모두 셌을 때의 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**석 삼** · 셋\n\n三角形 삼각형 · 세 변을 가진 도형\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E09) · [국립국어원 한국어기초사전 · 三角形](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61844)",
+            "summary": "삼각형의 변을 모두 셌을 때의 수"
+          },
+          "en-US": {
+            "description": "**석 삼** · the number three\n\n三角形 삼각형 · a triangle, a shape with three sides\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E09) · [National Institute of Korean Language · 三角形](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61844)",
+            "summary": "The number of sides of a triangle"
+          },
+          "ja": {
+            "description": "**석 삼** · 数の三\n\n三角形 삼각형 · 三つの辺を持つ図形、三角形\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E09) · [国立国語院 韓国語基礎辞典 · 三角形](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61844)",
+            "summary": "さんかく形の辺をすべて数えた数"
+          },
+          "zh-TW": {
+            "description": "**석 삼** · 數字三\n\n三角形 삼각형 · 有三條邊的圖形，也就是三角形\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E09) · [國立國語院韓國語基礎辭典 · 三角形](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61844)",
+            "summary": "兩個加上一個所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-767c",
+      "title": "發",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**필 발** · 떠나다, 일어나다\n\n出發 출발 · 목적지를 향해 떠남\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=767C) · [국립국어원 한국어기초사전 · 出發](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72140)",
+      "summary": "목적지를 향해 길을 떠나는 동작",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**필 발** · 떠나다, 일어나다\n\n出發 출발 · 목적지를 향해 떠남\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=767C) · [국립국어원 한국어기초사전 · 出發](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72140)",
+            "summary": "목적지를 향해 길을 떠나는 동작"
+          },
+          "en-US": {
+            "description": "**필 발** · to set out or arise\n\n出發 출발 · setting out for a destination\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=767C) · [National Institute of Korean Language · 出發](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72140)",
+            "summary": "The act of setting out for a destination"
+          },
+          "ja": {
+            "description": "**필 발** · 出発する、起こる\n\n出發 출발 · 目的地に向けて出発すること\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=767C) · [国立国語院 韓国語基礎辞典 · 出發](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72140)",
+            "summary": "目的地に向けて出かける動作"
+          },
+          "zh-TW": {
+            "description": "**필 발** · 出發、發生\n\n出發 출발 · 朝目的地出發\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=767C) · [國立國語院韓國語基礎辭典 · 出發](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72140)",
+            "summary": "朝著目的地啟程的動作"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-51fa"
+        }
+      ]
+    },
+    {
+      "cardId": "han-5b78",
+      "title": "學",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**배울 학** · 지식이나 기술을 익히다\n\n入學 입학 · 학교에 들어가 학생이 됨\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B78) · [국립국어원 한국어기초사전 · 入學](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70792)",
+      "summary": "지식이나 기술을 익히다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**배울 학** · 지식이나 기술을 익히다\n\n入學 입학 · 학교에 들어가 학생이 됨\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B78) · [국립국어원 한국어기초사전 · 入學](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70792)",
+            "summary": "지식이나 기술을 익히다"
+          },
+          "en-US": {
+            "description": "**배울 학** · To acquire knowledge or a skill\n\n入學 입학 · entering a school as a student\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B78) · [National Institute of Korean Language · 入學](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70792)",
+            "summary": "To acquire knowledge or a skill"
+          },
+          "ja": {
+            "description": "**배울 학** · 知識や技術を身につける\n\n入學 입학 · 学校に入り、その生徒や学生になること\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B78) · [国立国語院 韓国語基礎辞典 · 入學](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70792)",
+            "summary": "知識や技術を身につける"
+          },
+          "zh-TW": {
+            "description": "**배울 학** · 獲得知識或掌握技能\n\n入學 입학 · 進入學校成為學生\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B78) · [國立國語院韓國語基礎辭典 · 入學](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70792)",
+            "summary": "獲得知識或掌握技能"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-6821"
+        }
+      ]
+    },
+    {
+      "cardId": "han-65e5",
+      "title": "日",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**날 일** · 하루를 뜻하거나 해를 가리키다\n\n休日 휴일 · 일을 하지 않고 쉬는 날\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65E5) · [국립국어원 한국어기초사전 · 休日](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73252)",
+      "summary": "하루를 뜻하거나 해를 가리키다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**날 일** · 하루를 뜻하거나 해를 가리키다\n\n休日 휴일 · 일을 하지 않고 쉬는 날\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65E5) · [국립국어원 한국어기초사전 · 休日](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73252)",
+            "summary": "하루를 뜻하거나 해를 가리키다"
+          },
+          "en-US": {
+            "description": "**날 일** · A day or the sun\n\n休日 휴일 · a day off from work\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65E5) · [National Institute of Korean Language · 休日](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73252)",
+            "summary": "A day or the sun"
+          },
+          "ja": {
+            "description": "**날 일** · 一昼夜、または空に見える太陽\n\n休日 휴일 · 仕事を休む日\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65E5) · [国立国語院 韓国語基礎辞典 · 休日](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73252)",
+            "summary": "一昼夜、または空に見える太陽"
+          },
+          "zh-TW": {
+            "description": "**날 일** · 一晝夜，或天空中的太陽\n\n休日 휴일 · 休息而不工作的日子\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65E5) · [國立國語院韓國語基礎辭典 · 休日](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73252)",
+            "summary": "一晝夜，或天空中的太陽"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-751f",
+      "title": "生",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**날 생** · 살다, 또는 세상에 태어나다\n\n生活 생활 · 살아가면서 하는 일과 활동\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=751F) · [국립국어원 한국어기초사전 · 生活](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74183)",
+      "summary": "살다, 또는 세상에 태어나다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**날 생** · 살다, 또는 세상에 태어나다\n\n生活 생활 · 살아가면서 하는 일과 활동\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=751F) · [국립국어원 한국어기초사전 · 生活](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74183)",
+            "summary": "살다, 또는 세상에 태어나다"
+          },
+          "en-US": {
+            "description": "**날 생** · To live or come into the world\n\n生活 생활 · the activities of daily life\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=751F) · [National Institute of Korean Language · 生活](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74183)",
+            "summary": "To live or come into the world"
+          },
+          "ja": {
+            "description": "**날 생** · 暮らす、またはこの世にやって来る\n\n生活 생활 · 日々の暮らしとその営み\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=751F) · [国立国語院 韓国語基礎辞典 · 生活](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74183)",
+            "summary": "暮らす、またはこの世にやって来る"
+          },
+          "zh-TW": {
+            "description": "**날 생** · 活著或來到世上\n\n生活 생활 · 每天過日子的各種活動\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=751F) · [國立國語院韓國語基礎辭典 · 生活](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74183)",
+            "summary": "活著或來到世上"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-98df",
+      "title": "食",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**먹을 식** · 음식을 먹다\n\n食事 식사 · 음식을 먹는 일 또는 그 음식\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=98DF) · [국립국어원 한국어기초사전 · 食事](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=29596)",
+      "summary": "음식을 먹다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**먹을 식** · 음식을 먹다\n\n食事 식사 · 음식을 먹는 일 또는 그 음식\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=98DF) · [국립국어원 한국어기초사전 · 食事](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=29596)",
+            "summary": "음식을 먹다"
+          },
+          "en-US": {
+            "description": "**먹을 식** · To take in food\n\n食事 식사 · eating a meal, or the meal itself\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=98DF) · [National Institute of Korean Language · 食事](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=29596)",
+            "summary": "To take in food"
+          },
+          "ja": {
+            "description": "**먹을 식** · 料理などを口にして取る\n\n食事 식사 · 料理を口にすること、またはその料理\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=98DF) · [国立国語院 韓国語基礎辞典 · 食事](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=29596)",
+            "summary": "料理などを口にして取る"
+          },
+          "zh-TW": {
+            "description": "**먹을 식** · 把料理等送入口中吃下\n\n食事 식사 · 進用一餐，或該餐的飯菜\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=98DF) · [國立國語院韓國語基礎辭典 · 食事](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=29596)",
+            "summary": "把料理等送入口中吃下"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5834",
+      "title": "場",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**마당 장** · 어떤 일이나 활동이 이루어지는 곳\n\n場所 장소 · 사람이 있거나 일이 일어나는 곳\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5834) · [국립국어원 한국어기초사전 · 場所](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=30185)",
+      "summary": "어떤 일이나 활동이 이루어지는 곳",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**마당 장** · 어떤 일이나 활동이 이루어지는 곳\n\n場所 장소 · 사람이 있거나 일이 일어나는 곳\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5834) · [국립국어원 한국어기초사전 · 場所](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=30185)",
+            "summary": "어떤 일이나 활동이 이루어지는 곳"
+          },
+          "en-US": {
+            "description": "**마당 장** · The place where an activity takes place\n\n場所 장소 · a place where people are or something happens\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5834) · [National Institute of Korean Language · 場所](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=30185)",
+            "summary": "The place where an activity takes place"
+          },
+          "ja": {
+            "description": "**마당 장** · 物事や活動が行われる所\n\n場所 장소 · 人がいたり何かが起きたりする所\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5834) · [国立国語院 韓国語基礎辞典 · 場所](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=30185)",
+            "summary": "物事や活動が行われる所"
+          },
+          "zh-TW": {
+            "description": "**마당 장** · 事情或活動發生的地方\n\n場所 장소 · 有人所在或有事情發生的地方\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5834) · [國立國語院韓國語基礎辭典 · 場所](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=30185)",
+            "summary": "事情或活動發生的地方"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6708",
+      "title": "月",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**달 월** · 밤하늘의 달, 또는 열두 달 중 하나\n\n一月 일월 · 한 해의 첫째 달\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6708) · [국립국어원 한국어기초사전 · 一月](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26894)",
+      "summary": "밤하늘의 달, 또는 열두 달 중 하나",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**달 월** · 밤하늘의 달, 또는 열두 달 중 하나\n\n一月 일월 · 한 해의 첫째 달\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6708) · [국립국어원 한국어기초사전 · 一月](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26894)",
+            "summary": "밤하늘의 달, 또는 열두 달 중 하나"
+          },
+          "en-US": {
+            "description": "**달 월** · The moon or one of the twelve months\n\n一月 일월 · January, the first month of the year\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6708) · [National Institute of Korean Language · 一月](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26894)",
+            "summary": "The moon or one of the twelve months"
+          },
+          "ja": {
+            "description": "**달 월** · 夜空に見える天体、または一年を十二に分けたひと区切り\n\n一月 일월 · 一年で最初の月\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6708) · [国立国語院 韓国語基礎辞典 · 一月](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26894)",
+            "summary": "夜空に見える天体、または一年を十二に分けたひと区切り"
+          },
+          "zh-TW": {
+            "description": "**달 월** · 夜空中繞地球運行的天體，或將一年分成十二等份的單位\n\n一月 일월 · 一年中的第一個月\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6708) · [國立國語院韓國語基礎辭典 · 一月](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26894)",
+            "summary": "夜空中繞地球運行的天體，或將一年分成十二等份的單位"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5b50",
+      "title": "子",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**아들 자** · 아들이나 자식을 가리키다\n\n子女 자녀 · 부모의 아들과 딸\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B50) · [국립국어원 한국어기초사전 · 子女](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24770)",
+      "summary": "아들이나 자식을 가리키다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**아들 자** · 아들이나 자식을 가리키다\n\n子女 자녀 · 부모의 아들과 딸\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B50) · [국립국어원 한국어기초사전 · 子女](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24770)",
+            "summary": "아들이나 자식을 가리키다"
+          },
+          "en-US": {
+            "description": "**아들 자** · A son or someone's offspring\n\n子女 자녀 · the sons and daughters of parents\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B50) · [National Institute of Korean Language · 子女](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24770)",
+            "summary": "A son or someone's offspring"
+          },
+          "ja": {
+            "description": "**아들 자** · 男のこども、または親から生まれたこども\n\n子女 자녀 · 親の息子と娘\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B50) · [国立国語院 韓国語基礎辞典 · 子女](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24770)",
+            "summary": "男のこども、または親から生まれたこども"
+          },
+          "zh-TW": {
+            "description": "**아들 자** · 父母所生的男孩，也可泛指後代\n\n子女 자녀 · 父母的兒女\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B50) · [國立國語院韓國語基礎辭典 · 子女](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24770)",
+            "summary": "父母所生的男孩，也可泛指後代"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-570b",
+      "title": "國",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**나라 국** · 독립된 통치 체계와 영토를 가진 나라\n\n國內 국내 · 자기 나라의 안쪽\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=570B) · [국립국어원 한국어기초사전 · 國內](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60099)",
+      "summary": "독립된 통치 체계와 영토를 가진 나라",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**나라 국** · 독립된 통치 체계와 영토를 가진 나라\n\n國內 국내 · 자기 나라의 안쪽\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=570B) · [국립국어원 한국어기초사전 · 國內](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60099)",
+            "summary": "독립된 통치 체계와 영토를 가진 나라"
+          },
+          "en-US": {
+            "description": "**나라 국** · A country with its own territory and government\n\n國內 국내 · within one's own country\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=570B) · [National Institute of Korean Language · 國內](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60099)",
+            "summary": "A country with its own territory and government"
+          },
+          "ja": {
+            "description": "**나라 국** · 自らの領土と統治の仕組みを持つ国\n\n國內 국내 · 自分の国の内側\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=570B) · [国立国語院 韓国語基礎辞典 · 國內](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60099)",
+            "summary": "自らの領土と統治の仕組みを持つ国"
+          },
+          "zh-TW": {
+            "description": "**나라 국** · 擁有領土並有自身治理體系的政治共同體\n\n國內 국내 · 本國境內\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=570B) · [國立國語院韓國語基礎辭典 · 國內](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60099)",
+            "summary": "擁有領土並有自身治理體系的政治共同體"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-5167"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-5916"
+        }
+      ]
+    },
+    {
+      "cardId": "han-5341",
+      "title": "十",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**열 십** · 아홉에 하나를 더한 수\n\n三十 삼십 · 열의 세 배\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5341) · [국립국어원 한국어기초사전 · 三十](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61994)",
+      "summary": "아홉에 하나를 더한 수",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**열 십** · 아홉에 하나를 더한 수\n\n三十 삼십 · 열의 세 배\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5341) · [국립국어원 한국어기초사전 · 三十](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61994)",
+            "summary": "아홉에 하나를 더한 수"
+          },
+          "en-US": {
+            "description": "**열 십** · The number after nine\n\n三十 삼십 · thirty, three times ten\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5341) · [National Institute of Korean Language · 三十](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61994)",
+            "summary": "The number after nine"
+          },
+          "ja": {
+            "description": "**열 십** · 九の次の数\n\n三十 삼십 · 十を三つ合わせた数\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5341) · [国立国語院 韓国語基礎辞典 · 三十](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61994)",
+            "summary": "九の次の数"
+          },
+          "zh-TW": {
+            "description": "**열 십** · 九再加上一所得的數\n\n三十 삼십 · 三個十合起來的數\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5341) · [國立國語院韓國語基礎辭典 · 三十](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61994)",
+            "summary": "九再加上一所得的數"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5927",
+      "title": "大",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**큰 대** · 크기나 규모가 보통보다 크다\n\n大門 대문 · 집이나 건물의 큰 바깥문\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5927) · [국립국어원 한국어기초사전 · 大門](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57955)",
+      "summary": "크기나 규모가 보통보다 크다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**큰 대** · 크기나 규모가 보통보다 크다\n\n大門 대문 · 집이나 건물의 큰 바깥문\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5927) · [국립국어원 한국어기초사전 · 大門](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57955)",
+            "summary": "크기나 규모가 보통보다 크다"
+          },
+          "en-US": {
+            "description": "**큰 대** · Larger in size or scale than usual\n\n大門 대문 · a large outer gate of a house or building\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5927) · [National Institute of Korean Language · 大門](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57955)",
+            "summary": "Larger in size or scale than usual"
+          },
+          "ja": {
+            "description": "**큰 대** · 普通より寸法や規模が上である\n\n大門 대문 · 家や建物の外側にある大きな門\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5927) · [国立国語院 韓国語基礎辞典 · 大門](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57955)",
+            "summary": "普通より寸法や規模が上である"
+          },
+          "zh-TW": {
+            "description": "**큰 대** · 體積或規模超過一般水準\n\n大門 대문 · 房屋或建築較大的外門\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5927) · [國立國語院韓國語基礎辭典 · 大門](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57955)",
+            "summary": "體積或規模超過一般水準"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5bb6",
+      "title": "家",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**집 가** · 사람이 사는 집, 또는 한 집안\n\n家族 가족 · 혼인이나 혈연 등으로 맺어진 사람들\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BB6) · [국립국어원 한국어기초사전 · 家族](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=44487)",
+      "summary": "사람이 사는 집, 또는 한 집안",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**집 가** · 사람이 사는 집, 또는 한 집안\n\n家族 가족 · 혼인이나 혈연 등으로 맺어진 사람들\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BB6) · [국립국어원 한국어기초사전 · 家族](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=44487)",
+            "summary": "사람이 사는 집, 또는 한 집안"
+          },
+          "en-US": {
+            "description": "**집 가** · A home or the household associated with it\n\n家族 가족 · people connected by kinship or marriage\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BB6) · [National Institute of Korean Language · 家族](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=44487)",
+            "summary": "A home or the household associated with it"
+          },
+          "ja": {
+            "description": "**집 가** · 住まい、またはそこで暮らす世帯\n\n家族 가족 · 血縁や婚姻などで結ばれた人たち\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BB6) · [国立国語院 韓国語基礎辞典 · 家族](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=44487)",
+            "summary": "住まい、またはそこで暮らす世帯"
+          },
+          "zh-TW": {
+            "description": "**집 가** · 住處，或同一戶的人\n\n家族 가족 · 透過血緣或婚姻等關係連結的人\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BB6) · [國立國語院韓國語基礎辭典 · 家族](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=44487)",
+            "summary": "住處，或同一戶的人"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-52d5",
+      "title": "動",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**움직일 동** · 위치나 자세가 바뀌다\n\n動物 동물 · 대개 움직이며 다른 생물로부터 영양을 얻는 생물\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=52D5) · [국립국어원 한국어기초사전 · 動物](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70747)",
+      "summary": "위치나 자세가 바뀌다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**움직일 동** · 위치나 자세가 바뀌다\n\n動物 동물 · 대개 움직이며 다른 생물로부터 영양을 얻는 생물\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=52D5) · [국립국어원 한국어기초사전 · 動物](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70747)",
+            "summary": "위치나 자세가 바뀌다"
+          },
+          "en-US": {
+            "description": "**움직일 동** · To move or change position\n\n動物 동물 · a living organism such as a fish, bird, or mammal\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=52D5) · [National Institute of Korean Language · 動物](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70747)",
+            "summary": "To move or change position"
+          },
+          "ja": {
+            "description": "**움직일 동** · 位置や姿勢を変える\n\n動物 동물 · 魚、鳥、哺乳類などにあたる生き物\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=52D5) · [国立国語院 韓国語基礎辞典 · 動物](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70747)",
+            "summary": "位置や姿勢を変える"
+          },
+          "zh-TW": {
+            "description": "**움직일 동** · 改變位置或姿勢\n\n動物 동물 · 魚類、鳥類、哺乳類等生物\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=52D5) · [國立國語院韓國語基礎辭典 · 動物](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70747)",
+            "summary": "改變位置或姿勢"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-51fa",
+      "title": "出",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**날 출** · 안에 있던 것이 밖으로 나가다\n\n出勤 출근 · 일하러 직장에 감\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=51FA) · [국립국어원 한국어기초사전 · 出勤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72139)",
+      "summary": "안에 있던 것이 밖으로 나가다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**날 출** · 안에 있던 것이 밖으로 나가다\n\n出勤 출근 · 일하러 직장에 감\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=51FA) · [국립국어원 한국어기초사전 · 出勤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72139)",
+            "summary": "안에 있던 것이 밖으로 나가다"
+          },
+          "en-US": {
+            "description": "**날 출** · To go outward from inside\n\n出勤 출근 · going to one's workplace to work\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=51FA) · [National Institute of Korean Language · 出勤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72139)",
+            "summary": "To go outward from inside"
+          },
+          "ja": {
+            "description": "**날 출** · 内から外へ移る\n\n出勤 출근 · 仕事をするため職場に向かうこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=51FA) · [国立国語院 韓国語基礎辞典 · 出勤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72139)",
+            "summary": "内から外へ移る"
+          },
+          "zh-TW": {
+            "description": "**날 출** · 從裡面往外走\n\n出勤 출근 · 到工作場所上班\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=51FA) · [國立國語院韓國語基礎辭典 · 出勤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72139)",
+            "summary": "從裡面往外走"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-767c"
+        }
+      ]
+    },
+    {
+      "cardId": "han-5e74",
+      "title": "年",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**해 년** · 열두 달을 묶어 세는 시간 단위\n\n來年 내년 · 올해의 다음 해\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5E74) · [국립국어원 한국어기초사전 · 來年](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=64517)",
+      "summary": "열두 달을 묶어 세는 시간 단위",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**해 년** · 열두 달을 묶어 세는 시간 단위\n\n來年 내년 · 올해의 다음 해\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5E74) · [국립국어원 한국어기초사전 · 來年](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=64517)",
+            "summary": "열두 달을 묶어 세는 시간 단위"
+          },
+          "en-US": {
+            "description": "**해 년** · A unit of time consisting of twelve months\n\n來年 내년 · the year after this one\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5E74) · [National Institute of Korean Language · 來年](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=64517)",
+            "summary": "A unit of time consisting of twelve months"
+          },
+          "ja": {
+            "description": "**해 년** · 十二か月をまとめて数える時間の単位\n\n來年 내년 · 今年の次の年\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5E74) · [国立国語院 韓国語基礎辞典 · 來年](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=64517)",
+            "summary": "十二か月をまとめて数える時間の単位"
+          },
+          "zh-TW": {
+            "description": "**해 년** · 將十二個月合成一個單位的計時方式\n\n來年 내년 · 今年之後的一年\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5E74) · [國立國語院韓國語基礎辭典 · 來年](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=64517)",
+            "summary": "將十二個月合成一個單位的計時方式"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8eca",
+      "title": "車",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**수레 차** · 바퀴로 사람이나 짐을 옮기는 탈것\n\n汽車 기차 · 동력으로 철길을 따라 달리는 열차\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ECA) · [국립국어원 한국어기초사전 · 汽車](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60632)",
+      "summary": "바퀴로 사람이나 짐을 옮기는 탈것",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**수레 차** · 바퀴로 사람이나 짐을 옮기는 탈것\n\n汽車 기차 · 동력으로 철길을 따라 달리는 열차\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ECA) · [국립국어원 한국어기초사전 · 汽車](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60632)",
+            "summary": "바퀴로 사람이나 짐을 옮기는 탈것"
+          },
+          "en-US": {
+            "description": "**수레 차** · A wheeled vehicle for carrying people or goods\n\n汽車 기차 · a train powered by an engine and running on rails\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ECA) · [National Institute of Korean Language · 汽車](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60632)",
+            "summary": "A wheeled vehicle for carrying people or goods"
+          },
+          "ja": {
+            "description": "**수레 차** · 輪で走り、人や荷物を運ぶ乗り物\n\n汽車 기차 · 動力で線路を走る列車\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ECA) · [国立国語院 韓国語基礎辞典 · 汽車](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60632)",
+            "summary": "輪で走り、人や荷物を運ぶ乗り物"
+          },
+          "zh-TW": {
+            "description": "**수레 차** · 用輪子行駛並載運人或貨物的交通工具\n\n汽車 기차 · 由動力驅動、沿鐵軌行駛的列車\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ECA) · [國立國語院韓國語基礎辭典 · 汽車](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60632)",
+            "summary": "用輪子行駛並載運人或貨物的交通工具"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5730",
+      "title": "地",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**땅 지** · 사람이 딛는 땅이나 일정한 지역\n\n地圖 지도 · 땅의 생김새와 위치를 그린 자료\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5730) · [국립국어원 한국어기초사전 · 地圖](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57319)",
+      "summary": "사람이 딛는 땅이나 일정한 지역",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**땅 지** · 사람이 딛는 땅이나 일정한 지역\n\n地圖 지도 · 땅의 생김새와 위치를 그린 자료\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5730) · [국립국어원 한국어기초사전 · 地圖](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57319)",
+            "summary": "사람이 딛는 땅이나 일정한 지역"
+          },
+          "en-US": {
+            "description": "**땅 지** · The ground beneath one's feet or a region\n\n地圖 지도 · a map showing the shape and location of places\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5730) · [National Institute of Korean Language · 地圖](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57319)",
+            "summary": "The ground beneath one's feet or a region"
+          },
+          "ja": {
+            "description": "**땅 지** · 足で踏むところ、またはある区域\n\n地圖 지도 · 土地の形や位置を表した図\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5730) · [国立国語院 韓国語基礎辞典 · 地圖](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57319)",
+            "summary": "足で踏むところ、またはある区域"
+          },
+          "zh-TW": {
+            "description": "**땅 지** · 腳下的泥土表面，或某一區域\n\n地圖 지도 · 標示土地形狀與位置的圖\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5730) · [國立國語院韓國語基礎辭典 · 地圖](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57319)",
+            "summary": "腳下的泥土表面，或某一區域"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-54e1",
+      "title": "員",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**인원 원** · 조직이나 집단에 속해 일하는 사람\n\n店員 점원 · 가게에서 일하는 사람\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=54E1) · [국립국어원 한국어기초사전 · 店員](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70870)",
+      "summary": "조직이나 집단에 속해 일하는 사람",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**인원 원** · 조직이나 집단에 속해 일하는 사람\n\n店員 점원 · 가게에서 일하는 사람\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=54E1) · [국립국어원 한국어기초사전 · 店員](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70870)",
+            "summary": "조직이나 집단에 속해 일하는 사람"
+          },
+          "en-US": {
+            "description": "**인원 원** · A member or worker in an organization\n\n店員 점원 · a person who works in a shop\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=54E1) · [National Institute of Korean Language · 店員](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70870)",
+            "summary": "A member or worker in an organization"
+          },
+          "ja": {
+            "description": "**인원 원** · 組織に所属して働く人\n\n店員 점원 · 店で働く人\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=54E1) · [国立国語院 韓国語基礎辞典 · 店員](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70870)",
+            "summary": "組織に所属して働く人"
+          },
+          "zh-TW": {
+            "description": "**인원 원** · 在組織或團體中任職的人\n\n店員 점원 · 在店鋪工作的人\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=54E1) · [國立國語院韓國語基礎辭典 · 店員](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70870)",
+            "summary": "在組織或團體中任職的人"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4fbf",
+      "title": "便",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**편할 편** · 생활이나 일을 하기에 쉽고 불편함이 적다\n\n便利 편리 · 쓰거나 이용하기에 쉽고 편함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4FBF) · [국립국어원 한국어기초사전 · 便利](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82024)",
+      "summary": "생활이나 일을 하기에 쉽고 불편함이 적다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**편할 편** · 생활이나 일을 하기에 쉽고 불편함이 적다\n\n便利 편리 · 쓰거나 이용하기에 쉽고 편함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4FBF) · [국립국어원 한국어기초사전 · 便利](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82024)",
+            "summary": "생활이나 일을 하기에 쉽고 불편함이 적다"
+          },
+          "en-US": {
+            "description": "**편할 편** · Easy to use or suitable for one's needs\n\n便利 편리 · convenience or ease of use\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4FBF) · [National Institute of Korean Language · 便利](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82024)",
+            "summary": "Easy to use or suitable for one's needs"
+          },
+          "ja": {
+            "description": "**편할 편** · 使いやすく、手間が少ない\n\n便利 편리 · 使いやすく手間がかからないこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4FBF) · [国立国語院 韓国語基礎辞典 · 便利](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82024)",
+            "summary": "使いやすく、手間が少ない"
+          },
+          "zh-TW": {
+            "description": "**편할 편** · 使用容易而且省事\n\n便利 편리 · 容易使用而且不費事\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4FBF) · [國立國語院韓國語基礎辭典 · 便利](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82024)",
+            "summary": "使用容易而且省事"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-96fb",
+      "title": "電",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**번개 전** · 번개 또는 기기에서 흐르는 에너지\n\n電話 전화 · 떨어진 상대와 장치를 통해 목소리로 대화함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=96FB) · [국립국어원 한국어기초사전 · 電話](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=20260)",
+      "summary": "번개 또는 기기에서 흐르는 에너지",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**번개 전** · 번개 또는 기기에서 흐르는 에너지\n\n電話 전화 · 떨어진 상대와 장치를 통해 목소리로 대화함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=96FB) · [국립국어원 한국어기초사전 · 電話](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=20260)",
+            "summary": "번개 또는 기기에서 흐르는 에너지"
+          },
+          "en-US": {
+            "description": "**번개 전** · Lightning or electricity that powers devices\n\n電話 전화 · speaking with someone at a distance by telephone\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=96FB) · [National Institute of Korean Language · 電話](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=20260)",
+            "summary": "Lightning or electricity that powers devices"
+          },
+          "ja": {
+            "description": "**번개 전** · 稲妻、または機器を働かせるエネルギー\n\n電話 전화 · 離れた相手と電話で話すこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=96FB) · [国立国語院 韓国語基礎辞典 · 電話](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=20260)",
+            "summary": "稲妻、または機器を働かせるエネルギー"
+          },
+          "zh-TW": {
+            "description": "**번개 전** · 雷雨時由雲層產生的強光，或可驅動裝置的能量\n\n電話 전화 · 透過電話與遠方的人通話\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=96FB) · [國立國語院韓國語基礎辭典 · 電話](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=20260)",
+            "summary": "雷雨時由雲層產生的強光，或可驅動裝置的能量"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e8b",
+      "title": "事",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**일 사** · 해야 할 일이나 일어난 사건\n\n事實 사실 · 실제로 있었던 일이나 참인 내용\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8B) · [국립국어원 한국어기초사전 · 事實](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71275)",
+      "summary": "해야 할 일이나 일어난 사건",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**일 사** · 해야 할 일이나 일어난 사건\n\n事實 사실 · 실제로 있었던 일이나 참인 내용\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8B) · [국립국어원 한국어기초사전 · 事實](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71275)",
+            "summary": "해야 할 일이나 일어난 사건"
+          },
+          "en-US": {
+            "description": "**일 사** · An affair, task, or occurrence\n\n事實 사실 · a fact, something that happened or is true\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8B) · [National Institute of Korean Language · 事實](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71275)",
+            "summary": "An affair, task, or occurrence"
+          },
+          "ja": {
+            "description": "**일 사** · するべき用件、または実際に起きたこと\n\n事實 사실 · 実際に起きたことや本当のこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8B) · [国立国語院 韓国語基礎辞典 · 事實](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71275)",
+            "summary": "するべき用件、または実際に起きたこと"
+          },
+          "zh-TW": {
+            "description": "**일 사** · 待辦的任務，或已發生的狀況\n\n事實 사실 · 實際發生或真實存在的事情\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E8B) · [國立國語院韓國語基礎辭典 · 事實](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71275)",
+            "summary": "待辦的任務，或已發生的狀況"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6599",
+      "title": "料",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**헤아릴 료** · 무엇을 만드는 데 드는 재료, 또는 값을 헤아림\n\n材料 재료 · 무엇을 만드는 데 쓰는 바탕이 되는 물질\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6599) · [국립국어원 한국어기초사전 · 材料](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71211)",
+      "summary": "무엇을 만드는 데 드는 재료, 또는 값을 헤아림",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**헤아릴 료** · 무엇을 만드는 데 드는 재료, 또는 값을 헤아림\n\n材料 재료 · 무엇을 만드는 데 쓰는 바탕이 되는 물질\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6599) · [국립국어원 한국어기초사전 · 材料](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71211)",
+            "summary": "무엇을 만드는 데 드는 재료, 또는 값을 헤아림"
+          },
+          "en-US": {
+            "description": "**헤아릴 료** · Material for making things, or estimating an amount\n\n材料 재료 · material used to make something\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6599) · [National Institute of Korean Language · 材料](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71211)",
+            "summary": "Material for making things, or estimating an amount"
+          },
+          "ja": {
+            "description": "**헤아릴 료** · ものを作るもとにする物や、金額を見積もること\n\n材料 재료 · ものを作るときにもとにする物\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6599) · [国立国語院 韓国語基礎辞典 · 材料](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71211)",
+            "summary": "ものを作るもとにする物や、金額を見積もること"
+          },
+          "zh-TW": {
+            "description": "**헤아릴 료** · 用來製作物品的原材，或估算費用\n\n材料 재료 · 製作物品時用作基礎的物質\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6599) · [國立國語院韓國語基礎辭典 · 材料](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71211)",
+            "summary": "用來製作物品的原材，或估算費用"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5916",
+      "title": "外",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**바깥 외** · 경계나 안쪽의 반대편\n\n外國 외국 · 자기 나라가 아닌 다른 나라\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5916) · [국립국어원 한국어기초사전 · 外國](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68121)",
+      "summary": "경계나 안쪽의 반대편",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**바깥 외** · 경계나 안쪽의 반대편\n\n外國 외국 · 자기 나라가 아닌 다른 나라\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5916) · [국립국어원 한국어기초사전 · 外國](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68121)",
+            "summary": "경계나 안쪽의 반대편"
+          },
+          "en-US": {
+            "description": "**바깥 외** · The side beyond a boundary, opposite the inside\n\n外國 외국 · a country other than one's own\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5916) · [National Institute of Korean Language · 外國](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68121)",
+            "summary": "The side beyond a boundary, opposite the inside"
+          },
+          "ja": {
+            "description": "**바깥 외** · 境界の向こう側、内側の反対\n\n外國 외국 · 自分の国とは別の国\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5916) · [国立国語院 韓国語基礎辞典 · 外國](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68121)",
+            "summary": "境界の向こう側、内側の反対"
+          },
+          "zh-TW": {
+            "description": "**바깥 외** · 越過邊界後、與內側相對的一側\n\n外國 외국 · 本國以外的國家\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5916) · [國立國語院韓國語基礎辭典 · 外國](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68121)",
+            "summary": "越過邊界後、與內側相對的一側"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-opposite",
+          "targetCardId": "han-5167"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-570b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-6c23",
+      "title": "氣",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**기운 기** · 숨이나 공기를 가리키거나 몸의 기운을 나타내다\n\n感氣 감기 · 기침이나 콧물 등이 나는 흔한 병\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C23) · [국립국어원 한국어기초사전 · 感氣](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28635)",
+      "summary": "숨이나 공기를 가리키거나 몸의 기운을 나타내다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**기운 기** · 숨이나 공기를 가리키거나 몸의 기운을 나타내다\n\n感氣 감기 · 기침이나 콧물 등이 나는 흔한 병\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C23) · [국립국어원 한국어기초사전 · 感氣](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28635)",
+            "summary": "숨이나 공기를 가리키거나 몸의 기운을 나타내다"
+          },
+          "en-US": {
+            "description": "**기운 기** · Air, breath, or the vitality of the body\n\n感氣 감기 · a common illness with symptoms such as cough or a runny nose\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C23) · [National Institute of Korean Language · 感氣](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28635)",
+            "summary": "Air, breath, or the vitality of the body"
+          },
+          "ja": {
+            "description": "**기운 기** · 息や空気、またはからだに宿る勢い\n\n感氣 감기 · せきや鼻水などが出る身近な病気\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C23) · [国立国語院 韓国語基礎辞典 · 感氣](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28635)",
+            "summary": "息や空気、またはからだに宿る勢い"
+          },
+          "zh-TW": {
+            "description": "**기운 기** · 呼吸時進出體內的流體，或身體的活力\n\n感氣 감기 · 常見、可能出現咳嗽和流鼻水等症狀的病\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C23) · [國立國語院韓國語基礎辭典 · 感氣](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28635)",
+            "summary": "呼吸時進出體內的流體，或身體的活力"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5167",
+      "title": "內",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**안 내** · 경계 안쪽이나 속\n\n內容 내용 · 글이나 이야기 속에 담긴 것\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5167) · [국립국어원 한국어기초사전 · 內容](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72573)",
+      "summary": "경계 안쪽이나 속",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**안 내** · 경계 안쪽이나 속\n\n內容 내용 · 글이나 이야기 속에 담긴 것\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5167) · [국립국어원 한국어기초사전 · 內容](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72573)",
+            "summary": "경계 안쪽이나 속"
+          },
+          "en-US": {
+            "description": "**안 내** · The interior or area within a boundary\n\n內容 내용 · what is contained in a text or story\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5167) · [National Institute of Korean Language · 內容](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72573)",
+            "summary": "The interior or area within a boundary"
+          },
+          "ja": {
+            "description": "**안 내** · 境界より内側にある部分\n\n內容 내용 · 文章や話に込められたこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5167) · [国立国語院 韓国語基礎辞典 · 內容](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72573)",
+            "summary": "境界より内側にある部分"
+          },
+          "zh-TW": {
+            "description": "**안 내** · 邊界以裡或物品的裡面\n\n內容 내용 · 文章或談話中包含的事項\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5167) · [國立國語院韓國語基礎辭典 · 內容](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72573)",
+            "summary": "邊界以裡或物品的裡面"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-opposite",
+          "targetCardId": "han-5916"
+        },
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-570b"
+        }
+      ]
+    },
+    {
+      "cardId": "han-756b",
+      "title": "畫",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**그림 화** · 그리다, 또는 그려진 이미지\n\n映畫 영화 · 움직이는 화면으로 보여 주는 이야기나 기록\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=756B) · [국립국어원 한국어기초사전 · 映畫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71624)",
+      "summary": "그리다, 또는 그려진 이미지",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**그림 화** · 그리다, 또는 그려진 이미지\n\n映畫 영화 · 움직이는 화면으로 보여 주는 이야기나 기록\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=756B) · [국립국어원 한국어기초사전 · 映畫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71624)",
+            "summary": "그리다, 또는 그려진 이미지"
+          },
+          "en-US": {
+            "description": "**그림 화** · To draw or a picture made by drawing\n\n映畫 영화 · a story or record presented through moving images\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=756B) · [National Institute of Korean Language · 映畫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71624)",
+            "summary": "To draw or a picture made by drawing"
+          },
+          "ja": {
+            "description": "**그림 화** · 描く、または描かれた絵\n\n映畫 영화 · 動く映像で見せる物語や記録\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=756B) · [国立国語院 韓国語基礎辞典 · 映畫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71624)",
+            "summary": "描く、または描かれた絵"
+          },
+          "zh-TW": {
+            "description": "**그림 화** · 描繪，或描繪成的圖像\n\n映畫 영화 · 用連續動態影像呈現的故事或紀錄\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=756B) · [國立國語院韓國語基礎辭典 · 映畫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71624)",
+            "summary": "描繪，或描繪成的圖像"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-771e",
+      "title": "眞",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**참 진** · 거짓이나 꾸밈이 없이 참되다\n\n寫眞 사진 · 카메라로 찍어 남긴 이미지\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=771E) · [국립국어원 한국어기초사전 · 寫眞](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28030)",
+      "summary": "거짓이나 꾸밈이 없이 참되다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**참 진** · 거짓이나 꾸밈이 없이 참되다\n\n寫眞 사진 · 카메라로 찍어 남긴 이미지\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=771E) · [국립국어원 한국어기초사전 · 寫眞](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28030)",
+            "summary": "거짓이나 꾸밈이 없이 참되다"
+          },
+          "en-US": {
+            "description": "**참 진** · Genuine or true, without falsehood\n\n寫眞 사진 · an image recorded with a camera\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=771E) · [National Institute of Korean Language · 寫眞](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28030)",
+            "summary": "Genuine or true, without falsehood"
+          },
+          "ja": {
+            "description": "**참 진** · 偽りのない本物の状態\n\n寫眞 사진 · カメラで撮って残した像\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=771E) · [国立国語院 韓国語基礎辞典 · 寫眞](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28030)",
+            "summary": "偽りのない本物の状態"
+          },
+          "zh-TW": {
+            "description": "**참 진** · 真實無偽\n\n寫眞 사진 · 用相機拍攝留下的影像\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=771E) · [國立國語院韓國語基礎辭典 · 寫眞](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28030)",
+            "summary": "真實無偽"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5beb",
+      "title": "寫",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**베낄 사** · 글자나 모양을 옮겨 적거나 베끼다\n\n筆寫 필사 · 손으로 글을 옮겨 적음\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BEB) · [국립국어원 한국어기초사전 · 筆寫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86157)",
+      "summary": "글자나 모양을 옮겨 적거나 베끼다",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**베낄 사** · 글자나 모양을 옮겨 적거나 베끼다\n\n筆寫 필사 · 손으로 글을 옮겨 적음\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BEB) · [국립국어원 한국어기초사전 · 筆寫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86157)",
+            "summary": "글자나 모양을 옮겨 적거나 베끼다"
+          },
+          "en-US": {
+            "description": "**베낄 사** · To copy words or reproduce a form\n\n筆寫 필사 · copying a text by hand\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BEB) · [National Institute of Korean Language · 筆寫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86157)",
+            "summary": "To copy words or reproduce a form"
+          },
+          "ja": {
+            "description": "**베낄 사** · 文字や形を別の所に移して記す\n\n筆寫 필사 · 文章を手で書き移すこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BEB) · [国立国語院 韓国語基礎辞典 · 筆寫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86157)",
+            "summary": "文字や形を別の所に移して記す"
+          },
+          "zh-TW": {
+            "description": "**베낄 사** · 把字或形狀照原樣抄錄下來\n\n筆寫 필사 · 用手把文字抄錄下來\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BEB) · [國立國語院韓國語基礎辭典 · 筆寫](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86157)",
+            "summary": "把字或形狀照原樣抄錄下來"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-65c5",
+      "title": "旅",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**나그네 려** · 살던 곳을 떠나 다른 곳으로 다님\n\n旅券 여권 · 외국에 다닐 때 국적과 신원을 증명하는 문서\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65C5) · [국립국어원 한국어기초사전 · 旅券](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70992)",
+      "summary": "살던 곳을 떠나 다른 곳으로 다님",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**나그네 려** · 살던 곳을 떠나 다른 곳으로 다님\n\n旅券 여권 · 외국에 다닐 때 국적과 신원을 증명하는 문서\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65C5) · [국립국어원 한국어기초사전 · 旅券](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70992)",
+            "summary": "살던 곳을 떠나 다른 곳으로 다님"
+          },
+          "en-US": {
+            "description": "**나그네 려** · Travelling away from one's home\n\n旅券 여권 · a passport that identifies a person and nationality abroad\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65C5) · [National Institute of Korean Language · 旅券](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70992)",
+            "summary": "Travelling away from one's home"
+          },
+          "ja": {
+            "description": "**나그네 려** · 住み慣れた所を離れて各地へ出かけること\n\n旅券 여권 · 海外で本人の身分や国籍を示す旅券\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65C5) · [国立国語院 韓国語基礎辞典 · 旅券](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70992)",
+            "summary": "住み慣れた所を離れて各地へ出かけること"
+          },
+          "zh-TW": {
+            "description": "**나그네 려** · 離開居住地，前往別處遊歷\n\n旅券 여권 · 在國外旅行時證明本人身分與國籍的護照\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=65C5) · [國立國語院韓國語基礎辭典 · 旅券](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70992)",
+            "summary": "離開居住地，前往別處遊歷"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5973",
+      "title": "女",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**계집 녀** · 여자, 또는 여성의 성별\n\n女性 여성 · 성인 여자\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5973) · [국립국어원 한국어기초사전 · 女性](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=67727)",
+      "summary": "여자, 또는 여성의 성별",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**계집 녀** · 여자, 또는 여성의 성별\n\n女性 여성 · 성인 여자\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5973) · [국립국어원 한국어기초사전 · 女性](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=67727)",
+            "summary": "여자, 또는 여성의 성별"
+          },
+          "en-US": {
+            "description": "**계집 녀** · A woman or the female sex\n\n女性 여성 · an adult woman\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5973) · [National Institute of Korean Language · 女性](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=67727)",
+            "summary": "A woman or the female sex"
+          },
+          "ja": {
+            "description": "**계집 녀** · おんなの人、またはその性別\n\n女性 여성 · 成人のおんな\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5973) · [国立国語院 韓国語基礎辞典 · 女性](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=67727)",
+            "summary": "おんなの人、またはその性別"
+          },
+          "zh-TW": {
+            "description": "**계집 녀** · 與男性相對的性別，或具有該性別的人\n\n女性 여성 · 成年女子\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5973) · [國立國語院韓國語基礎辭典 · 女性](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=67727)",
+            "summary": "與男性相對的性別，或具有該性別的人"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e2d",
+      "title": "中",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**가운데 중** · 양쪽이나 둘레에서 떨어진 가운데\n\n中央 중앙 · 가운데에 해당하는 부분\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E2D) · [국립국어원 한국어기초사전 · 中央](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26149)",
+      "summary": "양쪽이나 둘레에서 떨어진 가운데",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**가운데 중** · 양쪽이나 둘레에서 떨어진 가운데\n\n中央 중앙 · 가운데에 해당하는 부분\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E2D) · [국립국어원 한국어기초사전 · 中央](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26149)",
+            "summary": "양쪽이나 둘레에서 떨어진 가운데"
+          },
+          "en-US": {
+            "description": "**가운데 중** · The middle, away from either edge\n\n中央 중앙 · the central part\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E2D) · [National Institute of Korean Language · 中央](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26149)",
+            "summary": "The middle, away from either edge"
+          },
+          "ja": {
+            "description": "**가운데 중** · 左右や周りから離れた真んまんの部分\n\n中央 중앙 · まんなかの部分\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E2D) · [国立国語院 韓国語基礎辞典 · 中央](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26149)",
+            "summary": "左右や周りから離れた真んまんの部分"
+          },
+          "zh-TW": {
+            "description": "**가운데 중** · 離兩側及四周邊緣較遠的位置\n\n中央 중앙 · 位於中央的部分\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E2D) · [國立國語院韓國語基礎辭典 · 中央](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26149)",
+            "summary": "離兩側及四周邊緣較遠的位置"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,1218 @@
+{
+  "protocolVersion": 2,
+  "collectionId": "builtin-han-zh-cn-advanced",
+  "contentVersion": "han-regional-1",
+  "title": "중국 본토 한자 · 고급",
+  "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다.\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nCC-CEDICT contributors / MDBG · [CC-CEDICT 2026-12-09](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+  "localization": {
+    "sourceLocale": "ko",
+    "translations": {
+      "ko": {
+        "title": "중국 본토 한자 · 고급",
+        "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다.\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nCC-CEDICT contributors / MDBG · [CC-CEDICT 2026-12-09](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
+      },
+      "en-US": {
+        "title": "Mainland China Hanzi · Advanced",
+        "description": "Learn standard simplified characters and Mainland Mandarin readings through everyday words.\n\nSources and terms\n\nCharacters and examples were selected using the sources below. Explanations and translations were newly written.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nCC-CEDICT contributors / MDBG · [CC-CEDICT 2026-12-09](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
+      },
+      "ja": {
+        "title": "中国大陸の漢字 · 上級",
+        "description": "実際の語彙で簡体字と中国大陸の普通話の読みを学びます。\n\n資料と利用条件\n\n以下の資料で表記と読みを照合して収録字と用例を選び、意味と訳を新しく執筆しました。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nCC-CEDICT contributors / MDBG · [CC-CEDICT 2026-12-09](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
+      },
+      "zh-TW": {
+        "title": "中國大陸漢字 · 進階",
+        "description": "透過實際詞彙學習中國大陸的規範簡化字與普通話讀音。\n\n資料與使用條款\n\n以以下資料核對字形與讀音後選錄字詞，字義與譯文均另外撰寫。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\nCC-CEDICT contributors / MDBG · [CC-CEDICT 2026-12-09](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
+      }
+    }
+  },
+  "publishedAt": "2026-12-10T15:28:25+09:00",
+  "topics": [
+    "한자",
+    "문자·부수",
+    "중국어",
+    "고급"
+  ],
+  "viewMode": "both",
+  "assets": [],
+  "customRelations": [],
+  "cards": [
+    {
+      "cardId": "han-5ba1",
+      "title": "审",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**shěn** · 심사하고 살피다\n\n审核 shěnhé · 심사하고 확인하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BA1) · [CC-CEDICT·MDBG · 审核](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%AE%A1%E6%A0%B8)",
+      "summary": "기준에 맞는지 자세히 살펴 보고 적합 여부를 판단함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**shěn** · 심사하고 살피다\n\n审核 shěnhé · 심사하고 확인하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BA1) · [CC-CEDICT·MDBG · 审核](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%AE%A1%E6%A0%B8)",
+            "summary": "기준에 맞는지 자세히 살펴 보고 적합 여부를 판단함"
+          },
+          "en-US": {
+            "description": "**shěn** · to review or examine\n\n审核 shěnhé · to review and verify\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BA1) · [CC-CEDICT·MDBG · 审核](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%AE%A1%E6%A0%B8)",
+            "summary": "Checking something against a standard to decide whether it qualifies"
+          },
+          "ja": {
+            "description": "**shěn** · 審査する、詳しく調べる\n\n审核 shěnhé · 審査して確かめる\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BA1) · [CC-CEDICT·MDBG · 审核](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%AE%A1%E6%A0%B8)",
+            "summary": "基準を満たしているかを詳しく調べ、適否を判断すること"
+          },
+          "zh-TW": {
+            "description": "**shěn** · 審查、查驗\n\n审核 shěnhé · 審查並確認\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5BA1) · [CC-CEDICT·MDBG · 审核](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%AE%A1%E6%A0%B8)",
+            "summary": "詳細核對是否符合標準，據此判斷合格與否"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8bae",
+      "title": "议",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**yì** · 의논하다, 심의하다\n\n议案 yì'àn · 심의에 부치는 안\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BAE) · [CC-CEDICT·MDBG · 议案](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%AE%AE%E6%A1%88)",
+      "summary": "여러 사람이 의견을 주고받으며 안건을 다룸",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**yì** · 의논하다, 심의하다\n\n议案 yì'àn · 심의에 부치는 안\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BAE) · [CC-CEDICT·MDBG · 议案](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%AE%AE%E6%A1%88)",
+            "summary": "여러 사람이 의견을 주고받으며 안건을 다룸"
+          },
+          "en-US": {
+            "description": "**yì** · to deliberate\n\n议案 yì'àn · a proposal formally submitted for debate\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BAE) · [CC-CEDICT·MDBG · 议案](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%AE%AE%E6%A1%88)",
+            "summary": "Examining a proposal by exchanging views"
+          },
+          "ja": {
+            "description": "**yì** · 議論する、審議する\n\n议案 yì'àn · 審議に付す議案\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BAE) · [CC-CEDICT·MDBG · 议案](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%AE%AE%E6%A1%88)",
+            "summary": "複数の人が意見を交わしながら案件を検討すること"
+          },
+          "zh-TW": {
+            "description": "**yì** · 商議、審議\n\n议案 yì'àn · 交付審議的提案\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BAE) · [CC-CEDICT·MDBG · 议案](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%AE%AE%E6%A1%88)",
+            "summary": "眾人交換意見並就提案加以討論"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8bc1",
+      "title": "证",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**zhèng** · 증명하다, 증거\n\n证据 zhèngjù · 증거\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BC1) · [CC-CEDICT·MDBG · 证据](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%AF%81%E6%8D%AE)",
+      "summary": "사실인지 확인할 수 있도록 자료나 근거로 뒷받침함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**zhèng** · 증명하다, 증거\n\n证据 zhèngjù · 증거\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BC1) · [CC-CEDICT·MDBG · 证据](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%AF%81%E6%8D%AE)",
+            "summary": "사실인지 확인할 수 있도록 자료나 근거로 뒷받침함"
+          },
+          "en-US": {
+            "description": "**zhèng** · proof or verification\n\n证据 zhèngjù · evidence supporting a fact\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BC1) · [CC-CEDICT·MDBG · 证据](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%AF%81%E6%8D%AE)",
+            "summary": "Supporting a factual claim with material or grounds that can be checked"
+          },
+          "ja": {
+            "description": "**zhèng** · 証明、裏づけ\n\n证据 zhèngjù · 事実を裏づける証拠\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BC1) · [CC-CEDICT·MDBG · 证据](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%AF%81%E6%8D%AE)",
+            "summary": "事実かどうか確かめられるよう、資料や根拠で裏づけること"
+          },
+          "zh-TW": {
+            "description": "**zhèng** · 證明、查證\n\n证据 zhèngjù · 用來支持事實的證據\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BC1) · [CC-CEDICT·MDBG · 证据](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%AF%81%E6%8D%AE)",
+            "summary": "以可查驗的資料或理由支持某項主張"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-88c1",
+      "title": "裁",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**cái** · 사건을 판단하고 결정하다\n\n裁决 cáijué · 판단을 내려 결정하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=88C1) · [CC-CEDICT·MDBG · 裁决](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%A3%81%E5%86%B3)",
+      "summary": "법원이 사건을 살펴 법에 따라 판단함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**cái** · 사건을 판단하고 결정하다\n\n裁决 cáijué · 판단을 내려 결정하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=88C1) · [CC-CEDICT·MDBG · 裁决](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%A3%81%E5%86%B3)",
+            "summary": "법원이 사건을 살펴 법에 따라 판단함"
+          },
+          "en-US": {
+            "description": "**cái** · to decide a case\n\n裁决 cáijué · a formal ruling on a dispute\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=88C1) · [CC-CEDICT·MDBG · 裁决](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%A3%81%E5%86%B3)",
+            "summary": "A court examining a case and deciding it under law"
+          },
+          "ja": {
+            "description": "**cái** · 裁く、裁定する\n\n裁决 cáijué · 争いについて下された裁定\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=88C1) · [CC-CEDICT·MDBG · 裁决](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%A3%81%E5%86%B3)",
+            "summary": "司法機関が事件を審理し法律に従って判断すること"
+          },
+          "zh-TW": {
+            "description": "**cái** · 裁決、判定\n\n裁决 cáijué · 對爭議作出的正式判定\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=88C1) · [CC-CEDICT·MDBG · 裁决](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%A3%81%E5%86%B3)",
+            "summary": "法院審理案件並依法律作出判斷"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8fc1",
+      "title": "迁",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**qiān** · 다른 곳으로 옮기다\n\n迁移 qiānyí · 다른 곳으로 옮기다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8FC1) · [CC-CEDICT·MDBG · 迁移](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%BF%81%E7%A7%BB)",
+      "summary": "사람이나 시설이 생활하거나 자리 잡은 곳을 다른 곳으로 옮김",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**qiān** · 다른 곳으로 옮기다\n\n迁移 qiānyí · 다른 곳으로 옮기다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8FC1) · [CC-CEDICT·MDBG · 迁移](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%BF%81%E7%A7%BB)",
+            "summary": "사람이나 시설이 생활하거나 자리 잡은 곳을 다른 곳으로 옮김"
+          },
+          "en-US": {
+            "description": "**qiān** · to move from one place to another\n\n迁移 qiānyí · to relocate to another place\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8FC1) · [CC-CEDICT·MDBG · 迁移](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%BF%81%E7%A7%BB)",
+            "summary": "Relocating people or facilities to another place"
+          },
+          "ja": {
+            "description": "**qiān** · 別の場所へ移る\n\n迁移 qiānyí · 別の場所に移ること\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8FC1) · [CC-CEDICT·MDBG · 迁移](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%BF%81%E7%A7%BB)",
+            "summary": "住む場所や施設の所在地を別の場所へ移すこと"
+          },
+          "zh-TW": {
+            "description": "**qiān** · 遷移、移轉\n\n迁移 qiānyí · 移往另一個地方\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8FC1) · [CC-CEDICT·MDBG · 迁移](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%BF%81%E7%A7%BB)",
+            "summary": "將居所或設施移往別處"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6269",
+      "title": "扩",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**kuò** · 퍼지는 범위를 넓히다\n\n扩散 kuòsàn · 퍼지다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6269) · [CC-CEDICT·MDBG · 扩散](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%89%A9%E6%95%A3)",
+      "summary": "규모나 퍼지는 범위를 넓힘",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**kuò** · 퍼지는 범위를 넓히다\n\n扩散 kuòsàn · 퍼지다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6269) · [CC-CEDICT·MDBG · 扩散](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%89%A9%E6%95%A3)",
+            "summary": "규모나 퍼지는 범위를 넓힘"
+          },
+          "en-US": {
+            "description": "**kuò** · to extend or spread\n\n扩散 kuòsàn · to spread over a wider area\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6269) · [CC-CEDICT·MDBG · 扩散](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%89%A9%E6%95%A3)",
+            "summary": "Increasing the scale or area over which something spreads"
+          },
+          "ja": {
+            "description": "**kuò** · 広げる、広がる\n\n扩散 kuòsàn · さらに広い範囲に行き渡る\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6269) · [CC-CEDICT·MDBG · 扩散](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%89%A9%E6%95%A3)",
+            "summary": "規模や広がる範囲を大きくすること"
+          },
+          "zh-TW": {
+            "description": "**kuò** · 擴大、擴展\n\n扩散 kuòsàn · 向更廣的範圍傳開\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6269) · [CC-CEDICT·MDBG · 扩散](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%89%A9%E6%95%A3)",
+            "summary": "使規模或散布範圍變大"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-7f13",
+      "title": "缓",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**huǎn** · 느리게 하다, 누그러뜨리다\n\n缓解 huǎnjiě · 사태나 부담을 완화하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7F13) · [CC-CEDICT·MDBG · 缓解](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%BC%93%E8%A7%A3)",
+      "summary": "빠르거나 심한 정도를 줄여 한결 누그러뜨림",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**huǎn** · 느리게 하다, 누그러뜨리다\n\n缓解 huǎnjiě · 사태나 부담을 완화하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7F13) · [CC-CEDICT·MDBG · 缓解](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%BC%93%E8%A7%A3)",
+            "summary": "빠르거나 심한 정도를 줄여 한결 누그러뜨림"
+          },
+          "en-US": {
+            "description": "**huǎn** · to slow or ease\n\n缓解 huǎnjiě · to lessen pressure or bring relief\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7F13) · [CC-CEDICT·MDBG · 缓解](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%BC%93%E8%A7%A3)",
+            "summary": "Reducing speed or severity so conditions become less intense"
+          },
+          "ja": {
+            "description": "**huǎn** · 緩める、和らげる\n\n缓解 huǎnjiě · 負担などを和らげる\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7F13) · [CC-CEDICT·MDBG · 缓解](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%BC%93%E8%A7%A3)",
+            "summary": "速さや激しさを抑えて穏やかにすること"
+          },
+          "zh-TW": {
+            "description": "**huǎn** · 放慢、緩和\n\n缓解 huǎnjiě · 減輕壓力或困難\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7F13) · [CC-CEDICT·MDBG · 缓解](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%BC%93%E8%A7%A3)",
+            "summary": "降低速度或嚴重程度，使情況不再急迫"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-969c",
+      "title": "障",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**zhàng** · 가로막다, 방해하다\n\n障碍 zhàng'ài · 장애물, 방해\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=969C) · [CC-CEDICT·MDBG · 障碍](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E9%9A%9C%E7%A2%8D)",
+      "summary": "가는 길이나 일이 진행되는 것을 가로막음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**zhàng** · 가로막다, 방해하다\n\n障碍 zhàng'ài · 장애물, 방해\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=969C) · [CC-CEDICT·MDBG · 障碍](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E9%9A%9C%E7%A2%8D)",
+            "summary": "가는 길이나 일이 진행되는 것을 가로막음"
+          },
+          "en-US": {
+            "description": "**zhàng** · to obstruct or block\n\n障碍 zhàng'ài · an obstacle or obstruction\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=969C) · [CC-CEDICT·MDBG · 障碍](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E9%9A%9C%E7%A2%8D)",
+            "summary": "Blocking passage or keeping something from proceeding"
+          },
+          "ja": {
+            "description": "**zhàng** · 妨げる、遮る\n\n障碍 zhàng'ài · 進行を妨げる物や事柄\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=969C) · [CC-CEDICT·MDBG · 障碍](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E9%9A%9C%E7%A2%8D)",
+            "summary": "通行や物事の進行を妨げること"
+          },
+          "zh-TW": {
+            "description": "**zhàng** · 阻礙、阻擋\n\n障碍 zhàng'ài · 阻擋通行或妨礙事情進展的事物\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=969C) · [CC-CEDICT·MDBG · 障碍](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E9%9A%9C%E7%A2%8D)",
+            "summary": "阻擋通行或妨礙事情進行"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-7b79",
+      "title": "筹",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**chóu** · 앞으로 할 일을 미리 계획하거나 준비함\n\n筹划 chóuhuà · 계획하고 준비하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7B79) · [CC-CEDICT·MDBG · 筹划](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%AD%B9%E5%88%92)",
+      "summary": "앞으로 할 일을 미리 계획하거나 준비함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**chóu** · 앞으로 할 일을 미리 계획하거나 준비함\n\n筹划 chóuhuà · 계획하고 준비하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7B79) · [CC-CEDICT·MDBG · 筹划](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%AD%B9%E5%88%92)",
+            "summary": "앞으로 할 일을 미리 계획하거나 준비함"
+          },
+          "en-US": {
+            "description": "**chóu** · Planning or preparing a future undertaking in advance\n\n筹划 chóuhuà · to plan and prepare\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7B79) · [CC-CEDICT·MDBG · 筹划](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%AD%B9%E5%88%92)",
+            "summary": "Planning or preparing a future undertaking in advance"
+          },
+          "ja": {
+            "description": "**chóu** · これからすることを前もって計画し、準備すること\n\n筹划 chóuhuà · 計画を立てて準備する\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7B79) · [CC-CEDICT·MDBG · 筹划](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%AD%B9%E5%88%92)",
+            "summary": "これからすることを前もって計画し、準備すること"
+          },
+          "zh-TW": {
+            "description": "**chóu** · 預先規劃或準備將要從事的工作\n\n筹划 chóuhuà · 籌劃、預作準備\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7B79) · [CC-CEDICT·MDBG · 筹划](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%AD%B9%E5%88%92)",
+            "summary": "預先規劃或準備將要從事的工作"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8ff9",
+      "title": "迹",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**jì** · 사람이나 물건이 지나간 자리 또는 일이 남긴 자국\n\n痕迹 hénjì · 흔적, 남아 있는 자국\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8FF9) · [CC-CEDICT·MDBG · 痕迹](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%97%95%E8%BF%B9)",
+      "summary": "사람이나 물건이 지나간 자리 또는 일이 남긴 자국",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**jì** · 사람이나 물건이 지나간 자리 또는 일이 남긴 자국\n\n痕迹 hénjì · 흔적, 남아 있는 자국\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8FF9) · [CC-CEDICT·MDBG · 痕迹](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%97%95%E8%BF%B9)",
+            "summary": "사람이나 물건이 지나간 자리 또는 일이 남긴 자국"
+          },
+          "en-US": {
+            "description": "**jì** · A mark left by a passing person, object, or event\n\n痕迹 hénjì · a mark or trace that remains\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8FF9) · [CC-CEDICT·MDBG · 痕迹](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%97%95%E8%BF%B9)",
+            "summary": "A mark left by a passing person, object, or event"
+          },
+          "ja": {
+            "description": "**jì** · 人や物が通ったあと、または出来事が残した印\n\n痕迹 hénjì · あとに残った印\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8FF9) · [CC-CEDICT·MDBG · 痕迹](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%97%95%E8%BF%B9)",
+            "summary": "人や物が通ったあと、または出来事が残した印"
+          },
+          "zh-TW": {
+            "description": "**jì** · 人或物經過、事情發生後所留下的記號\n\n痕迹 hénjì · 痕跡\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8FF9) · [CC-CEDICT·MDBG · 痕迹](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%97%95%E8%BF%B9)",
+            "summary": "人或物經過、事情發生後所留下的記號"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6cc4",
+      "title": "泄",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**xiè** · 안에 있던 것이 새거나 비밀이 밖으로 알려짐\n\n泄露 xièlòu · 비밀이나 정보를 누설하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CC4) · [CC-CEDICT·MDBG · 泄露](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%B3%84%E9%9C%B2)",
+      "summary": "안에 있던 것이 새거나 비밀이 밖으로 알려짐",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**xiè** · 안에 있던 것이 새거나 비밀이 밖으로 알려짐\n\n泄露 xièlòu · 비밀이나 정보를 누설하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CC4) · [CC-CEDICT·MDBG · 泄露](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%B3%84%E9%9C%B2)",
+            "summary": "안에 있던 것이 새거나 비밀이 밖으로 알려짐"
+          },
+          "en-US": {
+            "description": "**xiè** · Something escaping, especially confidential information becoming known\n\n泄露 xièlòu · to leak or disclose information\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CC4) · [CC-CEDICT·MDBG · 泄露](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%B3%84%E9%9C%B2)",
+            "summary": "Something escaping, especially confidential information becoming known"
+          },
+          "ja": {
+            "description": "**xiè** · 中のものが漏れる、または秘密が外に知られること\n\n泄露 xièlòu · 秘密や情報を漏らす\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CC4) · [CC-CEDICT·MDBG · 泄露](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%B3%84%E9%9C%B2)",
+            "summary": "中のものが漏れる、または秘密が外に知られること"
+          },
+          "zh-TW": {
+            "description": "**xiè** · 裡面的東西漏出，或祕密傳到外面\n\n泄露 xièlòu · 洩露消息或祕密\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CC4) · [CC-CEDICT·MDBG · 泄露](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%B3%84%E9%9C%B2)",
+            "summary": "裡面的東西漏出，或祕密傳到外面"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5938",
+      "title": "夸",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**kuā** · 다른 사람을 칭찬하거나 좋은 점을 크게 말함\n\n夸奖 kuājiǎng · 칭찬하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5938) · [CC-CEDICT·MDBG · 夸奖](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A4%B8%E5%A5%96)",
+      "summary": "다른 사람을 칭찬하거나 좋은 점을 크게 말함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**kuā** · 다른 사람을 칭찬하거나 좋은 점을 크게 말함\n\n夸奖 kuājiǎng · 칭찬하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5938) · [CC-CEDICT·MDBG · 夸奖](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A4%B8%E5%A5%96)",
+            "summary": "다른 사람을 칭찬하거나 좋은 점을 크게 말함"
+          },
+          "en-US": {
+            "description": "**kuā** · Praising someone or speaking highly of their good qualities\n\n夸奖 kuājiǎng · to praise someone\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5938) · [CC-CEDICT·MDBG · 夸奖](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A4%B8%E5%A5%96)",
+            "summary": "Praising someone or speaking highly of their good qualities"
+          },
+          "ja": {
+            "description": "**kuā** · 人のよいところをほめること、または大きく言い立てること\n\n夸奖 kuājiǎng · 相手をほめる\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5938) · [CC-CEDICT·MDBG · 夸奖](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A4%B8%E5%A5%96)",
+            "summary": "人のよいところをほめること、または大きく言い立てること"
+          },
+          "zh-TW": {
+            "description": "**kuā** · 讚美對方，或把優點說得很突出\n\n夸奖 kuājiǎng · 稱讚別人\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5938) · [CC-CEDICT·MDBG · 夸奖](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A4%B8%E5%A5%96)",
+            "summary": "讚美對方，或把優點說得很突出"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e1d",
+      "title": "丝",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**sī** · 누에고치에서 뽑는 실 또는 그처럼 가는 것\n\n丝绸 sīchóu · 비단, 명주실로 짠 천\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E1D) · [CC-CEDICT·MDBG · 丝绸](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%B8%9D%E7%BB%B8)",
+      "summary": "누에고치에서 뽑는 실 또는 그처럼 가는 것",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**sī** · 누에고치에서 뽑는 실 또는 그처럼 가는 것\n\n丝绸 sīchóu · 비단, 명주실로 짠 천\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E1D) · [CC-CEDICT·MDBG · 丝绸](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%B8%9D%E7%BB%B8)",
+            "summary": "누에고치에서 뽑는 실 또는 그처럼 가는 것"
+          },
+          "en-US": {
+            "description": "**sī** · Silk thread from a cocoon or something as fine as it\n\n丝绸 sīchóu · silk fabric woven from silk thread\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E1D) · [CC-CEDICT·MDBG · 丝绸](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%B8%9D%E7%BB%B8)",
+            "summary": "Silk thread from a cocoon or something as fine as it"
+          },
+          "ja": {
+            "description": "**sī** · 繭から取る糸、またはそれほど細い物\n\n丝绸 sīchóu · 絹糸で織った布\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E1D) · [CC-CEDICT·MDBG · 丝绸](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%B8%9D%E7%BB%B8)",
+            "summary": "繭から取る糸、またはそれほど細い物"
+          },
+          "zh-TW": {
+            "description": "**sī** · 從蠶繭抽出的細線，或像它一樣纖細的東西\n\n丝绸 sīchóu · 絲綢、以蠶絲織成的布\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E1D) · [CC-CEDICT·MDBG · 丝绸](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%B8%9D%E7%BB%B8)",
+            "summary": "從蠶繭抽出的細線，或像它一樣纖細的東西"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-517c",
+      "title": "兼",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**jiān** · 둘 이상의 일이나 역할을 동시에 맡음\n\n兼任 jiānrèn · 겸임하다, 두 직책을 동시에 맡다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=517C) · [CC-CEDICT·MDBG · 兼任](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%85%BC%E4%BB%BB)",
+      "summary": "둘 이상의 일이나 역할을 동시에 맡음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**jiān** · 둘 이상의 일이나 역할을 동시에 맡음\n\n兼任 jiānrèn · 겸임하다, 두 직책을 동시에 맡다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=517C) · [CC-CEDICT·MDBG · 兼任](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%85%BC%E4%BB%BB)",
+            "summary": "둘 이상의 일이나 역할을 동시에 맡음"
+          },
+          "en-US": {
+            "description": "**jiān** · Holding two or more roles at the same time\n\n兼任 jiānrèn · to hold a second post concurrently\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=517C) · [CC-CEDICT·MDBG · 兼任](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%85%BC%E4%BB%BB)",
+            "summary": "Holding two or more roles at the same time"
+          },
+          "ja": {
+            "description": "**jiān** · 二つ以上の仕事や役割を同時に担うこと\n\n兼任 jiānrèn · 二つの役職を同時に担う\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=517C) · [CC-CEDICT·MDBG · 兼任](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%85%BC%E4%BB%BB)",
+            "summary": "二つ以上の仕事や役割を同時に担うこと"
+          },
+          "zh-TW": {
+            "description": "**jiān** · 同時負責兩項以上的工作或職務\n\n兼任 jiānrèn · 同時擔任另一項職務\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=517C) · [CC-CEDICT·MDBG · 兼任](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%85%BC%E4%BB%BB)",
+            "summary": "同時負責兩項以上的工作或職務"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-59a5",
+      "title": "妥",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**tuǒ** · 사정에 알맞고 탈이 없도록 안정됨\n\n妥善 tuǒshàn · 적절하다, 처리 방식에 무리가 없다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=59A5) · [CC-CEDICT·MDBG · 妥善](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A6%A5%E5%96%84)",
+      "summary": "사정에 알맞고 탈이 없도록 안정됨",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**tuǒ** · 사정에 알맞고 탈이 없도록 안정됨\n\n妥善 tuǒshàn · 적절하다, 처리 방식에 무리가 없다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=59A5) · [CC-CEDICT·MDBG · 妥善](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A6%A5%E5%96%84)",
+            "summary": "사정에 알맞고 탈이 없도록 안정됨"
+          },
+          "en-US": {
+            "description": "**tuǒ** · Being appropriate to the circumstances and well arranged\n\n妥善 tuǒshàn · proper or appropriate to the circumstances\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=59A5) · [CC-CEDICT·MDBG · 妥善](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A6%A5%E5%96%84)",
+            "summary": "Being appropriate to the circumstances and well arranged"
+          },
+          "ja": {
+            "description": "**tuǒ** · 事情に合い、問題がないよう落ち着いていること\n\n妥善 tuǒshàn · 事情に合っていて無理がない\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=59A5) · [CC-CEDICT·MDBG · 妥善](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A6%A5%E5%96%84)",
+            "summary": "事情に合い、問題がないよう落ち着いていること"
+          },
+          "zh-TW": {
+            "description": "**tuǒ** · 符合情況，而且安排周全無虞\n\n妥善 tuǒshàn · 妥當、得宜\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=59A5) · [CC-CEDICT·MDBG · 妥善](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A6%A5%E5%96%84)",
+            "summary": "符合情況，而且安排周全無虞"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5fcc",
+      "title": "忌",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**jì** · 해나 금기 때문에 어떤 행동이나 대상을 피함\n\n忌口 jìkǒu · 특정 음식을 먹지 않다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5FCC) · [CC-CEDICT·MDBG · 忌口](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%BF%8C%E5%8F%A3)",
+      "summary": "해나 금기 때문에 어떤 행동이나 대상을 피함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**jì** · 해나 금기 때문에 어떤 행동이나 대상을 피함\n\n忌口 jìkǒu · 특정 음식을 먹지 않다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5FCC) · [CC-CEDICT·MDBG · 忌口](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%BF%8C%E5%8F%A3)",
+            "summary": "해나 금기 때문에 어떤 행동이나 대상을 피함"
+          },
+          "en-US": {
+            "description": "**jì** · Avoiding an action or thing because of harm or taboo\n\n忌口 jìkǒu · to abstain from certain foods\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5FCC) · [CC-CEDICT·MDBG · 忌口](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%BF%8C%E5%8F%A3)",
+            "summary": "Avoiding an action or thing because of harm or taboo"
+          },
+          "ja": {
+            "description": "**jì** · 害がある、またはしてはいけないために避けること\n\n忌口 jìkǒu · 特定の食べ物を控える\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5FCC) · [CC-CEDICT·MDBG · 忌口](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%BF%8C%E5%8F%A3)",
+            "summary": "害がある、またはしてはいけないために避けること"
+          },
+          "zh-TW": {
+            "description": "**jì** · 因可能有害或有禁約而避開某事或某物\n\n忌口 jìkǒu · 戒吃或避免吃某些食物\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5FCC) · [CC-CEDICT·MDBG · 忌口](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%BF%8C%E5%8F%A3)",
+            "summary": "因可能有害或有禁約而避開某事或某物"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-60d1",
+      "title": "惑",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**huò** · 사정이 분명하지 않아 판단이 흔들리거나 혼란스러움\n\n困惑 kùnhuò · 어찌할지 몰라 당혹스럽다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=60D1) · [CC-CEDICT·MDBG · 困惑](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%9B%B0%E6%83%91)",
+      "summary": "사정이 분명하지 않아 판단이 흔들리거나 혼란스러움",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**huò** · 사정이 분명하지 않아 판단이 흔들리거나 혼란스러움\n\n困惑 kùnhuò · 어찌할지 몰라 당혹스럽다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=60D1) · [CC-CEDICT·MDBG · 困惑](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%9B%B0%E6%83%91)",
+            "summary": "사정이 분명하지 않아 판단이 흔들리거나 혼란스러움"
+          },
+          "en-US": {
+            "description": "**huò** · Feeling uncertain or confused when a situation is unclear\n\n困惑 kùnhuò · to feel bewildered or at a loss\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=60D1) · [CC-CEDICT·MDBG · 困惑](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%9B%B0%E6%83%91)",
+            "summary": "Feeling uncertain or confused when a situation is unclear"
+          },
+          "ja": {
+            "description": "**huò** · 事情がはっきりせず判断に迷うこと\n\n困惑 kùnhuò · どうしてよいか分からず戸惑う\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=60D1) · [CC-CEDICT·MDBG · 困惑](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%9B%B0%E6%83%91)",
+            "summary": "事情がはっきりせず判断に迷うこと"
+          },
+          "zh-TW": {
+            "description": "**huò** · 狀況不清楚而難以判斷、感到迷惘\n\n困惑 kùnhuò · 不知道怎麼辦而感到困惑\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=60D1) · [CC-CEDICT·MDBG · 困惑](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%9B%B0%E6%83%91)",
+            "summary": "狀況不清楚而難以判斷、感到迷惘"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6291",
+      "title": "抑",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**yì** · 힘이나 작용이 커지지 않도록 누름\n\n抑制 yìzhì · 억제하다, 커지지 않게 누르다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6291) · [CC-CEDICT·MDBG · 抑制](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%8A%91%E5%88%B6)",
+      "summary": "힘이나 작용이 커지지 않도록 누름",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**yì** · 힘이나 작용이 커지지 않도록 누름\n\n抑制 yìzhì · 억제하다, 커지지 않게 누르다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6291) · [CC-CEDICT·MDBG · 抑制](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%8A%91%E5%88%B6)",
+            "summary": "힘이나 작용이 커지지 않도록 누름"
+          },
+          "en-US": {
+            "description": "**yì** · Holding back or limiting a force or effect\n\n抑制 yìzhì · to inhibit or hold something back\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6291) · [CC-CEDICT·MDBG · 抑制](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%8A%91%E5%88%B6)",
+            "summary": "Holding back or limiting a force or effect"
+          },
+          "ja": {
+            "description": "**yì** · 力やはたらきが強くならないように押さえること\n\n抑制 yìzhì · 勢いが強まらないように押さえる\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6291) · [CC-CEDICT·MDBG · 抑制](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%8A%91%E5%88%B6)",
+            "summary": "力やはたらきが強くならないように押さえること"
+          },
+          "zh-TW": {
+            "description": "**yì** · 阻止力量或作用繼續增強\n\n抑制 yìzhì · 抑制、阻止繼續增強\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6291) · [CC-CEDICT·MDBG · 抑制](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%8A%91%E5%88%B6)",
+            "summary": "阻止力量或作用繼續增強"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-629a",
+      "title": "抚",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**fǔ** · 부드럽게 어루만지거나 보살핌\n\n抚养 fǔyǎng · 돌보고 길러 주다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=629A) · [CC-CEDICT·MDBG · 抚养](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%8A%9A%E5%85%BB)",
+      "summary": "부드럽게 어루만지거나 보살핌",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**fǔ** · 부드럽게 어루만지거나 보살핌\n\n抚养 fǔyǎng · 돌보고 길러 주다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=629A) · [CC-CEDICT·MDBG · 抚养](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%8A%9A%E5%85%BB)",
+            "summary": "부드럽게 어루만지거나 보살핌"
+          },
+          "en-US": {
+            "description": "**fǔ** · Stroking gently or caring for someone\n\n抚养 fǔyǎng · to bring up and care for someone\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=629A) · [CC-CEDICT·MDBG · 抚养](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%8A%9A%E5%85%BB)",
+            "summary": "Stroking gently or caring for someone"
+          },
+          "ja": {
+            "description": "**fǔ** · やさしくなでたり世話をしたりすること\n\n抚养 fǔyǎng · 世話をして育てる\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=629A) · [CC-CEDICT·MDBG · 抚养](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%8A%9A%E5%85%BB)",
+            "summary": "やさしくなでたり世話をしたりすること"
+          },
+          "zh-TW": {
+            "description": "**fǔ** · 輕柔地撫摸或照料他人\n\n抚养 fǔyǎng · 撫養、照顧並養育\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=629A) · [CC-CEDICT·MDBG · 抚养](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%8A%9A%E5%85%BB)",
+            "summary": "輕柔地撫摸或照料他人"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6643",
+      "title": "晃",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**huàng** · 한 위치에 고정되지 않고 좌우나 앞뒤로 흔들림\n\n摇晃 yáohuàng · 흔들리다, 흔들다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6643) · [CC-CEDICT·MDBG · 摇晃](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%91%87%E6%99%83)",
+      "summary": "한 위치에 고정되지 않고 좌우나 앞뒤로 흔들림",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**huàng** · 한 위치에 고정되지 않고 좌우나 앞뒤로 흔들림\n\n摇晃 yáohuàng · 흔들리다, 흔들다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6643) · [CC-CEDICT·MDBG · 摇晃](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%91%87%E6%99%83)",
+            "summary": "한 위치에 고정되지 않고 좌우나 앞뒤로 흔들림"
+          },
+          "en-US": {
+            "description": "**huàng** · Swaying from side to side or back and forth\n\n摇晃 yáohuàng · to sway or shake\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6643) · [CC-CEDICT·MDBG · 摇晃](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%91%87%E6%99%83)",
+            "summary": "Swaying from side to side or back and forth"
+          },
+          "ja": {
+            "description": "**huàng** · 一か所にとどまらず左右や前後に揺れること\n\n摇晃 yáohuàng · 揺れ動く\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6643) · [CC-CEDICT·MDBG · 摇晃](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%91%87%E6%99%83)",
+            "summary": "一か所にとどまらず左右や前後に揺れること"
+          },
+          "zh-TW": {
+            "description": "**huàng** · 位置不固定，往左右或前後擺動\n\n摇晃 yáohuàng · 搖晃\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6643) · [CC-CEDICT·MDBG · 摇晃](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%91%87%E6%99%83)",
+            "summary": "位置不固定，往左右或前後擺動"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6734",
+      "title": "朴",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**pǔ** · 꾸밈이 없고 간소함\n\n朴素 pǔsù · 검소하고 수수하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6734) · [CC-CEDICT·MDBG · 朴素](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%9C%B4%E7%B4%A0)",
+      "summary": "꾸밈이 없고 간소함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**pǔ** · 꾸밈이 없고 간소함\n\n朴素 pǔsù · 검소하고 수수하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6734) · [CC-CEDICT·MDBG · 朴素](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%9C%B4%E7%B4%A0)",
+            "summary": "꾸밈이 없고 간소함"
+          },
+          "en-US": {
+            "description": "**pǔ** · Being simple and unadorned\n\n朴素 pǔsù · to be plain and unadorned\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6734) · [CC-CEDICT·MDBG · 朴素](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%9C%B4%E7%B4%A0)",
+            "summary": "Being simple and unadorned"
+          },
+          "ja": {
+            "description": "**pǔ** · 飾りがなく簡素であること\n\n朴素 pǔsù · 飾り気がなく質素である\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6734) · [CC-CEDICT·MDBG · 朴素](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%9C%B4%E7%B4%A0)",
+            "summary": "飾りがなく簡素であること"
+          },
+          "zh-TW": {
+            "description": "**pǔ** · 簡單而沒有多餘的裝飾\n\n朴素 pǔsù · 樸素、不講究裝飾\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6734) · [CC-CEDICT·MDBG · 朴素](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%9C%B4%E7%B4%A0)",
+            "summary": "簡單而沒有多餘的裝飾"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-75b2",
+      "title": "疲",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**pí** · 기운이 떨어지고 몸이나 마음이 지침\n\n疲劳 píláo · 피로, 지쳐 힘이 빠짐\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=75B2) · [CC-CEDICT·MDBG · 疲劳](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%96%B2%E5%8A%B3)",
+      "summary": "기운이 떨어지고 몸이나 마음이 지침",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**pí** · 기운이 떨어지고 몸이나 마음이 지침\n\n疲劳 píláo · 피로, 지쳐 힘이 빠짐\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=75B2) · [CC-CEDICT·MDBG · 疲劳](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%96%B2%E5%8A%B3)",
+            "summary": "기운이 떨어지고 몸이나 마음이 지침"
+          },
+          "en-US": {
+            "description": "**pí** · Feeling worn out or losing energy\n\n疲劳 píláo · fatigue or weariness\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=75B2) · [CC-CEDICT·MDBG · 疲劳](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%96%B2%E5%8A%B3)",
+            "summary": "Feeling worn out or losing energy"
+          },
+          "ja": {
+            "description": "**pí** · 活力が落ち、体や心がくたびれること\n\n疲劳 píláo · くたびれて力が出なくなること\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=75B2) · [CC-CEDICT·MDBG · 疲劳](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%96%B2%E5%8A%B3)",
+            "summary": "活力が落ち、体や心がくたびれること"
+          },
+          "zh-TW": {
+            "description": "**pí** · 體力減退，身心感到倦怠\n\n疲劳 píláo · 疲勞、感到倦怠\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=75B2) · [CC-CEDICT·MDBG · 疲劳](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%96%B2%E5%8A%B3)",
+            "summary": "體力減退，身心感到倦怠"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-7891",
+      "title": "碑",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**bēi** · 글씨를 새겨 세워 놓은 돌\n\n墓碑 mùbēi · 묘비, 무덤에 세운 돌\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7891) · [CC-CEDICT·MDBG · 墓碑](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A2%93%E7%A2%91)",
+      "summary": "글씨를 새겨 세워 놓은 돌",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**bēi** · 글씨를 새겨 세워 놓은 돌\n\n墓碑 mùbēi · 묘비, 무덤에 세운 돌\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7891) · [CC-CEDICT·MDBG · 墓碑](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A2%93%E7%A2%91)",
+            "summary": "글씨를 새겨 세워 놓은 돌"
+          },
+          "en-US": {
+            "description": "**bēi** · A standing stone inscribed with text\n\n墓碑 mùbēi · a gravestone erected at a grave\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7891) · [CC-CEDICT·MDBG · 墓碑](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A2%93%E7%A2%91)",
+            "summary": "A standing stone inscribed with text"
+          },
+          "ja": {
+            "description": "**bēi** · 文字を刻んで立てた石\n\n墓碑 mùbēi · 墓に立てた石\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7891) · [CC-CEDICT·MDBG · 墓碑](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A2%93%E7%A2%91)",
+            "summary": "文字を刻んで立てた石"
+          },
+          "zh-TW": {
+            "description": "**bēi** · 刻有文字、直立安放的石塊\n\n墓碑 mùbēi · 墓碑\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7891) · [CC-CEDICT·MDBG · 墓碑](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A2%93%E7%A2%91)",
+            "summary": "刻有文字、直立安放的石塊"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-80ce",
+      "title": "胎",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**tāi** · 어미의 몸 안에서 자라 아직 태어나지 않은 생명\n\n胎儿 tāi'ér · 태아, 어머니의 몸 안에서 자라는 아기\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=80CE) · [CC-CEDICT·MDBG · 胎儿](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%83%8E%E5%84%BF)",
+      "summary": "어미의 몸 안에서 자라 아직 태어나지 않은 생명",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**tāi** · 어미의 몸 안에서 자라 아직 태어나지 않은 생명\n\n胎儿 tāi'ér · 태아, 어머니의 몸 안에서 자라는 아기\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=80CE) · [CC-CEDICT·MDBG · 胎儿](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%83%8E%E5%84%BF)",
+            "summary": "어미의 몸 안에서 자라 아직 태어나지 않은 생명"
+          },
+          "en-US": {
+            "description": "**tāi** · An unborn life growing inside its mother\n\n胎儿 tāi'ér · a fetus developing inside its mother\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=80CE) · [CC-CEDICT·MDBG · 胎儿](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%83%8E%E5%84%BF)",
+            "summary": "An unborn life growing inside its mother"
+          },
+          "ja": {
+            "description": "**tāi** · 母親の体内で育つ、まだ生まれていない命\n\n胎儿 tāi'ér · 母親の体内で育つ赤ん坊\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=80CE) · [CC-CEDICT·MDBG · 胎儿](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%83%8E%E5%84%BF)",
+            "summary": "母親の体内で育つ、まだ生まれていない命"
+          },
+          "zh-TW": {
+            "description": "**tāi** · 在母體內成長、還未出生的生命\n\n胎儿 tāi'ér · 胎兒\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=80CE) · [CC-CEDICT·MDBG · 胎儿](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%83%8E%E5%84%BF)",
+            "summary": "在母體內成長、還未出生的生命"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8109",
+      "title": "脉",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**mài** · 피가 흐르는 길이나 피의 흐름에서 느껴지는 박동\n\n脉搏 màibó · 맥박, 혈관에서 느껴지는 규칙적 박동\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8109) · [CC-CEDICT·MDBG · 脉搏](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%84%89%E6%90%8F)",
+      "summary": "피가 흐르는 길이나 피의 흐름에서 느껴지는 박동",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**mài** · 피가 흐르는 길이나 피의 흐름에서 느껴지는 박동\n\n脉搏 màibó · 맥박, 혈관에서 느껴지는 규칙적 박동\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8109) · [CC-CEDICT·MDBG · 脉搏](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%84%89%E6%90%8F)",
+            "summary": "피가 흐르는 길이나 피의 흐름에서 느껴지는 박동"
+          },
+          "en-US": {
+            "description": "**mài** · A blood vessel or the pulsation felt as blood moves\n\n脉搏 màibó · the pulse felt in a blood vessel\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8109) · [CC-CEDICT·MDBG · 脉搏](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%84%89%E6%90%8F)",
+            "summary": "A blood vessel or the pulsation felt as blood moves"
+          },
+          "ja": {
+            "description": "**mài** · 血が流れる管、または血流に伴って感じる鼓動\n\n脉搏 màibó · 血管に触れて感じる規則的な鼓動\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8109) · [CC-CEDICT·MDBG · 脉搏](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%84%89%E6%90%8F)",
+            "summary": "血が流れる管、または血流に伴って感じる鼓動"
+          },
+          "zh-TW": {
+            "description": "**mài** · 血液流通的管道，或因血液流動而感到的跳動\n\n脉搏 màibó · 脈搏\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8109) · [CC-CEDICT·MDBG · 脉搏](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%84%89%E6%90%8F)",
+            "summary": "血液流通的管道，或因血液流動而感到的跳動"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-82d7",
+      "title": "苗",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**miáo** · 씨에서 막 나와 자라는 어린 식물\n\n禾苗 hémiáo · 벼나 곡식의 어린 모종\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=82D7) · [CC-CEDICT·MDBG · 禾苗](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%A6%BE%E8%8B%97)",
+      "summary": "씨에서 막 나와 자라는 어린 식물",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**miáo** · 씨에서 막 나와 자라는 어린 식물\n\n禾苗 hémiáo · 벼나 곡식의 어린 모종\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=82D7) · [CC-CEDICT·MDBG · 禾苗](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%A6%BE%E8%8B%97)",
+            "summary": "씨에서 막 나와 자라는 어린 식물"
+          },
+          "en-US": {
+            "description": "**miáo** · A young plant that has sprouted from a seed\n\n禾苗 hémiáo · a young seedling of a rice or grain crop\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=82D7) · [CC-CEDICT·MDBG · 禾苗](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%A6%BE%E8%8B%97)",
+            "summary": "A young plant that has sprouted from a seed"
+          },
+          "ja": {
+            "description": "**miáo** · 種から芽を出したばかりの若い植物\n\n禾苗 hémiáo · 稲や穀物の若い芽\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=82D7) · [CC-CEDICT·MDBG · 禾苗](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%A6%BE%E8%8B%97)",
+            "summary": "種から芽を出したばかりの若い植物"
+          },
+          "zh-TW": {
+            "description": "**miáo** · 種子發芽後長成的幼小植物\n\n禾苗 hémiáo · 稻子或其他穀類的幼苗\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=82D7) · [CC-CEDICT·MDBG · 禾苗](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%A6%BE%E8%8B%97)",
+            "summary": "種子發芽後長成的幼小植物"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8361",
+      "title": "荡",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**dàng** · 물결처럼 흔들리며 퍼져 나감\n\n荡漾 dàngyàng · 물결이 일어 잔잔히 퍼지다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8361) · [CC-CEDICT·MDBG · 荡漾](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%8D%A1%E6%BC%BE)",
+      "summary": "물결처럼 흔들리며 퍼져 나감",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**dàng** · 물결처럼 흔들리며 퍼져 나감\n\n荡漾 dàngyàng · 물결이 일어 잔잔히 퍼지다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8361) · [CC-CEDICT·MDBG · 荡漾](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%8D%A1%E6%BC%BE)",
+            "summary": "물결처럼 흔들리며 퍼져 나감"
+          },
+          "en-US": {
+            "description": "**dàng** · Swaying and spreading in waves\n\n荡漾 dàngyàng · to ripple across the surface of water\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8361) · [CC-CEDICT·MDBG · 荡漾](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%8D%A1%E6%BC%BE)",
+            "summary": "Swaying and spreading in waves"
+          },
+          "ja": {
+            "description": "**dàng** · 波のように揺れながら広がること\n\n荡漾 dàngyàng · 小さな波が立ち、水面に広がる\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8361) · [CC-CEDICT·MDBG · 荡漾](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%8D%A1%E6%BC%BE)",
+            "summary": "波のように揺れながら広がること"
+          },
+          "zh-TW": {
+            "description": "**dàng** · 像波紋一樣起伏並向外擴散\n\n荡漾 dàngyàng · 水面泛起波紋並往外散開\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8361) · [CC-CEDICT·MDBG · 荡漾](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%8D%A1%E6%BC%BE)",
+            "summary": "像波紋一樣起伏並向外擴散"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-83ab",
+      "title": "莫",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**mò** · 문어에서 없거나 금지함을 나타내고 추측을 돌려 묻는 표현에 쓰임\n\n莫非 mòfēi · 설마, 혹시 그런가\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=83AB) · [CC-CEDICT·MDBG · 莫非](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%8E%AB%E9%9D%9E)",
+      "summary": "문어에서 없거나 금지함을 나타내고 추측을 돌려 묻는 표현에 쓰임",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**mò** · 문어에서 없거나 금지함을 나타내고 추측을 돌려 묻는 표현에 쓰임\n\n莫非 mòfēi · 설마, 혹시 그런가\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=83AB) · [CC-CEDICT·MDBG · 莫非](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%8E%AB%E9%9D%9E)",
+            "summary": "문어에서 없거나 금지함을 나타내고 추측을 돌려 묻는 표현에 쓰임"
+          },
+          "en-US": {
+            "description": "**mò** · A literary negative used in expressions asking if something might be true\n\n莫非 mòfēi · could it possibly be that\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=83AB) · [CC-CEDICT·MDBG · 莫非](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%8E%AB%E9%9D%9E)",
+            "summary": "A literary negative used in expressions asking if something might be true"
+          },
+          "ja": {
+            "description": "**mò** · 文語で無いことや禁止を表し、推測の問いにも使う字\n\n莫非 mòfēi · もしかしてそうなのか\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=83AB) · [CC-CEDICT·MDBG · 莫非](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%8E%AB%E9%9D%9E)",
+            "summary": "文語で無いことや禁止を表し、推測の問いにも使う字"
+          },
+          "zh-TW": {
+            "description": "**mò** · 文言中表示沒有或禁止，也用於委婉詢問某種猜測\n\n莫非 mòfēi · 難道、會不會是這樣\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=83AB) · [CC-CEDICT·MDBG · 莫非](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%8E%AB%E9%9D%9E)",
+            "summary": "文言中表示沒有或禁止，也用於委婉詢問某種猜測"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-871c",
+      "title": "蜜",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**mì** · 벌이 모아 만드는 단 물질 또는 아주 단 맛\n\n蜂蜜 fēngmì · 벌꿀\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=871C) · [CC-CEDICT·MDBG · 蜂蜜](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%9C%82%E8%9C%9C)",
+      "summary": "벌이 모아 만드는 단 물질 또는 아주 단 맛",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**mì** · 벌이 모아 만드는 단 물질 또는 아주 단 맛\n\n蜂蜜 fēngmì · 벌꿀\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=871C) · [CC-CEDICT·MDBG · 蜂蜜](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%9C%82%E8%9C%9C)",
+            "summary": "벌이 모아 만드는 단 물질 또는 아주 단 맛"
+          },
+          "en-US": {
+            "description": "**mì** · The sweet substance made by bees, or a very sweet taste\n\n蜂蜜 fēngmì · honey made by bees\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=871C) · [CC-CEDICT·MDBG · 蜂蜜](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%9C%82%E8%9C%9C)",
+            "summary": "The sweet substance made by bees, or a very sweet taste"
+          },
+          "ja": {
+            "description": "**mì** · 蜂が集めて作る甘い物質、またはとても甘い味\n\n蜂蜜 fēngmì · 蜂が作る甘いもの\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=871C) · [CC-CEDICT·MDBG · 蜂蜜](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%9C%82%E8%9C%9C)",
+            "summary": "蜂が集めて作る甘い物質、またはとても甘い味"
+          },
+          "zh-TW": {
+            "description": "**mì** · 由採集花中糖液的蜂類製成的甘甜物質，或十分甜的味道\n\n蜂蜜 fēngmì · 蜂蜜\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=871C) · [CC-CEDICT·MDBG · 蜂蜜](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%9C%82%E8%9C%9C)",
+            "summary": "由採集花中糖液的蜂類製成的甘甜物質，或十分甜的味道"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8870",
+      "title": "衰",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**shuāi** · 힘이나 세력이 전보다 약해짐\n\n衰弱 shuāiruò · 쇠약하다, 몸의 힘이 약해지다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8870) · [CC-CEDICT·MDBG · 衰弱](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%A1%B0%E5%BC%B1)",
+      "summary": "힘이나 세력이 전보다 약해짐",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**shuāi** · 힘이나 세력이 전보다 약해짐\n\n衰弱 shuāiruò · 쇠약하다, 몸의 힘이 약해지다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8870) · [CC-CEDICT·MDBG · 衰弱](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%A1%B0%E5%BC%B1)",
+            "summary": "힘이나 세력이 전보다 약해짐"
+          },
+          "en-US": {
+            "description": "**shuāi** · Becoming weaker in strength or influence\n\n衰弱 shuāiruò · to become weak or feeble\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8870) · [CC-CEDICT·MDBG · 衰弱](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%A1%B0%E5%BC%B1)",
+            "summary": "Becoming weaker in strength or influence"
+          },
+          "ja": {
+            "description": "**shuāi** · 力や勢いが以前より弱くなること\n\n衰弱 shuāiruò · 体力が弱くなる\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8870) · [CC-CEDICT·MDBG · 衰弱](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%A1%B0%E5%BC%B1)",
+            "summary": "力や勢いが以前より弱くなること"
+          },
+          "zh-TW": {
+            "description": "**shuāi** · 力量或勢力比從前薄弱\n\n衰弱 shuāiruò · 身體衰弱\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8870) · [CC-CEDICT·MDBG · 衰弱](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%A1%B0%E5%BC%B1)",
+            "summary": "力量或勢力比從前薄弱"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8bc8",
+      "title": "诈",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**zhà** · 거짓을 써서 상대를 속임\n\n欺诈 qīzhà · 속이다, 거짓으로 기만하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BC8) · [CC-CEDICT·MDBG · 欺诈](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%AC%BA%E8%AF%88)",
+      "summary": "거짓을 써서 상대를 속임",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**zhà** · 거짓을 써서 상대를 속임\n\n欺诈 qīzhà · 속이다, 거짓으로 기만하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BC8) · [CC-CEDICT·MDBG · 欺诈](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%AC%BA%E8%AF%88)",
+            "summary": "거짓을 써서 상대를 속임"
+          },
+          "en-US": {
+            "description": "**zhà** · Using falsehood to deceive someone\n\n欺诈 qīzhà · to cheat or deceive someone\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BC8) · [CC-CEDICT·MDBG · 欺诈](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%AC%BA%E8%AF%88)",
+            "summary": "Using falsehood to deceive someone"
+          },
+          "ja": {
+            "description": "**zhà** · うそを使って相手をだますこと\n\n欺诈 qīzhà · うそで相手をだます\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BC8) · [CC-CEDICT·MDBG · 欺诈](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%AC%BA%E8%AF%88)",
+            "summary": "うそを使って相手をだますこと"
+          },
+          "zh-TW": {
+            "description": "**zhà** · 用謊言欺騙他人\n\n欺诈 qīzhà · 欺詐、欺騙\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BC8) · [CC-CEDICT·MDBG · 欺诈](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E6%AC%BA%E8%AF%88)",
+            "summary": "用謊言欺騙他人"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8bf1",
+      "title": "诱",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**yòu** · 말이나 조건으로 상대를 어떤 쪽으로 끌어들임\n\n引诱 yǐnyòu · 꾀다, 어떤 행동을 하도록 유혹하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BF1) · [CC-CEDICT·MDBG · 引诱](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%BC%95%E8%AF%B1)",
+      "summary": "말이나 조건으로 상대를 어떤 쪽으로 끌어들임",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**yòu** · 말이나 조건으로 상대를 어떤 쪽으로 끌어들임\n\n引诱 yǐnyòu · 꾀다, 어떤 행동을 하도록 유혹하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BF1) · [CC-CEDICT·MDBG · 引诱](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%BC%95%E8%AF%B1)",
+            "summary": "말이나 조건으로 상대를 어떤 쪽으로 끌어들임"
+          },
+          "en-US": {
+            "description": "**yòu** · Luring someone in a direction through words or an inducement\n\n引诱 yǐnyòu · to entice someone into an action\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BF1) · [CC-CEDICT·MDBG · 引诱](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%BC%95%E8%AF%B1)",
+            "summary": "Luring someone in a direction through words or an inducement"
+          },
+          "ja": {
+            "description": "**yòu** · ことばや条件を使って相手をある方へ引き込むこと\n\n引诱 yǐnyòu · 相手がある行動をとるようにそそのかす\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BF1) · [CC-CEDICT·MDBG · 引诱](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%BC%95%E8%AF%B1)",
+            "summary": "ことばや条件を使って相手をある方へ引き込むこと"
+          },
+          "zh-TW": {
+            "description": "**yòu** · 用言語或條件把對方引往某個方向\n\n引诱 yǐnyòu · 引誘他人採取某項行動\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8BF1) · [CC-CEDICT·MDBG · 引诱](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%BC%95%E8%AF%B1)",
+            "summary": "用言語或條件把對方引往某個方向"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8c1c",
+      "title": "谜",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**mí** · 정답을 알아내야 하는 수수께끼나 풀리지 않은 일\n\n谜团 mítuán · 풀리지 않은 수수께끼 같은 일\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8C1C) · [CC-CEDICT·MDBG · 谜团](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%B0%9C%E5%9B%A2)",
+      "summary": "정답을 알아내야 하는 수수께끼나 풀리지 않은 일",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**mí** · 정답을 알아내야 하는 수수께끼나 풀리지 않은 일\n\n谜团 mítuán · 풀리지 않은 수수께끼 같은 일\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8C1C) · [CC-CEDICT·MDBG · 谜团](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%B0%9C%E5%9B%A2)",
+            "summary": "정답을 알아내야 하는 수수께끼나 풀리지 않은 일"
+          },
+          "en-US": {
+            "description": "**mí** · A riddle to be solved or an unresolved mystery\n\n谜团 mítuán · an unresolved mystery\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8C1C) · [CC-CEDICT·MDBG · 谜团](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%B0%9C%E5%9B%A2)",
+            "summary": "A riddle to be solved or an unresolved mystery"
+          },
+          "ja": {
+            "description": "**mí** · 答えを当てるなぞ、またはまだ解けていない出来事\n\n谜团 mítuán · まだ解き明かされていないなぞ\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8C1C) · [CC-CEDICT·MDBG · 谜团](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%B0%9C%E5%9B%A2)",
+            "summary": "答えを当てるなぞ、またはまだ解けていない出来事"
+          },
+          "zh-TW": {
+            "description": "**mí** · 需要猜出答案的謎語，或尚未解開的疑難\n\n谜团 mítuán · 謎團\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8C1C) · [CC-CEDICT·MDBG · 谜团](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E8%B0%9C%E5%9B%A2)",
+            "summary": "需要猜出答案的謎語，或尚未解開的疑難"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8d74",
+      "title": "赴",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**fù** · 정해진 장소나 목적을 향해 떠나감\n\n奔赴 bēnfù · 급히 향하다, 서둘러 가다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8D74) · [CC-CEDICT·MDBG · 奔赴](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A5%94%E8%B5%B4)",
+      "summary": "정해진 장소나 목적을 향해 떠나감",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**fù** · 정해진 장소나 목적을 향해 떠나감\n\n奔赴 bēnfù · 급히 향하다, 서둘러 가다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8D74) · [CC-CEDICT·MDBG · 奔赴](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A5%94%E8%B5%B4)",
+            "summary": "정해진 장소나 목적을 향해 떠나감"
+          },
+          "en-US": {
+            "description": "**fù** · Setting out for a designated place or objective\n\n奔赴 bēnfù · to hurry to a destination\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8D74) · [CC-CEDICT·MDBG · 奔赴](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A5%94%E8%B5%B4)",
+            "summary": "Setting out for a designated place or objective"
+          },
+          "ja": {
+            "description": "**fù** · 決まった場所や目的に向けて出かけること\n\n奔赴 bēnfù · 急いで目的地へ向かう\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8D74) · [CC-CEDICT·MDBG · 奔赴](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A5%94%E8%B5%B4)",
+            "summary": "決まった場所や目的に向けて出かけること"
+          },
+          "zh-TW": {
+            "description": "**fù** · 朝特定地點或目標出發\n\n奔赴 bēnfù · 奔赴、趕去\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8D74) · [CC-CEDICT·MDBG · 奔赴](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E5%A5%94%E8%B5%B4)",
+            "summary": "朝特定地點或目標出發"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-95f7",
+      "title": "闷",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**mèn** · 속이 답답하고 마음이 풀리지 않음\n\n烦闷 fánmèn · 답답하고 울적하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=95F7) · [CC-CEDICT·MDBG · 烦闷](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%83%A6%E9%97%B7)",
+      "summary": "속이 답답하고 마음이 풀리지 않음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**mèn** · 속이 답답하고 마음이 풀리지 않음\n\n烦闷 fánmèn · 답답하고 울적하다\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=95F7) · [CC-CEDICT·MDBG · 烦闷](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%83%A6%E9%97%B7)",
+            "summary": "속이 답답하고 마음이 풀리지 않음"
+          },
+          "en-US": {
+            "description": "**mèn** · Feeling stifled, gloomy, or unable to shake a worry\n\n烦闷 fánmèn · to feel troubled and gloomy\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=95F7) · [CC-CEDICT·MDBG · 烦闷](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%83%A6%E9%97%B7)",
+            "summary": "Feeling stifled, gloomy, or unable to shake a worry"
+          },
+          "ja": {
+            "description": "**mèn** · 胸がつかえたようで気分が晴れないこと\n\n烦闷 fánmèn · いらだったり気がふさいだりする\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=95F7) · [CC-CEDICT·MDBG · 烦闷](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%83%A6%E9%97%B7)",
+            "summary": "胸がつかえたようで気分が晴れないこと"
+          },
+          "zh-TW": {
+            "description": "**mèn** · 心裡壓抑而無法舒展\n\n烦闷 fánmèn · 煩悶、鬱悶\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=95F7) · [CC-CEDICT·MDBG · 烦闷](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E7%83%A6%E9%97%B7)",
+            "summary": "心裡壓抑而無法舒展"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-96c7",
+      "title": "雇",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**gù** · 품삯을 주고 일할 사람을 고용함\n\n雇主 gùzhǔ · 고용주, 사람을 고용한 쪽\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=96C7) · [CC-CEDICT·MDBG · 雇主](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E9%9B%87%E4%B8%BB)",
+      "summary": "품삯을 주고 일할 사람을 고용함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**gù** · 품삯을 주고 일할 사람을 고용함\n\n雇主 gùzhǔ · 고용주, 사람을 고용한 쪽\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=96C7) · [CC-CEDICT·MDBG · 雇主](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E9%9B%87%E4%B8%BB)",
+            "summary": "품삯을 주고 일할 사람을 고용함"
+          },
+          "en-US": {
+            "description": "**gù** · Hiring someone to work for pay\n\n雇主 gùzhǔ · an employer\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=96C7) · [CC-CEDICT·MDBG · 雇主](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E9%9B%87%E4%B8%BB)",
+            "summary": "Hiring someone to work for pay"
+          },
+          "ja": {
+            "description": "**gù** · 賃金を払って働く人を迎えること\n\n雇主 gùzhǔ · 賃金を払って人を働かせる側\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=96C7) · [CC-CEDICT·MDBG · 雇主](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E9%9B%87%E4%B8%BB)",
+            "summary": "賃金を払って働く人を迎えること"
+          },
+          "zh-TW": {
+            "description": "**gù** · 付給薪資以聘人工作\n\n雇主 gùzhǔ · 雇主\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=96C7) · [CC-CEDICT·MDBG · 雇主](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E9%9B%87%E4%B8%BB)",
+            "summary": "付給薪資以聘人工作"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4ec7",
+      "title": "仇",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**chóu** · 원한이 있거나 깊이 미워하는 감정을 품음\n\n仇恨 chóuhèn · 원한이나 깊은 미움\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EC7) · [CC-CEDICT·MDBG · 仇恨](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%BB%87%E6%81%A8)",
+      "summary": "원한이 있거나 깊이 미워하는 감정을 품음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**chóu** · 원한이 있거나 깊이 미워하는 감정을 품음\n\n仇恨 chóuhèn · 원한이나 깊은 미움\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EC7) · [CC-CEDICT·MDBG · 仇恨](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%BB%87%E6%81%A8)",
+            "summary": "원한이 있거나 깊이 미워하는 감정을 품음"
+          },
+          "en-US": {
+            "description": "**chóu** · Holding a grudge or deep hatred\n\n仇恨 chóuhèn · deep hatred or enmity\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EC7) · [CC-CEDICT·MDBG · 仇恨](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%BB%87%E6%81%A8)",
+            "summary": "Holding a grudge or deep hatred"
+          },
+          "ja": {
+            "description": "**chóu** · 深い恨みや憎しみを抱くこと\n\n仇恨 chóuhèn · 強い恨みや憎しみ\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EC7) · [CC-CEDICT·MDBG · 仇恨](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%BB%87%E6%81%A8)",
+            "summary": "深い恨みや憎しみを抱くこと"
+          },
+          "zh-TW": {
+            "description": "**chóu** · 懷有很深的怨恨或敵意\n\n仇恨 chóuhèn · 仇恨\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EC7) · [CC-CEDICT·MDBG · 仇恨](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%BB%87%E6%81%A8)",
+            "summary": "懷有很深的怨恨或敵意"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4f2f",
+      "title": "伯",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**bó** · 아버지의 형과 같이 손윗남성을 부르는 말의 요소\n\n伯父 bófù · 큰아버지, 아버지의 형\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F2F) · [CC-CEDICT·MDBG · 伯父](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%BC%AF%E7%88%B6)",
+      "summary": "아버지의 형과 같이 손윗남성을 부르는 말의 요소",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**bó** · 아버지의 형과 같이 손윗남성을 부르는 말의 요소\n\n伯父 bófù · 큰아버지, 아버지의 형\n\n출처 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F2F) · [CC-CEDICT·MDBG · 伯父](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%BC%AF%E7%88%B6)",
+            "summary": "아버지의 형과 같이 손윗남성을 부르는 말의 요소"
+          },
+          "en-US": {
+            "description": "**bó** · A kinship character for an older man such as one's father's elder brother\n\n伯父 bófù · one's father's elder brother\n\nSources [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F2F) · [CC-CEDICT·MDBG · 伯父](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%BC%AF%E7%88%B6)",
+            "summary": "A kinship character for an older man such as one's father's elder brother"
+          },
+          "ja": {
+            "description": "**bó** · 父の兄など年上の男性を呼ぶ語に使う字\n\n伯父 bófù · 父の兄\n\n出典 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F2F) · [CC-CEDICT·MDBG · 伯父](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%BC%AF%E7%88%B6)",
+            "summary": "父の兄など年上の男性を呼ぶ語に使う字"
+          },
+          "zh-TW": {
+            "description": "**bó** · 用於稱呼父親哥哥等年長男性的字\n\n伯父 bófù · 父親的哥哥\n\n來源 [Unicode·Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4F2F) · [CC-CEDICT·MDBG · 伯父](https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%E4%BC%AF%E7%88%B6)",
+            "summary": "用於稱呼父親哥哥等年長男性的字"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    }
+  ]
+}

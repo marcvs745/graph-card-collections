@@ -1,0 +1,1239 @@
+{
+  "protocolVersion": 2,
+  "collectionId": "builtin-han-ko-advanced",
+  "contentVersion": "han-regional-1",
+  "title": "한국 한자 · 고급",
+  "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다.\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)",
+  "localization": {
+    "sourceLocale": "ko",
+    "translations": {
+      "ko": {
+        "title": "한국 한자 · 고급",
+        "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다.\n\n자료와 이용 조건\n\n원자료를 대조해 글자와 용례를 선별했고, 뜻풀이와 해석을 새로 작성했습니다.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)"
+      },
+      "en-US": {
+        "title": "Korean Hanja · Advanced",
+        "description": "Learn Korean Hanja readings and meanings through words used in Korean.\n\nSources and terms\n\nCharacters and examples were selected using the sources below. Explanations and translations were newly written.\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)"
+      },
+      "ja": {
+        "title": "韓国漢字 · 上級",
+        "description": "韓国漢字の読みと意味を韓国語の単語で学びます。\n\n資料と利用条件\n\n以下の資料で表記と読みを照合して収録字と用例を選び、意味と訳を新しく執筆しました。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)"
+      },
+      "zh-TW": {
+        "title": "韓國漢字 · 進階",
+        "description": "透過實際韓語詞彙學習韓國漢字的讀音和字義。\n\n資料與使用條款\n\n以以下資料核對字形與讀音後選錄字詞，字義與譯文均另外撰寫。\n\nUnicode, Inc. · [Unihan 17.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip) · [Unicode License v3](https://www.unicode.org/license.txt)\n\n국립국어원 · [한국어기초사전 2026-11-19](https://krdict.korean.go.kr/download/downloadPopup) · [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)"
+      }
+    }
+  },
+  "publishedAt": "2026-12-10T15:28:25+09:00",
+  "topics": [
+    "한자",
+    "문자·부수",
+    "한국어",
+    "고급"
+  ],
+  "viewMode": "both",
+  "assets": [],
+  "customRelations": [
+    {
+      "id": "custom:han-compound",
+      "label": "같은 단어에서 쓰임",
+      "localizedLabels": {
+        "ko": "같은 단어에서 쓰임",
+        "en-US": "Used in the same word",
+        "ja": "同じ語に使われる",
+        "zh-TW": "用於同一詞語"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "cardId": "han-61b2",
+      "title": "憲",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**법 헌** · 나라의 근본 법\n\n憲法 헌법 · 국가의 기본 조직과 권리를 정하는 법\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=61B2) · [국립국어원 한국어기초사전 · 憲法](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86455)",
+      "summary": "국가 권력의 구성과 기본권을 정하는 근본 법과 관련됨",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**법 헌** · 나라의 근본 법\n\n憲法 헌법 · 국가의 기본 조직과 권리를 정하는 법\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=61B2) · [국립국어원 한국어기초사전 · 憲法](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86455)",
+            "summary": "국가 권력의 구성과 기본권을 정하는 근본 법과 관련됨"
+          },
+          "en-US": {
+            "description": "**법 헌** · constitutional or fundamental law\n\n憲法 헌법 · the constitution, the fundamental law governing the state and rights\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=61B2) · [National Institute of Korean Language · 憲法](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86455)",
+            "summary": "Relating to the fundamental law that sets out state powers and basic rights"
+          },
+          "ja": {
+            "description": "**법 헌** · 憲法などの根本となる法\n\n憲法 헌법 · 国家の基本構造や権利を定める憲法\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=61B2) · [国立国語院 韓国語基礎辞典 · 憲法](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86455)",
+            "summary": "国家権力の構成や基本的権利を定める根本法に関わる"
+          },
+          "zh-TW": {
+            "description": "**법 헌** · 憲法等根本法\n\n憲法 헌법 · 規範國家基本架構和權利的憲法\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=61B2) · [國立國語院韓國語基礎辭典 · 憲法](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86455)",
+            "summary": "與規範國家權力架構和基本權利的根本法有關"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8b70",
+      "title": "議",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**의논할 의** · 의논하다, 심의하다\n\n議決 의결 · 의논하여 어떤 사항을 결정함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8B70) · [국립국어원 한국어기초사전 · 議決](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71636)",
+      "summary": "여러 사람이 의견을 주고받으며 안건을 다룸",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**의논할 의** · 의논하다, 심의하다\n\n議決 의결 · 의논하여 어떤 사항을 결정함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8B70) · [국립국어원 한국어기초사전 · 議決](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71636)",
+            "summary": "여러 사람이 의견을 주고받으며 안건을 다룸"
+          },
+          "en-US": {
+            "description": "**의논할 의** · to deliberate or discuss\n\n議決 의결 · a formal decision reached after discussion\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8B70) · [National Institute of Korean Language · 議決](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71636)",
+            "summary": "Examining a proposal by exchanging views"
+          },
+          "ja": {
+            "description": "**의논할 의** · 議論する、審議する\n\n議決 의결 · 審議のうえで正式に決めること、議決\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8B70) · [国立国語院 韓国語基礎辞典 · 議決](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71636)",
+            "summary": "複数の人が意見を交わしながら案件を検討すること"
+          },
+          "zh-TW": {
+            "description": "**의논할 의** · 商議、審議\n\n議決 의결 · 經討論後作出正式決定，也就是議決\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8B70) · [國立國語院韓國語基礎辭典 · 議決](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71636)",
+            "summary": "眾人交換意見並就提案加以討論"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8b49",
+      "title": "證",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**증거 증** · 입증하다, 근거\n\n證據 증거 · 사실을 뒷받침하는 자료\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8B49) · [국립국어원 한국어기초사전 · 證據](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=27745)",
+      "summary": "사실인지 확인할 수 있도록 자료나 근거로 뒷받침함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**증거 증** · 입증하다, 근거\n\n證據 증거 · 사실을 뒷받침하는 자료\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8B49) · [국립국어원 한국어기초사전 · 證據](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=27745)",
+            "summary": "사실인지 확인할 수 있도록 자료나 근거로 뒷받침함"
+          },
+          "en-US": {
+            "description": "**증거 증** · proof or evidence\n\n證據 증거 · evidence that supports a factual claim\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8B49) · [National Institute of Korean Language · 證據](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=27745)",
+            "summary": "Supporting a factual claim with material or grounds that can be checked"
+          },
+          "ja": {
+            "description": "**증거 증** · 証明、証拠\n\n證據 증거 · 事実を裏づける証拠\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8B49) · [国立国語院 韓国語基礎辞典 · 證據](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=27745)",
+            "summary": "事実かどうか確かめられるよう、資料や根拠で裏づけること"
+          },
+          "zh-TW": {
+            "description": "**증거 증** · 證明、證據\n\n證據 증거 · 能佐證事實的證據\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8B49) · [國立國語院韓國語基礎辭典 · 證據](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=27745)",
+            "summary": "以可查驗的資料或理由支持某項主張"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-88c1",
+      "title": "裁",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**마를 재** · 판결하다\n\n裁判 재판 · 법원이 법에 따라 판단하는 절차\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=88C1) · [국립국어원 한국어기초사전 · 裁判](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24978)",
+      "summary": "법원이 사건을 살펴 법에 따라 판단함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**마를 재** · 판결하다\n\n裁判 재판 · 법원이 법에 따라 판단하는 절차\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=88C1) · [국립국어원 한국어기초사전 · 裁判](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24978)",
+            "summary": "법원이 사건을 살펴 법에 따라 판단함"
+          },
+          "en-US": {
+            "description": "**마를 재** · to judge or decide a case\n\n裁判 재판 · a trial or court proceeding\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=88C1) · [National Institute of Korean Language · 裁判](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24978)",
+            "summary": "A court examining a case and deciding it under law"
+          },
+          "ja": {
+            "description": "**마를 재** · 裁く、判決を下す\n\n裁判 재판 · 裁判所が法に基づいて判断する手続き\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=88C1) · [国立国語院 韓国語基礎辞典 · 裁判](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24978)",
+            "summary": "司法機関が事件を審理し法律に従って判断すること"
+          },
+          "zh-TW": {
+            "description": "**마를 재** · 裁判、裁決\n\n裁判 재판 · 法院依法律審理並作出判斷的程序\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=88C1) · [國立國語院韓國語基礎辭典 · 裁判](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24978)",
+            "summary": "法院審理案件並依法律作出判斷"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-9077",
+      "title": "遷",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**옮길 천** · 옮기다, 변하다\n\n變遷 변천 · 시간이 흐르면서 달라짐\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9077) · [국립국어원 한국어기초사전 · 變遷](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=58945)",
+      "summary": "장소를 옮기거나 시간이 흐르며 상태가 달라짐",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**옮길 천** · 옮기다, 변하다\n\n變遷 변천 · 시간이 흐르면서 달라짐\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9077) · [국립국어원 한국어기초사전 · 變遷](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=58945)",
+            "summary": "장소를 옮기거나 시간이 흐르며 상태가 달라짐"
+          },
+          "en-US": {
+            "description": "**옮길 천** · to move or change over time\n\n變遷 변천 · change over time\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9077) · [National Institute of Korean Language · 變遷](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=58945)",
+            "summary": "Moving to another place or changing over time"
+          },
+          "ja": {
+            "description": "**옮길 천** · 移る、移り変わる\n\n變遷 변천 · 時の経過に伴う変遷\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9077) · [国立国語院 韓国語基礎辞典 · 變遷](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=58945)",
+            "summary": "場所を移すこと、または時とともに状態が変わること"
+          },
+          "zh-TW": {
+            "description": "**옮길 천** · 遷移、變遷\n\n變遷 변천 · 隨時間推移而產生的變遷\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9077) · [國立國語院韓國語基礎辭典 · 變遷](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=58945)",
+            "summary": "移往別處，或狀態隨時間推移而改變"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-64f4",
+      "title": "擴",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**넓힐 확** · 널리 퍼지다, 넓히다\n\n擴散 확산 · 널리 퍼짐\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=64F4) · [국립국어원 한국어기초사전 · 擴散](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=87348)",
+      "summary": "규모나 퍼지는 범위를 넓힘",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**넓힐 확** · 널리 퍼지다, 넓히다\n\n擴散 확산 · 널리 퍼짐\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=64F4) · [국립국어원 한국어기초사전 · 擴散](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=87348)",
+            "summary": "규모나 퍼지는 범위를 넓힘"
+          },
+          "en-US": {
+            "description": "**넓힐 확** · to expand or spread\n\n擴散 확산 · spread over a wider area\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=64F4) · [National Institute of Korean Language · 擴散](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=87348)",
+            "summary": "Increasing the scale or area over which something spreads"
+          },
+          "ja": {
+            "description": "**넓힐 확** · 広げる、広がる\n\n擴散 확산 · 広い範囲に広がること、拡散\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=64F4) · [国立国語院 韓国語基礎辞典 · 擴散](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=87348)",
+            "summary": "規模や広がる範囲を大きくすること"
+          },
+          "zh-TW": {
+            "description": "**넓힐 확** · 擴大、擴散\n\n擴散 확산 · 向更廣的範圍擴散\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=64F4) · [國立國語院韓國語基礎辭典 · 擴散](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=87348)",
+            "summary": "使規模或散布範圍變大"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-7de9",
+      "title": "緩",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**느릴 완** · 느슨하게 하다, 완화하다\n\n緩和 완화 · 심하거나 급한 상태가 누그러짐\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7DE9) · [국립국어원 한국어기초사전 · 緩和](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68591)",
+      "summary": "빠르거나 심한 정도를 줄여 한결 누그러뜨림",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**느릴 완** · 느슨하게 하다, 완화하다\n\n緩和 완화 · 심하거나 급한 상태가 누그러짐\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7DE9) · [국립국어원 한국어기초사전 · 緩和](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68591)",
+            "summary": "빠르거나 심한 정도를 줄여 한결 누그러뜨림"
+          },
+          "en-US": {
+            "description": "**느릴 완** · to loosen, slow or ease\n\n緩和 완화 · easing or lessening a severe condition\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7DE9) · [National Institute of Korean Language · 緩和](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68591)",
+            "summary": "Reducing speed or severity so conditions become less intense"
+          },
+          "ja": {
+            "description": "**느릴 완** · 緩める、和らげる\n\n緩和 완화 · 厳しい状態を和らげること、緩和\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7DE9) · [国立国語院 韓国語基礎辞典 · 緩和](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68591)",
+            "summary": "速さや激しさを抑えて穏やかにすること"
+          },
+          "zh-TW": {
+            "description": "**느릴 완** · 放緩、緩和\n\n緩和 완화 · 使嚴重或緊急的狀況緩和\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7DE9) · [國立國語院韓國語基礎辭典 · 緩和](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68591)",
+            "summary": "降低速度或嚴重程度，使情況不再急迫"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-969c",
+      "title": "障",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**막을 장** · 막다, 가로막다\n\n障壁 장벽 · 앞을 가로막는 벽이나 장애물\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=969C) · [국립국어원 한국어기초사전 · 障壁](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73726)",
+      "summary": "가는 길이나 일이 진행되는 것을 가로막음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**막을 장** · 막다, 가로막다\n\n障壁 장벽 · 앞을 가로막는 벽이나 장애물\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=969C) · [국립국어원 한국어기초사전 · 障壁](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73726)",
+            "summary": "가는 길이나 일이 진행되는 것을 가로막음"
+          },
+          "en-US": {
+            "description": "**막을 장** · to obstruct or block\n\n障壁 장벽 · a barrier or obstacle that blocks passage\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=969C) · [National Institute of Korean Language · 障壁](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73726)",
+            "summary": "Blocking passage or keeping something from proceeding"
+          },
+          "ja": {
+            "description": "**막을 장** · 妨げる、遮る\n\n障壁 장벽 · 行く手をふさぐ壁や障害\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=969C) · [国立国語院 韓国語基礎辞典 · 障壁](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73726)",
+            "summary": "通行や物事の進行を妨げること"
+          },
+          "zh-TW": {
+            "description": "**막을 장** · 阻礙、阻擋\n\n障壁 장벽 · 阻擋前進的牆或障礙\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=969C) · [國立國語院韓國語基礎辭典 · 障壁](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73726)",
+            "summary": "阻擋通行或妨礙事情進行"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-843d",
+      "title": "落",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**떨어질 락** · 붙어 있던 곳에서 떨어져 아래로 내려감\n\n落葉 낙엽 · 나뭇가지에서 떨어진 잎\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=843D) · [국립국어원 한국어기초사전 · 落葉](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=37278)",
+      "summary": "붙어 있던 곳에서 떨어져 아래로 내려감",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**떨어질 락** · 붙어 있던 곳에서 떨어져 아래로 내려감\n\n落葉 낙엽 · 나뭇가지에서 떨어진 잎\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=843D) · [국립국어원 한국어기초사전 · 落葉](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=37278)",
+            "summary": "붙어 있던 곳에서 떨어져 아래로 내려감"
+          },
+          "en-US": {
+            "description": "**떨어질 락** · Detaching from a place and falling down\n\n落葉 낙엽 · a leaf that has fallen from a branch\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=843D) · [National Institute of Korean Language · 落葉](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=37278)",
+            "summary": "Detaching from a place and falling down"
+          },
+          "ja": {
+            "description": "**떨어질 락** · 付いていた所から離れて下へ行くこと\n\n落葉 낙엽 · 枝から離れて地面に行った葉\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=843D) · [国立国語院 韓国語基礎辞典 · 落葉](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=37278)",
+            "summary": "付いていた所から離れて下へ行くこと"
+          },
+          "zh-TW": {
+            "description": "**떨어질 락** · 從附著處脫離並往下墜\n\n落葉 낙엽 · 從樹枝上掉下來的葉子\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=843D) · [國立國語院韓國語基礎辭典 · 落葉](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=37278)",
+            "summary": "從附著處脫離並往下墜"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8840",
+      "title": "血",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**피 혈** · 사람이나 동물의 몸속을 돌아다니는 붉은 액체\n\n充血 충혈 · 몸의 일부에 피가 몰려 붉게 보이는 상태\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8840) · [국립국어원 한국어기초사전 · 充血](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=78874)",
+      "summary": "사람이나 동물의 몸속을 돌아다니는 붉은 액체",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**피 혈** · 사람이나 동물의 몸속을 돌아다니는 붉은 액체\n\n充血 충혈 · 몸의 일부에 피가 몰려 붉게 보이는 상태\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8840) · [국립국어원 한국어기초사전 · 充血](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=78874)",
+            "summary": "사람이나 동물의 몸속을 돌아다니는 붉은 액체"
+          },
+          "en-US": {
+            "description": "**피 혈** · The red fluid circulating through the body\n\n充血 충혈 · redness caused by increased blood in an area of the body\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8840) · [National Institute of Korean Language · 充血](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=78874)",
+            "summary": "The red fluid circulating through the body"
+          },
+          "ja": {
+            "description": "**피 혈** · 人や動物の体内を巡る赤い液体\n\n充血 충혈 · 体の一部に赤い液体が集まって赤く見える状態\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8840) · [国立国語院 韓国語基礎辞典 · 充血](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=78874)",
+            "summary": "人や動物の体内を巡る赤い液体"
+          },
+          "zh-TW": {
+            "description": "**피 혈** · 在人或動物體內循環的紅色液體\n\n充血 충혈 · 身體某處因血液聚集而顯得發紅的狀態\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8840) · [國立國語院韓國語基礎辭典 · 充血](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=78874)",
+            "summary": "在人或動物體內循環的紅色液體"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-7e3d",
+      "title": "總",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**거느릴 총** · 여러 부분을 아울러 전체를 맡거나 합침\n\n總理 총리 · 정부 업무를 총괄하며 장관을 이끄는 고위 공직자\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7E3D) · [국립국어원 한국어기초사전 · 總理](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25543)",
+      "summary": "여러 부분을 아울러 전체를 맡거나 합침",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**거느릴 총** · 여러 부분을 아울러 전체를 맡거나 합침\n\n總理 총리 · 정부 업무를 총괄하며 장관을 이끄는 고위 공직자\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7E3D) · [국립국어원 한국어기초사전 · 總理](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25543)",
+            "summary": "여러 부분을 아울러 전체를 맡거나 합침"
+          },
+          "en-US": {
+            "description": "**거느릴 총** · Bringing the parts together or overseeing the whole\n\n總理 총리 · a senior government official who coordinates state affairs and heads the ministers\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7E3D) · [National Institute of Korean Language · 總理](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25543)",
+            "summary": "Bringing the parts together or overseeing the whole"
+          },
+          "ja": {
+            "description": "**거느릴 총** · いくつもの部分をまとめて全体を引き受けること\n\n總理 총리 · 国家の事務を統括し、各大臣を率いる高位の公務員\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7E3D) · [国立国語院 韓国語基礎辞典 · 總理](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25543)",
+            "summary": "いくつもの部分をまとめて全体を引き受けること"
+          },
+          "zh-TW": {
+            "description": "**거느릴 총** · 統合各部分，或掌管整個全體\n\n總理 총리 · 統籌政府事務並領導各部部長的高階公職人員\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7E3D) · [國立國語院韓國語基礎辭典 · 總理](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25543)",
+            "summary": "統合各部分，或掌管整個全體"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5175",
+      "title": "兵",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**군사 병** · 군대에 복무하여 군사 임무를 수행하는 사람\n\n士兵 사병 · 군대에서 장교가 아닌 병사\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5175) · [국립국어원 한국어기초사전 · 士兵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61084)",
+      "summary": "군대에 복무하여 군사 임무를 수행하는 사람",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**군사 병** · 군대에 복무하여 군사 임무를 수행하는 사람\n\n士兵 사병 · 군대에서 장교가 아닌 병사\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5175) · [국립국어원 한국어기초사전 · 士兵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61084)",
+            "summary": "군대에 복무하여 군사 임무를 수행하는 사람"
+          },
+          "en-US": {
+            "description": "**군사 병** · A member of an armed force who performs military duties\n\n士兵 사병 · an enlisted member of the armed forces\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5175) · [National Institute of Korean Language · 士兵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61084)",
+            "summary": "A member of an armed force who performs military duties"
+          },
+          "ja": {
+            "description": "**군사 병** · 軍に所属し、軍務を行う人\n\n士兵 사병 · 軍で将校ではない階級の者\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5175) · [国立国語院 韓国語基礎辞典 · 士兵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61084)",
+            "summary": "軍に所属し、軍務を行う人"
+          },
+          "zh-TW": {
+            "description": "**군사 병** · 在軍隊服役並執行軍事任務的人\n\n士兵 사병 · 軍隊中非軍官的士卒\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5175) · [國立國語院韓國語基礎辭典 · 士兵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61084)",
+            "summary": "在軍隊服役並執行軍事任務的人"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-7f6a",
+      "title": "罪",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**허물 죄** · 법이나 도리를 어겨 꾸짖음이나 처벌을 받는 행위\n\n犯罪 범죄 · 법으로 금한 일을 저지름 또는 그 행위\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7F6A) · [국립국어원 한국어기초사전 · 犯罪](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=14457)",
+      "summary": "법이나 도리를 어겨 꾸짖음이나 처벌을 받는 행위",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**허물 죄** · 법이나 도리를 어겨 꾸짖음이나 처벌을 받는 행위\n\n犯罪 범죄 · 법으로 금한 일을 저지름 또는 그 행위\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7F6A) · [국립국어원 한국어기초사전 · 犯罪](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=14457)",
+            "summary": "법이나 도리를 어겨 꾸짖음이나 처벌을 받는 행위"
+          },
+          "en-US": {
+            "description": "**허물 죄** · A wrong against law or duty that brings blame or punishment\n\n犯罪 범죄 · committing an act forbidden by criminal law, or the act itself\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7F6A) · [National Institute of Korean Language · 犯罪](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=14457)",
+            "summary": "A wrong against law or duty that brings blame or punishment"
+          },
+          "ja": {
+            "description": "**허물 죄** · 法や道理に反し、とがめや処罰を受ける行為\n\n犯罪 범죄 · 法律で禁じられた行為をすること、またはその行為\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7F6A) · [国立国語院 韓国語基礎辞典 · 犯罪](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=14457)",
+            "summary": "法や道理に反し、とがめや処罰を受ける行為"
+          },
+          "zh-TW": {
+            "description": "**허물 죄** · 違反法律或道理，應受責備或處罰的行為\n\n犯罪 범죄 · 做出刑法禁止的行為，或該行為本身\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7F6A) · [國立國語院韓國語基礎辭典 · 犯罪](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=14457)",
+            "summary": "違反法律或道理，應受責備或處罰的行為"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-4e82",
+      "title": "亂",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**어지러울 란** · 질서가 무너져 몹시 어지럽고 소란스러움\n\n亂離 난리 · 전쟁 또는 한 나라 안에서 일어난 싸움\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E82) · [국립국어원 한국어기초사전 · 亂離](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16333)",
+      "summary": "질서가 무너져 몹시 어지럽고 소란스러움",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**어지러울 란** · 질서가 무너져 몹시 어지럽고 소란스러움\n\n亂離 난리 · 전쟁 또는 한 나라 안에서 일어난 싸움\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E82) · [국립국어원 한국어기초사전 · 亂離](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16333)",
+            "summary": "질서가 무너져 몹시 어지럽고 소란스러움"
+          },
+          "en-US": {
+            "description": "**어지러울 란** · Loss of order accompanied by serious turmoil\n\n亂離 난리 · a war or conflict occurring within a country\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E82) · [National Institute of Korean Language · 亂離](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16333)",
+            "summary": "Loss of order accompanied by serious turmoil"
+          },
+          "ja": {
+            "description": "**어지러울 란** · 秩序が崩れてひどく騒がしくなること\n\n亂離 난리 · 戦争、または国内で起こった争い\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E82) · [国立国語院 韓国語基礎辞典 · 亂離](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16333)",
+            "summary": "秩序が崩れてひどく騒がしくなること"
+          },
+          "zh-TW": {
+            "description": "**어지러울 란** · 秩序崩解並陷入劇烈騷動\n\n亂離 난리 · 戰爭，或一國境內發生的爭鬥\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E82) · [國立國語院韓國語基礎辭典 · 亂離](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16333)",
+            "summary": "秩序崩解並陷入劇烈騷動"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-9b2a"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4e4b",
+      "title": "之",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**갈 지** · 한문에서 앞말이 뒷말을 꾸미도록 잇는 조사\n\n人之常情 인지상정 · 사람이라면 흔히 품는 마음\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E4B) · [국립국어원 한국어기초사전 · 人之常情](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72248)",
+      "summary": "한문에서 앞말이 뒷말을 꾸미도록 잇는 조사",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**갈 지** · 한문에서 앞말이 뒷말을 꾸미도록 잇는 조사\n\n人之常情 인지상정 · 사람이라면 흔히 품는 마음\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E4B) · [국립국어원 한국어기초사전 · 人之常情](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72248)",
+            "summary": "한문에서 앞말이 뒷말을 꾸미도록 잇는 조사"
+          },
+          "en-US": {
+            "description": "**갈 지** · A Classical Chinese particle linking a modifier to what follows\n\n人之常情 인지상정 · a feeling that people commonly have\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E4B) · [National Institute of Korean Language · 人之常情](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72248)",
+            "summary": "A Classical Chinese particle linking a modifier to what follows"
+          },
+          "ja": {
+            "description": "**갈 지** · 漢文で前の語を後の語にかける助字\n\n人之常情 인지상정 · 人ならふつう抱く気持ち\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E4B) · [国立国語院 韓国語基礎辞典 · 人之常情](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72248)",
+            "summary": "漢文で前の語を後の語にかける助字"
+          },
+          "zh-TW": {
+            "description": "**갈 지** · 文言文中連接前置修飾語與後項的助詞\n\n人之常情 인지상정 · 一般人常有的情感\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4E4B) · [國立國語院韓國語基礎辭典 · 人之常情](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72248)",
+            "summary": "文言文中連接前置修飾語與後項的助詞"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-64e7",
+      "title": "擧",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**들 거** · 손이나 물건을 들어 올리거나 사람을 뽑아 세움\n\n選擧 선거 · 투표 등으로 대표나 공직자를 뽑음\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=64E7) · [국립국어원 한국어기초사전 · 選擧](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16617)",
+      "summary": "손이나 물건을 들어 올리거나 사람을 뽑아 세움",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**들 거** · 손이나 물건을 들어 올리거나 사람을 뽑아 세움\n\n選擧 선거 · 투표 등으로 대표나 공직자를 뽑음\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=64E7) · [국립국어원 한국어기초사전 · 選擧](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16617)",
+            "summary": "손이나 물건을 들어 올리거나 사람을 뽑아 세움"
+          },
+          "en-US": {
+            "description": "**들 거** · Raising something, or choosing someone to fill a position\n\n選擧 선거 · choosing representatives or public officials by voting\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=64E7) · [National Institute of Korean Language · 選擧](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16617)",
+            "summary": "Raising something, or choosing someone to fill a position"
+          },
+          "ja": {
+            "description": "**들 거** · 物を持ち上げること、または役目を担う人を選ぶこと\n\n選擧 선거 · 投票などで代表者や公職に就く人を選ぶこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=64E7) · [国立国語院 韓国語基礎辞典 · 選擧](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16617)",
+            "summary": "物を持ち上げること、または役目を担う人を選ぶこと"
+          },
+          "zh-TW": {
+            "description": "**들 거** · 把物品舉高，或選人出來擔任職務\n\n選擧 선거 · 以投票等方式選出代表或公職人員\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=64E7) · [國立國語院韓國語基礎辭典 · 選擧](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16617)",
+            "summary": "把物品舉高，或選人出來擔任職務"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-812b",
+      "title": "脫",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**벗을 탈** · 끼고 있던 것을 벗거나 갇힌 곳에서 빠져나옴\n\n脫出 탈출 · 갇혔거나 위험한 곳에서 빠져나옴\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=812B) · [국립국어원 한국어기초사전 · 脫出](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82580)",
+      "summary": "끼고 있던 것을 벗거나 갇힌 곳에서 빠져나옴",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**벗을 탈** · 끼고 있던 것을 벗거나 갇힌 곳에서 빠져나옴\n\n脫出 탈출 · 갇혔거나 위험한 곳에서 빠져나옴\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=812B) · [국립국어원 한국어기초사전 · 脫出](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82580)",
+            "summary": "끼고 있던 것을 벗거나 갇힌 곳에서 빠져나옴"
+          },
+          "en-US": {
+            "description": "**벗을 탈** · Taking something off or escaping from confinement\n\n脫出 탈출 · escaping from confinement or danger\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=812B) · [National Institute of Korean Language · 脫出](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82580)",
+            "summary": "Taking something off or escaping from confinement"
+          },
+          "ja": {
+            "description": "**벗을 탈** · 身につけたものを外すこと、または閉じ込められた所から抜け出すこと\n\n脫出 탈출 · 閉じ込められた場所や危険な場所から抜け出すこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=812B) · [国立国語院 韓国語基礎辞典 · 脫出](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82580)",
+            "summary": "身につけたものを外すこと、または閉じ込められた所から抜け出すこと"
+          },
+          "zh-TW": {
+            "description": "**벗을 탈** · 除去穿戴物，或離開受困的地方\n\n脫出 탈출 · 從受困或危險的地方逃離\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=812B) · [國立國語院韓國語基礎辭典 · 脫出](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82580)",
+            "summary": "除去穿戴物，或離開受困的地方"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-58d3",
+      "title": "壓",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**누를 압** · 힘을 가하여 아래나 안으로 누름\n\n壓力 압력 · 대상에 눌러 가해지는 힘\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=58D3) · [국립국어원 한국어기초사전 · 壓力](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16159)",
+      "summary": "힘을 가하여 아래나 안으로 누름",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**누를 압** · 힘을 가하여 아래나 안으로 누름\n\n壓力 압력 · 대상에 눌러 가해지는 힘\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=58D3) · [국립국어원 한국어기초사전 · 壓力](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16159)",
+            "summary": "힘을 가하여 아래나 안으로 누름"
+          },
+          "en-US": {
+            "description": "**누를 압** · Applying force that presses downward or inward\n\n壓力 압력 · a force that presses on something\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=58D3) · [National Institute of Korean Language · 壓力](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16159)",
+            "summary": "Applying force that presses downward or inward"
+          },
+          "ja": {
+            "description": "**누를 압** · 力を加えて下や内へ押すこと\n\n壓力 압력 · ある対象を押す力\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=58D3) · [国立国語院 韓国語基礎辞典 · 壓力](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16159)",
+            "summary": "力を加えて下や内へ押すこと"
+          },
+          "zh-TW": {
+            "description": "**누를 압** · 施力向下或向內按\n\n壓力 압력 · 施加於物體上的按壓力量\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=58D3) · [國立國語院韓國語基礎辭典 · 壓力](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16159)",
+            "summary": "施力向下或向內按"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-885b",
+      "title": "衛",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**지킬 위** · 해로운 것이 접근하지 못하도록 지킴\n\n衛生 위생 · 건강을 지키기 위해 생활 환경을 깨끗하게 관리함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=885B) · [국립국어원 한국어기초사전 · 衛生](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=69922)",
+      "summary": "해로운 것이 접근하지 못하도록 지킴",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**지킬 위** · 해로운 것이 접근하지 못하도록 지킴\n\n衛生 위생 · 건강을 지키기 위해 생활 환경을 깨끗하게 관리함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=885B) · [국립국어원 한국어기초사전 · 衛生](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=69922)",
+            "summary": "해로운 것이 접근하지 못하도록 지킴"
+          },
+          "en-US": {
+            "description": "**지킬 위** · Guarding against something harmful\n\n衛生 위생 · keeping one's surroundings clean to protect health\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=885B) · [National Institute of Korean Language · 衛生](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=69922)",
+            "summary": "Guarding against something harmful"
+          },
+          "ja": {
+            "description": "**지킬 위** · 有害なものが近づかないように守ること\n\n衛生 위생 · 健康を守るため生活環境を清潔に保つこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=885B) · [国立国語院 韓国語基礎辞典 · 衛生](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=69922)",
+            "summary": "有害なものが近づかないように守ること"
+          },
+          "zh-TW": {
+            "description": "**지킬 위** · 防止有害事物接近或侵入\n\n衛生 위생 · 為保護健康而保持生活環境清潔\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=885B) · [國立國語院韓國語基礎辭典 · 衛生](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=69922)",
+            "summary": "防止有害事物接近或侵入"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8056",
+      "title": "聖",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**성스러울 성** · 종교에서 신성하고 특별히 존귀하다고 여김\n\n聖堂 성당 · 가톨릭에서 미사와 기도에 쓰는 건물\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8056) · [국립국어원 한국어기초사전 · 聖堂](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=49062)",
+      "summary": "종교에서 신성하고 특별히 존귀하다고 여김",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**성스러울 성** · 종교에서 신성하고 특별히 존귀하다고 여김\n\n聖堂 성당 · 가톨릭에서 미사와 기도에 쓰는 건물\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8056) · [국립국어원 한국어기초사전 · 聖堂](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=49062)",
+            "summary": "종교에서 신성하고 특별히 존귀하다고 여김"
+          },
+          "en-US": {
+            "description": "**성스러울 성** · Regarded as sacred and especially worthy of reverence\n\n聖堂 성당 · a Catholic building for Mass and prayer\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8056) · [National Institute of Korean Language · 聖堂](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=49062)",
+            "summary": "Regarded as sacred and especially worthy of reverence"
+          },
+          "ja": {
+            "description": "**성스러울 성** · 宗教で神に関わり、尊いとされること\n\n聖堂 성당 · カトリックでミサや祈りを行う建物\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8056) · [国立国語院 韓国語基礎辞典 · 聖堂](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=49062)",
+            "summary": "宗教で神に関わり、尊いとされること"
+          },
+          "zh-TW": {
+            "description": "**성스러울 성** · 在宗教上被視為神所認可而值得崇敬\n\n聖堂 성당 · 天主教舉行彌撒和祈禱的建築\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8056) · [國立國語院韓國語基礎辭典 · 聖堂](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=49062)",
+            "summary": "在宗教上被視為神所認可而值得崇敬"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-9aa8",
+      "title": "骨",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**뼈 골** · 몸을 지탱하는 단단한 내부 조직\n\n骨盤 골반 · 허리 아래에서 몸통과 다리를 잇는 뼈의 구조\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AA8) · [국립국어원 한국어기초사전 · 骨盤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=18319)",
+      "summary": "몸을 지탱하는 단단한 내부 조직",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**뼈 골** · 몸을 지탱하는 단단한 내부 조직\n\n骨盤 골반 · 허리 아래에서 몸통과 다리를 잇는 뼈의 구조\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AA8) · [국립국어원 한국어기초사전 · 骨盤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=18319)",
+            "summary": "몸을 지탱하는 단단한 내부 조직"
+          },
+          "en-US": {
+            "description": "**뼈 골** · The hard internal tissue that supports the body\n\n骨盤 골반 · the bone structure below the waist connecting the trunk and legs\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AA8) · [National Institute of Korean Language · 骨盤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=18319)",
+            "summary": "The hard internal tissue that supports the body"
+          },
+          "ja": {
+            "description": "**뼈 골** · 体を内側から支える硬い組織\n\n骨盤 골반 · 腰の下で胴と脚をつなぐ硬い組織のまとまり\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AA8) · [国立国語院 韓国語基礎辞典 · 骨盤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=18319)",
+            "summary": "体を内側から支える硬い組織"
+          },
+          "zh-TW": {
+            "description": "**뼈 골** · 從身體內部提供支撐的堅硬組織\n\n骨盤 골반 · 腰部下方連接軀幹與雙腿的骨骼構造\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AA8) · [國立國語院韓國語基礎辭典 · 骨盤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=18319)",
+            "summary": "從身體內部提供支撐的堅硬組織"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6ce2",
+      "title": "波",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**물결 파** · 물 표면이 위아래로 굽이치며 전해지는 움직임\n\n波濤 파도 · 물 표면에 일어나는 큰 물결\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CE2) · [국립국어원 한국어기초사전 · 波濤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71304)",
+      "summary": "물 표면이 위아래로 굽이치며 전해지는 움직임",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**물결 파** · 물 표면이 위아래로 굽이치며 전해지는 움직임\n\n波濤 파도 · 물 표면에 일어나는 큰 물결\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CE2) · [국립국어원 한국어기초사전 · 波濤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71304)",
+            "summary": "물 표면이 위아래로 굽이치며 전해지는 움직임"
+          },
+          "en-US": {
+            "description": "**물결 파** · Motion that travels across water as its surface rises and falls\n\n波濤 파도 · a large wave on the surface of water\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CE2) · [National Institute of Korean Language · 波濤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71304)",
+            "summary": "Motion that travels across water as its surface rises and falls"
+          },
+          "ja": {
+            "description": "**물결 파** · 水面が上下に揺れながら伝わる動き\n\n波濤 파도 · 水面に起こる大きなうねり\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CE2) · [国立国語院 韓国語基礎辞典 · 波濤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71304)",
+            "summary": "水面が上下に揺れながら伝わる動き"
+          },
+          "zh-TW": {
+            "description": "**물결 파** · 水面上下起伏並向外傳遞的運動\n\n波濤 파도 · 水面出現的大浪\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6CE2) · [國立國語院韓國語基礎辭典 · 波濤](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71304)",
+            "summary": "水面上下起伏並向外傳遞的運動"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8d77",
+      "title": "起",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**일어날 기** · 누웠거나 앉은 상태에서 몸을 일으킴\n\n起牀 기상 · 잠에서 깨어 일어남\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8D77) · [국립국어원 한국어기초사전 · 起牀](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=23664)",
+      "summary": "누웠거나 앉은 상태에서 몸을 일으킴",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**일어날 기** · 누웠거나 앉은 상태에서 몸을 일으킴\n\n起牀 기상 · 잠에서 깨어 일어남\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8D77) · [국립국어원 한국어기초사전 · 起牀](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=23664)",
+            "summary": "누웠거나 앉은 상태에서 몸을 일으킴"
+          },
+          "en-US": {
+            "description": "**일어날 기** · Rising from a lying or seated position\n\n起牀 기상 · getting up after sleeping\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8D77) · [National Institute of Korean Language · 起牀](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=23664)",
+            "summary": "Rising from a lying or seated position"
+          },
+          "ja": {
+            "description": "**일어날 기** · 横になった姿勢や座った姿勢から立つこと\n\n起牀 기상 · 眠りから覚めて寝床を離れること\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8D77) · [国立国語院 韓国語基礎辞典 · 起牀](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=23664)",
+            "summary": "横になった姿勢や座った姿勢から立つこと"
+          },
+          "zh-TW": {
+            "description": "**일어날 기** · 由躺姿或坐姿轉為站立\n\n起牀 기상 · 睡醒後離開床鋪\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8D77) · [國立國語院韓國語基礎辭典 · 起牀](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=23664)",
+            "summary": "由躺姿或坐姿轉為站立"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5b88",
+      "title": "守",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**지킬 수** · 맡은 대상이 뚫리거나 빼앗기지 않게 지킴\n\n守備 수비 · 상대의 공격을 막음\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B88) · [국립국어원 한국어기초사전 · 守備](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65441)",
+      "summary": "맡은 대상이 뚫리거나 빼앗기지 않게 지킴",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**지킬 수** · 맡은 대상이 뚫리거나 빼앗기지 않게 지킴\n\n守備 수비 · 상대의 공격을 막음\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B88) · [국립국어원 한국어기초사전 · 守備](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65441)",
+            "summary": "맡은 대상이 뚫리거나 빼앗기지 않게 지킴"
+          },
+          "en-US": {
+            "description": "**지킬 수** · Defending something against intrusion or loss\n\n守備 수비 · defending against the opponent's attacks\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B88) · [National Institute of Korean Language · 守備](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65441)",
+            "summary": "Defending something against intrusion or loss"
+          },
+          "ja": {
+            "description": "**지킬 수** · 受け持ちの所が破られたり奪われたりするのを防ぐこと\n\n守備 수비 · 相手の攻めを防ぐこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B88) · [国立国語院 韓国語基礎辞典 · 守備](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65441)",
+            "summary": "受け持ちの所が破られたり奪われたりするのを防ぐこと"
+          },
+          "zh-TW": {
+            "description": "**지킬 수** · 防止負責的目標遭到突破或奪取\n\n守備 수비 · 抵擋對手的進攻\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5B88) · [國立國語院韓國語基礎辭典 · 守備](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65441)",
+            "summary": "防止負責的目標遭到突破或奪取"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-520a",
+      "title": "刊",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**새길 간** · 책이나 글을 인쇄해 세상에 내놓음\n\n刊行 간행 · 책이나 인쇄물을 만들어 발행함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=520A) · [국립국어원 한국어기초사전 · 刊行](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15117)",
+      "summary": "책이나 글을 인쇄해 세상에 내놓음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**새길 간** · 책이나 글을 인쇄해 세상에 내놓음\n\n刊行 간행 · 책이나 인쇄물을 만들어 발행함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=520A) · [국립국어원 한국어기초사전 · 刊行](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15117)",
+            "summary": "책이나 글을 인쇄해 세상에 내놓음"
+          },
+          "en-US": {
+            "description": "**새길 간** · Publishing a book or other printed work\n\n刊行 간행 · producing and publishing books or printed material\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=520A) · [National Institute of Korean Language · 刊行](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15117)",
+            "summary": "Publishing a book or other printed work"
+          },
+          "ja": {
+            "description": "**새길 간** · 本や文章を印刷して世に出すこと\n\n刊行 간행 · 本や印刷物を作って世に出すこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=520A) · [国立国語院 韓国語基礎辞典 · 刊行](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15117)",
+            "summary": "本や文章を印刷して世に出すこと"
+          },
+          "zh-TW": {
+            "description": "**새길 간** · 把書籍或文字作品印刷後向外發行\n\n刊行 간행 · 製作並發行書籍或印刷品\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=520A) · [國立國語院韓國語基礎辭典 · 刊行](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15117)",
+            "summary": "把書籍或文字作品印刷後向外發行"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5211",
+      "title": "刑",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**형벌 형** · 범죄를 저지른 사람에게 법에 따라 내리는 벌\n\n刑罰 형벌 · 법을 어긴 사람에게 국가가 내리는 처벌\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5211) · [국립국어원 한국어기초사전 · 刑罰](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=85789)",
+      "summary": "범죄를 저지른 사람에게 법에 따라 내리는 벌",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**형벌 형** · 범죄를 저지른 사람에게 법에 따라 내리는 벌\n\n刑罰 형벌 · 법을 어긴 사람에게 국가가 내리는 처벌\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5211) · [국립국어원 한국어기초사전 · 刑罰](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=85789)",
+            "summary": "범죄를 저지른 사람에게 법에 따라 내리는 벌"
+          },
+          "en-US": {
+            "description": "**형벌 형** · A legal penalty imposed on someone for a crime\n\n刑罰 형벌 · a punishment imposed by the state for breaking criminal law\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5211) · [National Institute of Korean Language · 刑罰](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=85789)",
+            "summary": "A legal penalty imposed on someone for a crime"
+          },
+          "ja": {
+            "description": "**형벌 형** · 犯罪をした者に法に基づいて科す罰\n\n刑罰 형벌 · 犯罪をした者に国家が科す処罰\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5211) · [国立国語院 韓国語基礎辞典 · 刑罰](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=85789)",
+            "summary": "犯罪をした者に法に基づいて科す罰"
+          },
+          "zh-TW": {
+            "description": "**형벌 형** · 依法對犯罪者施加的懲罰\n\n刑罰 형벌 · 國家依法對違反刑事法律者施加的處罰\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5211) · [國立國語院韓國語基礎辭典 · 刑罰](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=85789)",
+            "summary": "依法對犯罪者施加的懲罰"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-865b",
+      "title": "虛",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**빌 허** · 안에 내용물이 없거나 마음이 텅 비어 있음\n\n空虛 공허 · 안에 아무것도 없이 비어 있음\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=865B) · [국립국어원 한국어기초사전 · 空虛](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90885)",
+      "summary": "안에 내용물이 없거나 마음이 텅 비어 있음",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**빌 허** · 안에 내용물이 없거나 마음이 텅 비어 있음\n\n空虛 공허 · 안에 아무것도 없이 비어 있음\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=865B) · [국립국어원 한국어기초사전 · 空虛](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90885)",
+            "summary": "안에 내용물이 없거나 마음이 텅 비어 있음"
+          },
+          "en-US": {
+            "description": "**빌 허** · Being empty of contents or feeling inwardly hollow\n\n空虛 공허 · being empty of contents\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=865B) · [National Institute of Korean Language · 空虛](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90885)",
+            "summary": "Being empty of contents or feeling inwardly hollow"
+          },
+          "ja": {
+            "description": "**빌 허** · 中身がなく、心にも何も満ちていないこと\n\n空虛 공허 · 中に何も入っていない状態\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=865B) · [国立国語院 韓国語基礎辞典 · 空虛](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90885)",
+            "summary": "中身がなく、心にも何も満ちていないこと"
+          },
+          "zh-TW": {
+            "description": "**빌 허** · 裡面沒有內容物，或心裡覺得空洞\n\n空虛 공허 · 內部沒有任何內容物\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=865B) · [國立國語院韓國語基礎辭典 · 空虛](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90885)",
+            "summary": "裡面沒有內容物，或心裡覺得空洞"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-8a34",
+      "title": "訴",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**하소연할 소** · 사정을 말하여 호소하거나 법원에 판단을 청함\n\n上訴 상소 · 아래 법원의 판결을 받아들이지 않고 상급 법원에 다시 판단을 청함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8A34) · [국립국어원 한국어기초사전 · 上訴](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=91780)",
+      "summary": "사정을 말하여 호소하거나 법원에 판단을 청함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**하소연할 소** · 사정을 말하여 호소하거나 법원에 판단을 청함\n\n上訴 상소 · 아래 법원의 판결을 받아들이지 않고 상급 법원에 다시 판단을 청함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8A34) · [국립국어원 한국어기초사전 · 上訴](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=91780)",
+            "summary": "사정을 말하여 호소하거나 법원에 판단을 청함"
+          },
+          "en-US": {
+            "description": "**하소연할 소** · Presenting a grievance or asking a court for a decision\n\n上訴 상소 · asking a higher court to review a lower court's ruling\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8A34) · [National Institute of Korean Language · 上訴](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=91780)",
+            "summary": "Presenting a grievance or asking a court for a decision"
+          },
+          "ja": {
+            "description": "**하소연할 소** · 事情を述べて申し立てたり裁判所に判断を求めたりすること\n\n上訴 상소 · 下級審の判断を受け入れず上級の裁判所に審理を求めること\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8A34) · [国立国語院 韓国語基礎辞典 · 上訴](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=91780)",
+            "summary": "事情を述べて申し立てたり裁判所に判断を求めたりすること"
+          },
+          "zh-TW": {
+            "description": "**하소연할 소** · 陳述不平或請求法院作出判斷\n\n上訴 상소 · 不服下級法院判決而請求上級法院重新審理\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8A34) · [國立國語院韓國語基礎辭典 · 上訴](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=91780)",
+            "summary": "陳述不平或請求法院作出判斷"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-9b2a",
+      "title": "鬪",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**싸울 투** · 상대와 서로 맞서 힘으로 싸움\n\n亂鬪 난투 · 여러 사람이 뒤섞여 벌이는 싸움\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9B2A) · [국립국어원 한국어기초사전 · 亂鬪](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=40762)",
+      "summary": "상대와 서로 맞서 힘으로 싸움",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**싸울 투** · 상대와 서로 맞서 힘으로 싸움\n\n亂鬪 난투 · 여러 사람이 뒤섞여 벌이는 싸움\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9B2A) · [국립국어원 한국어기초사전 · 亂鬪](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=40762)",
+            "summary": "상대와 서로 맞서 힘으로 싸움"
+          },
+          "en-US": {
+            "description": "**싸울 투** · Fighting physically against an opponent\n\n亂鬪 난투 · a fight involving many people in a confused melee\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9B2A) · [National Institute of Korean Language · 亂鬪](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=40762)",
+            "summary": "Fighting physically against an opponent"
+          },
+          "ja": {
+            "description": "**싸울 투** · 相手と向かい合い力で争うこと\n\n亂鬪 난투 · 多くの人が入り乱れて争うこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9B2A) · [国立国語院 韓国語基礎辞典 · 亂鬪](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=40762)",
+            "summary": "相手と向かい合い力で争うこと"
+          },
+          "zh-TW": {
+            "description": "**싸울 투** · 與對方正面對抗並用武力搏鬥\n\n亂鬪 난투 · 許多人混在一起互相搏鬥\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9B2A) · [國立國語院韓國語基礎辭典 · 亂鬪](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=40762)",
+            "summary": "與對方正面對抗並用武力搏鬥"
+          }
+        }
+      },
+      "images": [],
+      "relations": [
+        {
+          "type": "custom:han-compound",
+          "targetCardId": "han-4e82"
+        }
+      ]
+    },
+    {
+      "cardId": "han-4ee4",
+      "title": "令",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**명령할 령** · 권한을 가진 사람이 반드시 따르도록 지시함\n\n命令 명령 · 권한을 가지고 반드시 하도록 내리는 지시\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EE4) · [국립국어원 한국어기초사전 · 命令](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55273)",
+      "summary": "권한을 가진 사람이 반드시 따르도록 지시함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**명령할 령** · 권한을 가진 사람이 반드시 따르도록 지시함\n\n命令 명령 · 권한을 가지고 반드시 하도록 내리는 지시\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EE4) · [국립국어원 한국어기초사전 · 命令](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55273)",
+            "summary": "권한을 가진 사람이 반드시 따르도록 지시함"
+          },
+          "en-US": {
+            "description": "**명령할 령** · Directing others to comply by exercising authority\n\n命令 명령 · an instruction that is issued with authority and must be obeyed\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EE4) · [National Institute of Korean Language · 命令](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55273)",
+            "summary": "Directing others to comply by exercising authority"
+          },
+          "ja": {
+            "description": "**명령할 령** · 権限のある者が従うべき指示を出すこと\n\n命令 명령 · 権限をもって従うように出す指示\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EE4) · [国立国語院 韓国語基礎辞典 · 命令](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55273)",
+            "summary": "権限のある者が従うべき指示を出すこと"
+          },
+          "zh-TW": {
+            "description": "**명령할 령** · 有權者發出他人必須遵從的指示\n\n命令 명령 · 由權限者發出且必須服從的指示\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4EE4) · [國立國語院韓國語基礎辭典 · 命令](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55273)",
+            "summary": "有權者發出他人必須遵從的指示"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5f48",
+      "title": "彈",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**탄알 탄** · 튀거나 날아가는 탄알 또는 그것을 쏨\n\n信號彈 신호탄 · 빛이나 소리로 신호를 알리는 데 쓰는 탄\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5F48) · [국립국어원 한국어기초사전 · 信號彈](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65651)",
+      "summary": "튀거나 날아가는 탄알 또는 그것을 쏨",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**탄알 탄** · 튀거나 날아가는 탄알 또는 그것을 쏨\n\n信號彈 신호탄 · 빛이나 소리로 신호를 알리는 데 쓰는 탄\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5F48) · [국립국어원 한국어기초사전 · 信號彈](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65651)",
+            "summary": "튀거나 날아가는 탄알 또는 그것을 쏨"
+          },
+          "en-US": {
+            "description": "**탄알 탄** · A projectile that flies through the air or the act of firing it\n\n信號彈 신호탄 · a projectile fired to signal with light or sound\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5F48) · [National Institute of Korean Language · 信號彈](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65651)",
+            "summary": "A projectile that flies through the air or the act of firing it"
+          },
+          "ja": {
+            "description": "**탄알 탄** · 飛んでいく小さな弾、またはそれを撃つこと\n\n信號彈 신호탄 · 光や音で合図を送るために撃つ弾\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5F48) · [国立国語院 韓国語基礎辞典 · 信號彈](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65651)",
+            "summary": "飛んでいく小さな弾、またはそれを撃つこと"
+          },
+          "zh-TW": {
+            "description": "**탄알 탄** · 飛向空中或遠處的小型射出物，或發射它的行為\n\n信號彈 신호탄 · 以光或聲音發出訊號的射出物\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5F48) · [國立國語院韓國語基礎辭典 · 信號彈](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65651)",
+            "summary": "飛向空中或遠處的小型射出物，或發射它的行為"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6575",
+      "title": "敵",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**원수 적** · 서로 대립하여 겨루는 상대\n\n強敵 강적 · 맞서 이기기 어려울 만큼 강한 상대\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6575) · [국립국어원 한국어기초사전 · 強敵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=19625)",
+      "summary": "서로 대립하여 겨루는 상대",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**원수 적** · 서로 대립하여 겨루는 상대\n\n強敵 강적 · 맞서 이기기 어려울 만큼 강한 상대\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6575) · [국립국어원 한국어기초사전 · 強敵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=19625)",
+            "summary": "서로 대립하여 겨루는 상대"
+          },
+          "en-US": {
+            "description": "**원수 적** · An opponent or adversary in a conflict or contest\n\n強敵 강적 · a powerful opponent who is hard to overcome\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6575) · [National Institute of Korean Language · 強敵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=19625)",
+            "summary": "An opponent or adversary in a conflict or contest"
+          },
+          "ja": {
+            "description": "**원수 적** · 対立して争ったり競ったりする相手\n\n強敵 강적 · 勝つのが難しいほど強い相手\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6575) · [国立国語院 韓国語基礎辞典 · 強敵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=19625)",
+            "summary": "対立して争ったり競ったりする相手"
+          },
+          "zh-TW": {
+            "description": "**원수 적** · 互相對立或競爭的對手\n\n強敵 강적 · 強大得難以戰勝的對手\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6575) · [國立國語院韓國語基礎辭典 · 強敵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=19625)",
+            "summary": "互相對立或競爭的對手"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-9006",
+      "title": "逆",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**거스를 역** · 정해진 순서나 움직임과 반대로 나아감\n\n逆方向 역방향 · 기준이 되는 방향과 반대인 쪽\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9006) · [국립국어원 한국어기초사전 · 逆方向](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70730)",
+      "summary": "정해진 순서나 움직임과 반대로 나아감",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**거스를 역** · 정해진 순서나 움직임과 반대로 나아감\n\n逆方向 역방향 · 기준이 되는 방향과 반대인 쪽\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9006) · [국립국어원 한국어기초사전 · 逆方向](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70730)",
+            "summary": "정해진 순서나 움직임과 반대로 나아감"
+          },
+          "en-US": {
+            "description": "**거스를 역** · Going against the usual order or direction of travel\n\n逆方向 역방향 · the direction opposite the one used as the reference\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9006) · [National Institute of Korean Language · 逆方向](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70730)",
+            "summary": "Going against the usual order or direction of travel"
+          },
+          "ja": {
+            "description": "**거스를 역** · 定まった順番や動いている向きと反対に進むこと\n\n逆方向 역방향 · 基準となる向きの反対側\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9006) · [国立国語院 韓国語基礎辞典 · 逆方向](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70730)",
+            "summary": "定まった順番や動いている向きと反対に進むこと"
+          },
+          "zh-TW": {
+            "description": "**거스를 역** · 朝著與既定次序或行進方向相反的一側前進\n\n逆方向 역방향 · 與作為基準的方向相反的一側\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9006) · [國立國語院韓國語基礎辭典 · 逆方向](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70730)",
+            "summary": "朝著與既定次序或行進方向相反的一側前進"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-5ee2",
+      "title": "廢",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**폐할 폐** · 쓰던 제도나 물건을 더는 쓰지 않기로 함\n\n廢止 폐지 · 시행하던 제도나 규칙을 없앰\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5EE2) · [국립국어원 한국어기초사전 · 廢止](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=83247)",
+      "summary": "쓰던 제도나 물건을 더는 쓰지 않기로 함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**폐할 폐** · 쓰던 제도나 물건을 더는 쓰지 않기로 함\n\n廢止 폐지 · 시행하던 제도나 규칙을 없앰\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5EE2) · [국립국어원 한국어기초사전 · 廢止](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=83247)",
+            "summary": "쓰던 제도나 물건을 더는 쓰지 않기로 함"
+          },
+          "en-US": {
+            "description": "**폐할 폐** · Discontinuing a system or taking something out of use\n\n廢止 폐지 · abolishing a system or rule that was in force\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5EE2) · [National Institute of Korean Language · 廢止](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=83247)",
+            "summary": "Discontinuing a system or taking something out of use"
+          },
+          "ja": {
+            "description": "**폐할 폐** · 使っていた制度や物をもう使わないことにする\n\n廢止 폐지 · 実施されていた制度や規則をなくすこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5EE2) · [国立国語院 韓国語基礎辞典 · 廢止](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=83247)",
+            "summary": "使っていた制度や物をもう使わないことにする"
+          },
+          "zh-TW": {
+            "description": "**폐할 폐** · 決定停用原來的制度或物品\n\n廢止 폐지 · 取消先前實施的制度或規則\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5EE2) · [國立國語院韓國語基礎辭典 · 廢止](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=83247)",
+            "summary": "決定停用原來的制度或物品"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6551",
+      "title": "救",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**구원할 구** · 위험에 빠진 이를 건져 도움\n\n救助 구조 · 위험에서 사람을 건져 냄\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6551) · [국립국어원 한국어기초사전 · 救助](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=36923)",
+      "summary": "위험에 빠진 이를 건져 도움",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**구원할 구** · 위험에 빠진 이를 건져 도움\n\n救助 구조 · 위험에서 사람을 건져 냄\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6551) · [국립국어원 한국어기초사전 · 救助](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=36923)",
+            "summary": "위험에 빠진 이를 건져 도움"
+          },
+          "en-US": {
+            "description": "**구원할 구** · Helping someone out of danger\n\n救助 구조 · rescuing someone from danger\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6551) · [National Institute of Korean Language · 救助](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=36923)",
+            "summary": "Helping someone out of danger"
+          },
+          "ja": {
+            "description": "**구원할 구** · 危険な目に遭っている人を助けること\n\n救助 구조 · 危険な所から人を助け出すこと\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6551) · [国立国語院 韓国語基礎辞典 · 救助](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=36923)",
+            "summary": "危険な目に遭っている人を助けること"
+          },
+          "zh-TW": {
+            "description": "**구원할 구** · 把陷入危險的人帶離困境\n\n救助 구조 · 把人從危險中救出\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6551) · [國立國語院韓國語基礎辭典 · 救助](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=36923)",
+            "summary": "把陷入危險的人帶離困境"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6fc0",
+      "title": "激",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**격할 격** · 힘이나 감정이 크게 일거나 남을 세차게 북돋움\n\n激勵 격려 · 남이 기운을 내도록 북돋움\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6FC0) · [국립국어원 한국어기초사전 · 激勵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28800)",
+      "summary": "힘이나 감정이 크게 일거나 남을 세차게 북돋움",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**격할 격** · 힘이나 감정이 크게 일거나 남을 세차게 북돋움\n\n激勵 격려 · 남이 기운을 내도록 북돋움\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6FC0) · [국립국어원 한국어기초사전 · 激勵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28800)",
+            "summary": "힘이나 감정이 크게 일거나 남을 세차게 북돋움"
+          },
+          "en-US": {
+            "description": "**격할 격** · A surge in force or feeling, or strongly spurring someone on\n\n激勵 격려 · encouraging someone to take heart\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6FC0) · [National Institute of Korean Language · 激勵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28800)",
+            "summary": "A surge in force or feeling, or strongly spurring someone on"
+          },
+          "ja": {
+            "description": "**격할 격** · 力や感情が強くわくこと、または人を強く励ますこと\n\n激勵 격려 · 相手が元気を出せるように働きかけること\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6FC0) · [国立国語院 韓国語基礎辞典 · 激勵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28800)",
+            "summary": "力や感情が強くわくこと、または人を強く励ますこと"
+          },
+          "zh-TW": {
+            "description": "**격할 격** · 力量或情緒大幅升起，或大力鼓舞他人\n\n激勵 격려 · 鼓舞對方振作\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6FC0) · [國立國語院韓國語基礎辭典 · 激勵](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=28800)",
+            "summary": "力量或情緒大幅升起，或大力鼓舞他人"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-9ee8",
+      "title": "黨",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**무리 당** · 목표나 의견이 같은 사람들이 모인 집단\n\n政黨 정당 · 공통된 정치 목표를 가진 사람들이 만든 조직\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9EE8) · [국립국어원 한국어기초사전 · 政黨](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=31744)",
+      "summary": "목표나 의견이 같은 사람들이 모인 집단",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**무리 당** · 목표나 의견이 같은 사람들이 모인 집단\n\n政黨 정당 · 공통된 정치 목표를 가진 사람들이 만든 조직\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9EE8) · [국립국어원 한국어기초사전 · 政黨](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=31744)",
+            "summary": "목표나 의견이 같은 사람들이 모인 집단"
+          },
+          "en-US": {
+            "description": "**무리 당** · A group organized around shared views or aims\n\n政黨 정당 · an organization of people with a shared political aim\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9EE8) · [National Institute of Korean Language · 政黨](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=31744)",
+            "summary": "A group organized around shared views or aims"
+          },
+          "ja": {
+            "description": "**무리 당** · 同じ考えや目標を持つ者が集まった団体\n\n政黨 정당 · 共通する政治目標を持つ人たちの組織\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9EE8) · [国立国語院 韓国語基礎辞典 · 政黨](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=31744)",
+            "summary": "同じ考えや目標を持つ者が集まった団体"
+          },
+          "zh-TW": {
+            "description": "**무리 당** · 由目標或主張相同的人組成的團體\n\n政黨 정당 · 由具有共同政治目標的人組成的組織\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9EE8) · [國立國語院韓國語基礎辭典 · 政黨](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=31744)",
+            "summary": "由目標或主張相同的人組成的團體"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    },
+    {
+      "cardId": "han-6c42",
+      "title": "求",
+      "role": "none",
+      "descriptionFormat": "markdown",
+      "description": "**구할 구** · 무엇을 얻거나 이루려고 찾거나 청함\n\n要求 요구 · 필요한 것을 달라고 요청함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C42) · [국립국어원 한국어기초사전 · 要求](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26619)",
+      "summary": "무엇을 얻거나 이루려고 찾거나 청함",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "**구할 구** · 무엇을 얻거나 이루려고 찾거나 청함\n\n要求 요구 · 필요한 것을 달라고 요청함\n\n출처 [Unicode 한자 자료](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C42) · [국립국어원 한국어기초사전 · 要求](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26619)",
+            "summary": "무엇을 얻거나 이루려고 찾거나 청함"
+          },
+          "en-US": {
+            "description": "**구할 구** · Seeking or asking for something one wants to obtain\n\n要求 요구 · asking or demanding to be given something needed\n\nSources [Unicode Han data](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C42) · [National Institute of Korean Language · 要求](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26619)",
+            "summary": "Seeking or asking for something one wants to obtain"
+          },
+          "ja": {
+            "description": "**구할 구** · 何かを得たり実現したりしようと探すこと、または頼むこと\n\n要求 요구 · 必要なものを渡してほしいと申し入れること\n\n出典 [Unicode 漢字データ](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C42) · [国立国語院 韓国語基礎辞典 · 要求](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26619)",
+            "summary": "何かを得たり実現したりしようと探すこと、または頼むこと"
+          },
+          "zh-TW": {
+            "description": "**구할 구** · 為了取得或達成某事而尋找或向人請託\n\n要求 요구 · 要求對方交付所需的事物\n\n來源 [Unicode 漢字資料](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C42) · [國立國語院韓國語基礎辭典 · 要求](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26619)",
+            "summary": "為了取得或達成某事而尋找或向人請託"
+          }
+        }
+      },
+      "images": [],
+      "relations": []
+    }
+  ]
+}
