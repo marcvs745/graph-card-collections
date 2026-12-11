@@ -10390,6 +10390,61 @@
           }
         }
       }
+    },
+    {
+      "id": "builtin-en-latin-etymology",
+      "file": "en-latin-etymology",
+      "title": "영어 · 라틴어 어원 1,000",
+      "description": "라틴어 표제어 하나에 영어 파생어 네 개를 연결했습니다. 5,000장의 뜻, 발음, 예문과 어원 경로를 살펴보고 퀴즈로 익힙니다.",
+      "language": "영어",
+      "topics": [
+        "영어",
+        "어원",
+        "라틴어"
+      ],
+      "listedAt": "2026-12-11T00:18:56Z",
+      "cardCount": 5000,
+      "imageBytes": 0,
+      "deckKind": "general",
+      "localization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "title": "영어 · 라틴어 어원 1,000",
+            "description": "라틴어 표제어 하나에 영어 파생어 네 개를 연결했습니다. 5,000장의 뜻, 발음, 예문과 어원 경로를 살펴보고 퀴즈로 익힙니다."
+          },
+          "en-US": {
+            "title": "English–Latin Etymology · 1,000 Roots",
+            "description": "Explore 1,000 Latin headwords and four English descendants for each. Study meanings, pronunciations, examples, and etymological paths across 5,000 cards."
+          },
+          "ja": {
+            "title": "英語・ラテン語の語源 1,000",
+            "description": "ラテン語の見出し語1,000語に英語の派生語を4語ずつ収録。5,000枚のカードで意味・発音・例文・語源の経路を学びます。"
+          },
+          "zh-TW": {
+            "title": "英語・拉丁語詞源 1,000",
+            "description": "1,000 個拉丁語詞條，每個連結 4 個英語衍生詞。透過 5,000 張卡片學習詞義、發音、例句與詞源演變。"
+          }
+        }
+      },
+      "listSummary": "라틴어 표제어와 영어 파생어를 연결해 어원을 익힙니다.",
+      "summaryLocalization": {
+        "sourceLocale": "ko",
+        "translations": {
+          "ko": {
+            "description": "라틴어 표제어와 영어 파생어를 연결해 어원을 익힙니다."
+          },
+          "en-US": {
+            "description": "Learn English etymology through Latin headwords and their English descendants."
+          },
+          "ja": {
+            "description": "ラテン語の見出し語と英語の派生語から語源を学びます。"
+          },
+          "zh-TW": {
+            "description": "從拉丁語詞條與英語衍生詞學習詞源。"
+          }
+        }
+      }
     }
   ],
   "starterIds": [
