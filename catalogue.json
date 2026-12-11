@@ -9571,6 +9571,7 @@
     },
     {
       "id": "builtin-han-ko-beginner",
+      "retired": true,
       "file": "han-ko-beginner",
       "title": "한국 한자 · 초급",
       "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다.",
@@ -9626,6 +9627,7 @@
     },
     {
       "id": "builtin-han-ko-intermediate",
+      "retired": true,
       "file": "han-ko-intermediate",
       "title": "한국 한자 · 중급",
       "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다.",
@@ -9681,6 +9683,7 @@
     },
     {
       "id": "builtin-han-ko-advanced",
+      "retired": true,
       "file": "han-ko-advanced",
       "title": "한국 한자 · 고급",
       "description": "한국 한자의 음훈을 익히고 한국어 단어에서 읽습니다.",
@@ -9736,6 +9739,7 @@
     },
     {
       "id": "builtin-han-ja-beginner",
+      "retired": true,
       "file": "han-ja-beginner",
       "title": "일본 한자 · 초급",
       "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다.",
@@ -9791,6 +9795,7 @@
     },
     {
       "id": "builtin-han-ja-intermediate",
+      "retired": true,
       "file": "han-ja-intermediate",
       "title": "일본 한자 · 중급",
       "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다.",
@@ -9846,6 +9851,7 @@
     },
     {
       "id": "builtin-han-ja-advanced",
+      "retired": true,
       "file": "han-ja-advanced",
       "title": "일본 한자 · 고급",
       "description": "일본 한자의 음독과 훈독을 실제 일본어 단어에서 익힙니다.",
@@ -9901,6 +9907,7 @@
     },
     {
       "id": "builtin-han-zh-cn-beginner",
+      "retired": true,
       "file": "han-zh-cn-beginner",
       "title": "중국 본토 한자 · 초급",
       "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다.",
@@ -9956,6 +9963,7 @@
     },
     {
       "id": "builtin-han-zh-cn-intermediate",
+      "retired": true,
       "file": "han-zh-cn-intermediate",
       "title": "중국 본토 한자 · 중급",
       "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다.",
@@ -10011,6 +10019,7 @@
     },
     {
       "id": "builtin-han-zh-cn-advanced",
+      "retired": true,
       "file": "han-zh-cn-advanced",
       "title": "중국 본토 한자 · 고급",
       "description": "중국 본토의 표준 간체자와 보통화 읽기를 실제 단어에서 익힙니다.",
@@ -10066,6 +10075,7 @@
     },
     {
       "id": "builtin-han-zh-tw-beginner",
+      "retired": true,
       "file": "han-zh-tw-beginner",
       "title": "대만 한자 · 초급",
       "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다.",
@@ -10121,6 +10131,7 @@
     },
     {
       "id": "builtin-han-zh-tw-intermediate",
+      "retired": true,
       "file": "han-zh-tw-intermediate",
       "title": "대만 한자 · 중급",
       "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다.",
@@ -10176,6 +10187,7 @@
     },
     {
       "id": "builtin-han-zh-tw-advanced",
+      "retired": true,
       "file": "han-zh-tw-advanced",
       "title": "대만 한자 · 고급",
       "description": "대만의 표준 번체자와 대만 화어 읽기를 주음·병음과 함께 익힙니다.",
