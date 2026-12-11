@@ -24,6 +24,7 @@ Run `python3 tools/verify_editorial.py` for coverage and title checks. Before pu
 
 | Collection | Cards | Source file |
 | --- | ---: | --- |
+| English–Latin Etymology · 1,000 Roots | 5000 | [collection.json](collections/en-latin-etymology/collection.json) |
 | 한국어 · 초급 | 800 | [collection.json](collections/ko-vocabulary-beginner/collection.json) |
 | 한국어 · 중급 | 1600 | [collection.json](collections/ko-vocabulary-intermediate/collection.json) |
 | 한국어 · 고급 | 3200 | [collection.json](collections/ko-vocabulary-advanced/collection.json) |
